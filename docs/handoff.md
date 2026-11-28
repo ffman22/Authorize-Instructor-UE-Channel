@@ -9,7 +9,7 @@ Checkpoint (27 Nov 2026, evening; overwrite at every recap):
 - Paused: promo-02/03/04 (private, undated). Owner reviews texts, dates, spec.json; then apply live metadata, move Necromunda full to 3 Dec (no update tool). promo-01 stays.
 - Live SD upscales: curves `f-_v3SD4Kv8` (re-cut under 60 s from HD), Lyra `a-LFa0dxDCM` (needs 1080p export); Instagram/TikTok copies unchecked.
 - Gemini: hook fires; `gemini_review.py` works; images need billing (free quota 0). Result-first drafts (trailer, social vertical, series 1-3): credits and 7 series confirmed; owner reviews tone, then records.
-- Editor pilot (herk-edit-kit) not approved; needs which video. Whisper test notes: `docs/decisions.md`.
+- Editor pilot (28 Nov): own pipeline on the curves tutorial (local Whisper, owner-approved pause cuts) imported into DaVinci 18.6.2 as FCP7 XML: 10 clips, 4:36 (`out/timelines/`); owner approved: works well, very good cuts. Saved as `tools/cut_timeline.py` (rebuild gives the same clips). herk-edit-kit not approved. Whisper notes: `docs/decisions.md`.
 - Stats review (28 Nov) saved in `docs/stats_review_2026-11-28.md`: proposals await owner decision; Instagram Reels public data added; retention still missing (Metricool brand 8424937 linked but empty until history syncs; vidIQ linked to @carlo.animator by username only).
 - Reference Short analysis (J0UkQu53Lso, format lessons only) in `docs/analysis/`.
 - Kit 0.5.1 recorded (agents-office 0.2.1 fix): on the PC start a new session so install-mods pulls the plugin, then retry `/agentes-office`.

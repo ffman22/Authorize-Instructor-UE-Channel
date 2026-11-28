@@ -2,3 +2,6 @@ Pillow>=10.1
 google-api-python-client>=2.100
 google-auth-oauthlib>=1.2
 tzdata; sys_platform == "win32"
+faster-whisper>=1.2
+numpy>=2.0
+# NVIDIA GPU only (else use --device cpu): nvidia-cublas-cu12, nvidia-cudnn-cu12

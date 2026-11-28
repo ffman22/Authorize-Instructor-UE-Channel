@@ -46,6 +46,7 @@ Then follow `docs/setup_checklist.md` (YouTube and Instagram access).
 | `tools/gemini_task.py` | Sends a text task (+ optional `--file` or `--youtube URL`) to Gemini; refuses credential files; `--usage` shows today's tokens |
 | `tools/gemini_review.py` | Gemini watches and listens to an own or permitted video or audio file and reports if it fits its type; loudness and resolution measured locally; report in `out/gemini/reviews/` |
 | `tools/gemini_image.py` | Creates or edits draft images with Gemini (needs billing: free tier quota is 0) |
+| `tools/cut_timeline.py` | Rough cut for DaVinci Resolve: `propose VIDEO` (local Whisper + pause cuts for owner approval), then `build VIDEO` writes FCP7 XML to `out/timelines/`; import on the Edit page with Ctrl+Shift+I |
 | `tools/find_moments.py` | Gemini watches an own long video (360p proxy, once, cached) and lists Short-sized tip moments; `--make-manifests` writes drafts with `ready_to_publish` false |
 | `tools/gemini_copy.py` | One Gemini call writes YouTube, Instagram, TikTok, Threads and Community copy for a manifest; `--apply` merges it if the rights gate passes |
 | `tools/make_thumbnail.py` | Best frame (Gemini picks, sharpness fallback) + brand headline: `out/thumbs/<id>-yt.jpg` 1280x720 and `<id>-cover.jpg` 1080x1920; `--critique` |
