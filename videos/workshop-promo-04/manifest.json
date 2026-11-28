@@ -12,7 +12,7 @@
   "rights": "permission",
   "proof": "Owner statement 2026-11-27: Carlo Andrei Mercado is an iAnimate.net instructor and may use parts of the iAnimate channel promo video to advertise their own workshop.",
   "credit": "",
-  "description": "Unreal for Animators workshop at iAnimate: https://ianimate.net/workshops/unreal-for-animators\n\nAnimator, game developer or aiming at technical animation? No previous experience needed. Join the beginner level workshop.\n\nWorkshop: https://ianimate.net/workshops/unreal-for-animators\niAnimate on YouTube: https://www.youtube.com/@iAnimateWS",
+  "description": "Unreal for Animators workshop at iAnimate: https://ianimate.net/workshops/unreal-for-animators\n\nUnreal For Animators (Carlo.Animator)\n\nAnimator, game developer or aiming at technical animation? No previous experience needed. Join the beginner level workshop.\n\nWorkshop: https://ianimate.net/workshops/unreal-for-animators\niAnimate on YouTube: https://www.youtube.com/@iAnimateWS",
   "hashtags": [
     "#unrealengine",
     "#ue5",
@@ -26,8 +26,10 @@
     "unreal for animators workshop"
   ],
   "first_comment": "Workshop details and enrollment: https://ianimate.net/workshops/unreal-for-animators",
-  "ig_caption": "No experience needed: Unreal for Animators\nWorkshop: ianimate.net/workshops/unreal-for-animators #unrealengine #ue5 #gameanimation",
-  "cta": {"type": "workshop"},
+  "ig_caption": "No experience needed: Unreal for Animators\nWorkshop: ianimate.net/workshops/unreal-for-animators\nUnreal For Animators (Carlo.Animator)\n#unrealengine #ue5 #gameanimation",
+  "cta": {
+    "type": "workshop"
+  },
   "video_file": "",
   "privacy": "private",
   "publish_at": "",
