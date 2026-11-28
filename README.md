@@ -51,7 +51,7 @@ Then follow `docs/setup_checklist.md` (YouTube and Instagram access).
 | `tools/gemini_copy.py` | One Gemini call writes YouTube, Instagram, TikTok, Threads and Community copy for a manifest; `--apply` merges it if the rights gate passes |
 | `tools/make_thumbnail.py` | Best frame (Gemini picks, sharpness fallback) + brand headline: `out/thumbs/<id>-yt.jpg` 1280x720 and `<id>-cover.jpg` 1080x1920; `--critique` |
 | `tools/channel_thumbs.py` | Covers from a video frame or the owner's template art (settings in `data/brand/thumbs.json`); Shorts use the template positions; `--set` uploads only owner-approved ones |
-| `tools/social_stats.py` | Pulls YouTube channel and video stats via the Data API into `data/social_stats.json`; `--ig/--tiktok/--threads followers,following,posts` add the other accounts. Feeds the Social Tracker artifact |
+| `tools/social_stats.py` | Pulls YouTube channel and video stats via the Data API into `data/social_stats.json`; `--ig/--tiktok/--threads followers,following,posts` add the other accounts. Local snapshot only: the Social Tracker artifact reads Metricool live |
 | `.claude/skills/gemini/` | `/gemini <task>` quick access to `gemini_task.py` |
 | `.env.example` | Names of the `.env` keys (no values); copy to `.env` |
 | `installers/Instalar_Estudio_Voz_y_HyperFrames.bat` | Owner-run menu: local voice studio (Voicebox, CUDA) and HyperFrames Studio + skills for Claude and Gemini |
