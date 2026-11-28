@@ -18,6 +18,7 @@ Then follow `docs/setup_checklist.md` (YouTube and Instagram access).
 | `docs/posting_strategy.md` | Slots, copy rules, who does what |
 | `docs/channel_audit_2026-11-27.md` | Live YouTube errors and research-doc review |
 | `docs/stats_review_2026-11-28.md` | YouTube, Instagram and TikTok stats from owner screenshots, findings and proposals |
+| `docs/analysis/J0UkQu53Lso_reference_short.md` | Gemini analysis of a 1.1M-view reference Short (format only, no footage) |
 | `docs/creator_brief.md` | Owner's standing requirements for thumbnails, audience, scripts, metrics, intro video (Gemini and Claude as manager and coach) |
 | `docs/script_intro.md` | Channel trailer (on camera, about 2 min), its separate vertical version for Instagram, TikTok and Threads, and the short and long credibility intros |
 | `docs/script_format.md` | The format every script follows: result first, Short and long beats, editing, idea backlog |

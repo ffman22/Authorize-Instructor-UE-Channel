@@ -10,5 +10,6 @@ Checkpoint (27 Nov 2026, evening; overwrite at every recap):
 - Gemini: hook fires; `gemini_review.py` works; images need billing (free quota 0). Result-first drafts (trailer, social vertical, series 1-3): credits and 7 series confirmed; owner reviews tone, then records.
 - Editor pilot (herk-edit-kit) not approved; needs which video. Whisper test notes: `docs/decisions.md`.
 - Stats review (28 Nov) saved in `docs/stats_review_2026-11-28.md`: proposals await owner decision; Instagram Reels public data added; retention still missing (Metricool brand 8424937 linked but empty until history syncs; vidIQ linked to @carlo.animator by username only).
+- Reference Short analysis (J0UkQu53Lso) in `docs/analysis/`; TikTok curves and workshop-promo-01 re-render with HD and social splash delegated to SocialNetwork-Main Chat PC (28 Nov), awaiting its report.
 - Open: yt-dlp vs never-rip rule; `/agentes-office` bug (use `open-office.cmd`); Drive for Desktop missing, media not synced.
 - Older: YouTube API audit (`q-yt-audit`); Instagram highlights; ffman22 collaborator invites; plan in `docs/instagram_plan.md`.

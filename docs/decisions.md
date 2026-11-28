@@ -93,3 +93,4 @@
 - Rights: for the owner's work footage under NDA his approval is the permission proof (recorded as a dated attestation; the rights gate is unchanged).
 - Scripts rewritten in a spoken voice from the owner's Animotion interview (read in Chrome; automatic fetch cut it off); its tips joined the idea backlog.
 - Owner confirmed "Black Flag Resynced", 13+ years and seven series (`docs/creator_brief.md`); the first is named "AAA UE5 Secrets" (episodes still open "AAA UE5 secret..."). Both intro scripts list them all.
+- 28 Nov 2026: reference Short J0UkQu53Lso (1.1M views, 23 s) analyzed by Gemini and vidIQ; no hashtags are retrievable. Format lessons saved in `docs/analysis/`; they support the 20-30 s result-first micro-tip proposal (still the owner's decision).
