@@ -12,5 +12,6 @@ Checkpoint (27 Nov 2026, evening; overwrite at every recap):
 - Editor pilot (herk-edit-kit) not approved; needs which video. Whisper test notes: `docs/decisions.md`.
 - Stats review (28 Nov) saved in `docs/stats_review_2026-11-28.md`: proposals await owner decision; Instagram Reels public data added; retention still missing (Metricool brand 8424937 linked but empty until history syncs; vidIQ linked to @carlo.animator by username only).
 - Reference Short analysis (J0UkQu53Lso, format lessons only) in `docs/analysis/`.
-- Open: yt-dlp vs never-rip rule; `/agentes-office` bug (use `open-office.cmd`); Drive for Desktop missing, media not synced.
+- Kit 0.5.1 recorded (agents-office 0.2.1 fix): on the PC start a new session so install-mods pulls the plugin, then retry `/agentes-office`.
+- Open: yt-dlp vs never-rip rule; Drive for Desktop missing, media not synced.
 - Older: YouTube API audit (`q-yt-audit`); Instagram highlights; ffman22 collaborator invites; plan in `docs/instagram_plan.md`.
