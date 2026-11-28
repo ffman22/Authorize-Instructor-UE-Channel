@@ -1,0 +1,20 @@
+{
+  "engine_and_version": "Unreal Engine 5 editor, Lyra Starter Game (exact version not shown or stated)",
+  "core_technical_thesis": "Dividing an animation curve by a metadata curve keeps its value from being scaled while a montage blends",
+  "shown_in_video": [
+    "Level Blueprint graph with a divide node connected to the curve and metadata values",
+    "In-game test printing the original and the filtered curve value while a montage plays"
+  ],
+  "not_in_video": [
+    "a stated engine version",
+    "a comparison of other methods"
+  ],
+  "verified_timestamps": {
+    "cut 0-17 s": "blueprint divide setup",
+    "cut 17-50.5 s": "in-game test with both values; speech mentions IK corrections near 41 s"
+  },
+  "candidate_thumbnail_timestamps": [
+    245.4
+  ],
+  "owner_checked": false
+}
