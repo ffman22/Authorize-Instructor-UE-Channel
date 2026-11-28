@@ -14,6 +14,19 @@ Source: owner screenshots of YouTube Studio (28 days), Instagram dashboard (30 d
 - YouTube Shorts views: Lyra 34, curves 23, AC 18 (38 in the last 48 h), workshop 7.
 - TikTok views: curve-values promo 244 (raw YouTube URL as caption), AC 71, UEFN bootcamp 35, Lyra 2, curves 0, workshop 0. Three scheduled (29 Nov, 30 Nov, 1 Dec).
 
+## Instagram Reels, public data (vidIQ, @carlo.animator, 28 Nov)
+| Reel | Posted | Length | Plays | Likes | Likes/plays |
+|---|---|---|---|---|---|
+| Lead gameplay animator (AC) | 27 Nov | 58 s | 886 | 13 | 1.5% |
+| Workshop ("Most animation courses...") | 26 Nov | 26 s | 477 | 20 | 4.2% |
+| Keep animation curves | 23 Nov | 51 s | 401 | 10 | 2.5% |
+| Lyra melee combo (5 hashtags) | 24 Nov | 51 s | 188 | 4 | 2.1% |
+
+- The 26 s Reel has about 3x the like rate of the 58 s one: supports the 20-30 s micro-tip format.
+- The AC Reel wins on reach, not on interest.
+- The keyword CTA appears only in captions and drew no comments: it needs voice and on-screen text.
+- Linked by username only (manual link): no retention or watch time. Private insights need the OAuth login as @carlo.animator (it kept signing in as the main account); Metricool had not synced history yet.
+
 ## Findings
 1. Instagram is the engine (about 24x YouTube views); YouTube is the search asset; TikTok is cold For You traffic with an off-niche audience.
 2. The AC Shadows career hook wins on YouTube and Instagram. The workshop pitch works on Instagram (477) and fails on YouTube (7) and TikTok (0).
@@ -27,4 +40,4 @@ Source: owner screenshots of YouTube Studio (28 days), Instagram dashboard (30 d
 - TikTok: Unreal-for-animators content only; link in bio with `?sub_confirmation=1` for YouTube only.
 - Instagram profile: one-line promise in bio, pin the intro and AC Reels.
 - Check the two zero-view TikTok posts and the three scheduled ones.
-- Re-measure on about 7 Dec (about 15 posts per platform). Missing data: per-Reel and per-Short retention (connect Instagram to vidIQ, free, or send Content-tab screenshots).
+- Re-measure on about 7 Dec (about 15 posts per platform). Missing data: per-Reel and per-Short retention (Metricool once its history syncs, or Content-tab screenshots).
