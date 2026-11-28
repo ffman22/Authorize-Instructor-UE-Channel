@@ -12,7 +12,7 @@
   "rights": "permission",
   "proof": "Owner statement 2026-11-27: Carlo Andrei Mercado is an iAnimate.net instructor and may use parts of the iAnimate channel promo video to advertise their own workshop.",
   "credit": "",
-  "description": "Unreal for Animators workshop at iAnimate: https://ianimate.net/workshops/unreal-for-animators\n\nMost animation courses stop at isolated pieces. Unreal for Animators teaches you to build the whole system.\n\nWorkshop: https://ianimate.net/workshops/unreal-for-animators\niAnimate on YouTube: https://www.youtube.com/@iAnimateWS",
+  "description": "Unreal for Animators workshop at iAnimate: https://ianimate.net/workshops/unreal-for-animators\n\nMost animation courses stop at isolated pieces. Unreal for Animators teaches you to build the whole system.\n\nComment UNREALZERO for more information.\n\nWorkshop: https://ianimate.net/workshops/unreal-for-animators\niAnimate on YouTube: https://www.youtube.com/@iAnimateWS",
   "hashtags": [
     "#unrealengine",
     "#ue5",
@@ -25,11 +25,14 @@
     "learn unreal animation systems",
     "unreal for animators workshop"
   ],
-  "first_comment": "Workshop details and enrollment: https://ianimate.net/workshops/unreal-for-animators",
-  "ig_caption": "This workshop teaches you systems\nWorkshop: ianimate.net/workshops/unreal-for-animators #unrealengine #ue5 #gameanimation",
-  "cta": {"type": "workshop"},
+  "first_comment": "Workshop details and enrollment: https://ianimate.net/workshops/unreal-for-animators\nComment UNREALZERO for more information.",
+  "ig_caption": "This workshop teaches you systems\nComment UNREALZERO for more information.\nWorkshop: ianimate.net/workshops/unreal-for-animators #unrealengine #ue5 #gameanimation",
+  "cta": {
+    "type": "workshop"
+  },
   "video_file": "",
   "privacy": "private",
   "publish_at": "",
-  "ready_to_publish": true
+  "ready_to_publish": true,
+  "tiktok_caption": "This workshop teaches you systems. Most animation courses stop at isolated pieces; Unreal for Animators teaches you to build the whole system.\nComment UNREALZERO for more information.\n#unrealengine #ue5 #gameanimation #animation #gamedev"
 }

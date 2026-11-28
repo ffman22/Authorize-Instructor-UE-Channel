@@ -4,7 +4,7 @@
 Usage: build_video.py <manifest.json> [--out out/<id>.mp4]
        build_video.py --selftest [--out FILE]
 The source is fitted over a blurred copy of itself (nothing cropped), the title headline is
-burned at the top, and the source audio is kept. The rights gate runs first; a failing
+burned at the top, and the source audio is kept (manifest "loudness": -14 normalizes it). The rights gate runs first; a failing
 manifest is refused. Long videos (format "long") are uploaded as is, not rendered here.
 """
 import argparse
@@ -467,7 +467,7 @@ def run_ffmpeg(cmd, what):
 
 
 def render_cut(src, overlay_png, start, duration, out_path, cta_png=None, hold=0.0, sfx=None,
-               fade_s=FADE_SECONDS):
+               fade_s=FADE_SECONDS, loudness=None):
     """One pass: cut, blurred-background 9:16 fit, headline overlay, optional end CTA, source audio (or silence)."""
     """hold > 0 fades picture and sound out at the end of the cut, then appends the splash on black."""
     audio = has_audio(src)
@@ -507,13 +507,15 @@ def render_cut(src, overlay_png, start, duration, out_path, cta_png=None, hold=0
     )
     a_in = "0:a:0" if audio else f"{audio_idx}:a"
     stereo = f"aresample={AR},aformat=sample_fmts=fltp:channel_layouts=stereo"
+    # optional manifest "loudness" (LUFS target) for quiet voice-overs; the splash sounds are not touched
+    level = f",loudnorm=I={loudness:g}:TP=-1.5:LRA=11,aresample={AR}" if loudness is not None and audio else ""
     fade = f",afade=t=out:st={fade_at:.3f}:d={duration - fade_at:.3f}" if hold else ""
     if sfx:
-        af = (f";[{a_in}]{stereo}{fade},apad[voice];"
+        af = (f";[{a_in}]{stereo}{level}{fade},apad[voice];"
               f"[{sfx_idx}:a]{stereo},adelay={int(t0 * 1000)}:all=1[fx];"
               "[voice][fx]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[a]")
     else:
-        af = f";[{a_in}]{stereo}{fade},apad[a]"
+        af = f";[{a_in}]{stereo}{level}{fade},apad[a]"
     cmd += ["-filter_complex", vf + af, "-map", "[v]", "-map", "[a]",
             "-t", f"{total:.3f}", "-r", str(FPS),
             "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
@@ -587,7 +589,8 @@ def build(manifest_path, out_path=None, splash=None):
             make_cta_overlay(cta, cta_png, font_path)
         try:
             fade_s = float(cta.get("fade") or FADE_SECONDS) if isinstance(cta, dict) else FADE_SECONDS
-            audio = render_cut(src, png, start, duration, out_path, cta_png, hold, sfx_wav, fade_s)
+            audio = render_cut(src, png, start, duration, out_path, cta_png, hold, sfx_wav, fade_s,
+                                 manifest.get("loudness"))
         except RuntimeError as e:
             print(f"BUILD FAIL {manifest_path}: {e}")
             return 1
