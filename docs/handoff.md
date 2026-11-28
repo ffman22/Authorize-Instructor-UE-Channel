@@ -9,5 +9,6 @@ Checkpoint (27 Nov 2026, evening; overwrite at every recap):
 - Live SD upscales: curves `f-_v3SD4Kv8` (re-cut under 60 s from HD), Lyra `a-LFa0dxDCM` (needs 1080p export); Instagram/TikTok copies unchecked.
 - Gemini: hook fires; `gemini_review.py` works; images need billing (free quota 0). Result-first drafts (trailer, social vertical, series 1-3): credits and 7 series confirmed; owner reviews tone, then records.
 - Editor pilot (herk-edit-kit) not approved; needs which video. Whisper test notes: `docs/decisions.md`.
+- Stats review (28 Nov) saved in `docs/stats_review_2026-11-28.md`: proposals await owner decision; retention data missing (connect Instagram to vidIQ or screenshots).
 - Open: yt-dlp vs never-rip rule; `/agentes-office` bug (use `open-office.cmd`); Drive for Desktop missing, media not synced.
 - Older: YouTube API audit (`q-yt-audit`); Instagram highlights; ffman22 collaborator invites; plan in `docs/instagram_plan.md`.
