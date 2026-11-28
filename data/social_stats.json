@@ -1,60 +1,60 @@
 {
- "generated_utc": "2026-11-27T09:19:24+00:00",
+ "generated_utc": "2026-11-28T20:35:47+00:00",
  "youtube": {
   "title": "Carlo Animator",
-  "subs": 0,
-  "views": 71,
-  "videos": 4
+  "subs": 3,
+  "views": 126,
+  "videos": 5
  },
  "videos": [
   {
-   "id": "DQCXwYsECCs",
-   "title": "This workshop teaches you systems #shorts",
+   "id": "VLqWpu-oKA4",
+   "title": "Lead gameplay animator on AC Shadows: Claws of Awaji",
    "kind": "Short",
    "privacy": "public",
-   "when": "2026-11-26T17:00:27Z",
-   "views": 10,
-   "likes": 1,
-   "comments": 2
+   "when": "2026-11-27T21:00:39Z",
+   "views": 36,
+   "likes": 4,
+   "comments": 0
   },
   {
    "id": "1P_TL46FKUA",
    "title": "Fix Animation Curve Values with Metadata Curves in Unreal Engine",
    "kind": "Long",
    "privacy": "private",
-   "when": "2026-11-25T22:14:39Z",
-   "views": 0,
+   "when": "2026-11-27T12:52:57Z",
+   "views": 2,
    "likes": 0,
    "comments": 0
   },
   {
-   "id": "m447R2Lt3vI",
-   "title": "Lead gameplay animator on AC Shadows: Claws of Awaji #shorts",
+   "id": "DQCXwYsECCs",
+   "title": "This workshop teaches you systems #shorts",
    "kind": "Short",
-   "privacy": "private",
-   "when": "2026-11-28T21:00:00Z",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
+   "privacy": "public",
+   "when": "2026-11-26T17:00:27Z",
+   "views": 16,
+   "likes": 2,
+   "comments": 2
   },
   {
    "id": "246Bwxt6YpQ",
    "title": "Animation Reel: Assassin's Creed Shadows: Claws of Awaji",
    "kind": "Long",
    "privacy": "private",
-   "when": "2026-12-02T21:00:00Z",
+   "when": "2026-11-29T21:00:00Z",
    "views": 0,
    "likes": 0,
    "comments": 0
   },
   {
    "id": "CYHdjr9YwV0",
-   "title": "Fix animation curves Values With metadata Curves HD",
+   "title": "Fix Animation Curve Values with Metadata Curves in Unreal Engine",
    "kind": "Long",
    "privacy": "public",
    "when": "2026-11-25T21:56:43Z",
-   "views": 15,
-   "likes": 2,
+   "views": 28,
+   "likes": 9,
    "comments": 0
   },
   {
@@ -73,7 +73,7 @@
    "kind": "Short",
    "privacy": "public",
    "when": "2026-11-24T21:00:39Z",
-   "views": 22,
+   "views": 28,
    "likes": 3,
    "comments": 0
   },
@@ -83,18 +83,8 @@
    "kind": "Short",
    "privacy": "public",
    "when": "2026-11-23T21:00:37Z",
-   "views": 29,
+   "views": 36,
    "likes": 2,
-   "comments": 0
-  },
-  {
-   "id": "92FbF7tYSrg",
-   "title": "Lead gameplay animator on AC Shadows: Claws of Awaji #shorts",
-   "kind": "Short",
-   "privacy": "private",
-   "when": "2026-11-23T13:16:08Z",
-   "views": 0,
-   "likes": 0,
    "comments": 0
   },
   {
@@ -122,7 +112,7 @@
    "title": "Animation Reel: Necromunda: Hired Gun",
    "kind": "Long",
    "privacy": "private",
-   "when": "2026-11-29T21:00:00Z",
+   "when": "2026-12-02T21:00:00Z",
    "views": 0,
    "likes": 0,
    "comments": 0
@@ -132,7 +122,7 @@
    "title": "No experience needed: Unreal for Animators #shorts",
    "kind": "Short",
    "privacy": "private",
-   "when": "2026-12-01T21:00:00Z",
+   "when": "2026-11-23T08:34:44Z",
    "views": 0,
    "likes": 0,
    "comments": 0
@@ -142,7 +132,7 @@
    "title": "Build a full animation system in Unreal #shorts",
    "kind": "Short",
    "privacy": "private",
-   "when": "2026-11-29T21:00:00Z",
+   "when": "2026-11-23T08:34:40Z",
    "views": 0,
    "likes": 0,
    "comments": 0
@@ -152,7 +142,7 @@
    "title": "Lead gameplay animator, AAA pipelines #shorts",
    "kind": "Short",
    "privacy": "private",
-   "when": "2026-11-27T21:00:00Z",
+   "when": "2026-11-23T08:34:34Z",
    "views": 0,
    "likes": 0,
    "comments": 0
@@ -162,10 +152,10 @@
   {
    "platform": "YouTube",
    "handle": "Carlo Animator",
-   "followers": 0,
+   "followers": 3,
    "following": 0,
-   "posts": 4,
-   "views": 71,
+   "posts": 5,
+   "views": 126,
    "source": "YouTube Data API"
   },
   {
