@@ -27,7 +27,7 @@ Promos 02, 03 and 04 follow on later days. Bio link: `https://ianimate.net/works
 - Link a new Facebook Page only if `tools/instagram_publish.py` will be used.
 
 ## Rule
-Add `ffman22` as collaborator on every post and Reel before sharing (owner order, 23 Nov 2026). Manifest field `ig_collaborators` does it at publish (API cannot add them later). Workshop posts add iAnimate too (owner, 29 Nov); its Instagram username is still unknown (`@ianimate` is another account, 0 posts: do not use). Live posts: invite by hand.
+Add `ffman22` and `serberox` (the owner's wife, who shares his Reels and stories; owner, 29 Nov) as collaborators on every post and Reel before sharing (owner order, 23 Nov 2026). Manifest field `ig_collaborators` does it at publish (API cannot add them later). Workshop posts add iAnimate too (owner, 29 Nov); its Instagram username is still unknown (`@ianimate` is another account, 0 posts: do not use). Live posts: invite by hand.
 
 ## Bios (23 Nov 2026)
 - Instagram: Lead Gameplay Animator at Ubisoft | AC Shadows & Black Flag | Unreal Authorized Instructor Gold | Teaching Unreal for Animators
