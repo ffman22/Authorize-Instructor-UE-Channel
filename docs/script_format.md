@@ -29,7 +29,8 @@ Source: Gemini's research in Drive (`01_MASTER_STRATEGY`, both `05_` docs, `06_A
 - Captions of 1-2 words, changing every 1-1.5 s.
 - No static panel over 2 s: zoom on one node, then back to the character moving.
 - Cut every 2-3 s; trim any old "hello everybody".
-- YouTube: last 2 s, arrow to the Related Video, only when that video exists.
+- YouTube: last 2 s, arrow to the Related Video, only when that video exists. Set it in Studio by hand and record it in the manifest `related_video` (Short to its long version or series).
+- Opening hook: text on screen in the first 2 s with the tip and the result (manifest `hook_text`); showcase clips of non-Unreal work state which principle they show.
 - Plus the cut-plus-splash limit of 60 s.
 
 ## Long format (12-16 min)

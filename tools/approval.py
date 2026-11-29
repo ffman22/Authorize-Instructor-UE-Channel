@@ -227,6 +227,8 @@ def card(vid, live):
              row("Threads post", m.get("threads_post") or "none"),
              row("YouTube community post", m.get("community_post") or "none"),
              row("First comment", m.get("first_comment") or "none"),
+             row("Related video (Studio, by hand)", m.get("related_video") or "none"),
+             row("Opening hook (first 2 s)", m.get("hook_text") or "none"),
              row("Source file", f"{src.name} {probe_size(src)}" if src and src.is_file() else "missing"),
              row("Cut", f"start {m.get('start', 0)} s, duration {m.get('duration', 'full')} s"),
              row("Video file", f"{video.name} {probe_size(video)}" if video.is_file() else "missing"),
