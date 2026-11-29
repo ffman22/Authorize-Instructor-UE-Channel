@@ -77,10 +77,17 @@ def call(method, path, token, params=None):
         raise GraphError(f"network: {e.reason}".replace(token, "***")) from None
 
 
-def publish(user_id, token, video_url, caption):
-    """Return (media_id, container_id)."""
-    c = call("POST", f"{user_id}/media", token,
-             {"media_type": "REELS", "video_url": video_url, "caption": caption, "share_to_feed": "true"})
+def collaborators(manifest):
+    """Usernames to invite as collaborators (manifest `ig_collaborators`), without @."""
+    return [str(u).lstrip("@").strip() for u in manifest.get("ig_collaborators") or [] if str(u).strip()]
+
+
+def publish(user_id, token, video_url, caption, collabs=()):
+    """Return (media_id, container_id). `collabs` are invited when the Reel is created (the API cannot add them later)."""
+    params = {"media_type": "REELS", "video_url": video_url, "caption": caption, "share_to_feed": "true"}
+    if collabs:
+        params["collaborators"] = json.dumps(list(collabs))
+    c = call("POST", f"{user_id}/media", token, params)
     container = c.get("id")
     if not container:
         raise GraphError(f"no container id in response: {list(c)}")
@@ -141,7 +148,7 @@ def main(argv=None):
 
     mode = "DRY-RUN" if args.dry_run else "PUBLISH"
     print(f"INSTAGRAM {mode} {('OK' if args.dry_run else 'READY') if not errors else 'FAIL'} {video_id(manifest, args.manifest)}: "
-          f"caption {len(caption)} chars, first comment {'yes' if first_comment else 'none'}, API {GRAPH_VERSION}")
+          f"collaborators {len(collaborators(manifest))}, caption {len(caption)} chars, first comment {'yes' if first_comment else 'none'}, API {GRAPH_VERSION}")
     for e in errors:
         print(f"  ERROR {e}")
     for w in warnings:
@@ -153,7 +160,7 @@ def main(argv=None):
 
     user_id, token = creds["IG_USER_ID"], creds["IG_ACCESS_TOKEN"]
     try:
-        media_id, container = publish(user_id, token, args.video_url, caption)
+        media_id, container = publish(user_id, token, args.video_url, caption, collaborators(manifest))
     except GraphError as e:
         print(f"  ERROR publish: {e}")
         return 1
