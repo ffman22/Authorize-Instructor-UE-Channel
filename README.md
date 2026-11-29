@@ -53,6 +53,7 @@ Then follow `docs/setup_checklist.md` (YouTube and Instagram access).
 | `tools/channel_thumbs.py` | Covers from a video frame or the owner's template art (settings in `data/brand/thumbs.json`); Shorts use the template positions; `--set` uploads only owner-approved ones |
 | `tools/social_stats.py` | Pulls YouTube channel and video stats via the Data API into `data/social_stats.json`; `--ig/--tiktok/--threads followers,following,posts` add the other accounts. Feeds the Social Tracker artifact |
 | `.claude/skills/gemini/` | `/gemini <task>` quick access to `gemini_task.py` |
+| `.claude/skills/links/`, `tools/links.py` | `/links`: channel with subscribe, workshop and social links to paste |
 | `.env.example` | Names of the `.env` keys (no values); copy to `.env` |
 | `installers/Instalar_Estudio_Voz_y_HyperFrames.bat` | Owner-run menu: local voice studio (Voicebox, CUDA) and HyperFrames Studio + skills for Claude and Gemini |
 | `data/voice_profiles/` | Owner's voice samples for Voicebox cloning (WAV 48 kHz, 24 bit, mono); contents git-ignored, own voice only |
