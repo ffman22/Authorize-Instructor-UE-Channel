@@ -108,3 +108,4 @@
 - 29 Nov 2026 (owner): iAnimate gets no automation on its accounts (no access). Instead it is invited as Instagram collaborator on the workshop posts. `ig_collaborators` in manifests (template and promo-01..04 hold `ffman22`), sent by `instagram_publish.py` and shown in the approval sheet. iAnimate's username is pending; `@ianimate` was checked and is not the school.
 - 29 Nov 2026 (owner): `serberox` (his wife, shares his Reels and stories) joins `ffman22` as default Instagram collaborator in the template and promo-01..04.
 - 29 Nov 2026 (owner): `ffman22` and `serberox` are collaborators on every manifest, not only the workshop ones (`ig_collaborators`). Applies to Reels published from now on; live ones are invited by hand.
+- 29 Nov 2026 (owner): iAnimate's Instagram is `ianimate_workshop`; added to `ig_collaborators` of workshop-promo-01..04 only (not the template). Invitation is sent at publish; live posts by hand.
