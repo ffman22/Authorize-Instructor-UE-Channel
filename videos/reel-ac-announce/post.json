@@ -1,0 +1,42 @@
+{
+  "id": "reel-ac-announce",
+  "youtube_video": "https://www.youtube.com/watch?v=246Bwxt6YpQ",
+  "video": "out/reel-ac-announce.mp4",
+  "render": "tools/announce_clip.py data/clips/reel-ac-shadows-awaji-hd.mp4 --at 78.67 --crop 510:240:1000:750 --logo data/brand/ac-shadows-logo.png --keyword GAMEANIMATION --out out/reel-ac-announce.mp4",
+  "logo_source": "https://cdn2.steamgriddb.com/logo/b5893d28d0f029de7137201b6233c9bc.png (given by the owner)",
+  "rights": "permission",
+  "proof": "https://www.youtube.com/watch?v=BHfA_afUE2k",
+  "ig_caption": "My animation reel for AC Shadows: Claws of Awaji is now live on my YouTube channel. Go watch it!\nhttps://www.youtube.com/watch?v=246Bwxt6YpQ\n\nComment GAMEANIMATION for more information\n\nWorkshop: https://ianimate.net/workshops/unreal-for-animators\n\n#gameanimation #animationreel #gameplayanimation #animation #gamedev",
+  "tiktok_caption": "My animation reel for AC Shadows: Claws of Awaji is now live on my YouTube channel. Go watch it!\nhttps://www.youtube.com/watch?v=246Bwxt6YpQ\nComment GAMEANIMATION for more information\nWorkshop: https://ianimate.net/workshops/unreal-for-animators\n#gameanimation #animationreel #gameplayanimation #animation #gamedev",
+  "threads_post": "My animation reel for AC Shadows: Claws of Awaji is now live on my YouTube channel. Go watch it!\nhttps://www.youtube.com/watch?v=246Bwxt6YpQ\n\nComment GAMEANIMATION for more information\n\nWorkshop: https://ianimate.net/workshops/unreal-for-animators",
+  "approval": {
+    "date": "2026-11-29",
+    "owner_quote_video": "si asi, esta animado verdad el splash?",
+    "owner_quote_thumbnail": "ok veamos como nos va con esa",
+    "video_sha256": "afa88b83d8acb3c09fa3ac1d054e67bdbc7e4a641e714f5ed6a5fee0fe4ebe4b",
+    "thumbnail_sha256": "197493b37b3dc7412ab56fd4bcc9fff839027be036cf8286b000182bb579902b"
+  },
+  "thumbnail": "out/thumbs/reel-ac-announce-brand.jpg",
+  "published": {
+    "via": "Metricool web planner, brand 8424937, Publish now",
+    "at": "2026-11-29T23:04 Europe/Paris",
+    "metricool_ids": {
+      "instagram": 446882151,
+      "threads": 446882154,
+      "tiktok": 446882156
+    },
+    "instagram_collaborators": [
+      "ffman22"
+    ],
+    "thumbnail_on": [
+      "instagram",
+      "tiktok"
+    ],
+    "status": "published",
+    "urls": {
+      "instagram": "https://www.instagram.com/reel/DgV3JImNPiA/",
+      "threads": "https://www.threads.com/@carlo.animator/post/DgV3I45IlNf",
+      "tiktok": "https://www.tiktok.com/@carloaninator/video/7713717991120129313"
+    }
+  }
+}

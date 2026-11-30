@@ -2,6 +2,7 @@
 
 ## Checkpoint
 Checkpoint (27 Nov 2026, evening; overwrite at every recap):
+- AC reel announcement (29 Nov 23:04 Paris): public on Instagram `DgV3JImNPiA` (ffman22 invite), Threads `DgV3I45IlNf`, TikTok `7713717991120129313`; links in `videos/reel-ac-announce/post.json`. Compare reach with the new cover. AC full `246Bwxt6YpQ` is public since 29 Nov 22:00 Paris, GAMEANIMATION comment CTA still missing from its description.
 - AC Short `VLqWpu-oKA4`: permission, approved, private, moved to 27 Nov 21:00 UTC (22:00 Paris). After public: pin GAMEANIMATION comment by hand (403); compare results (the 18:00 slot test no longer applies).
 - AC social cut live on TikTok since 27 Nov 22:00 Paris; old 28 Nov post gone. Instagram Reel `DgQpUEFBs-t` and Threads posted 27 Nov (collaborator invites: ffman22, serberox). TikTok still has posts scheduled 29 Nov (promo), 30 (Necromunda Short) and 1 Dec (promo); promo texts unapproved.
 - Scheduled without approval record (private, 21:00 UTC): AC full `246Bwxt6YpQ` 29 Nov, Necromunda Short `5LVCkL862zw` 30, Necromunda full `R_N6gR8UifE` 2 Dec; no comment CTA yet.

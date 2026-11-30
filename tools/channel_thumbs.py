@@ -99,8 +99,9 @@ def video_frame(m, cfg):
 
 
 def render(vid, cfg):
-    m = manifest(vid)
-    short = str(m.get("format") or "short") == "short"
+    # "from": a cover for a post without its own manifest (e.g. an announcement): source of that video.
+    m = manifest(cfg.get("from", vid))
+    short = cfg.get("short", str(m.get("format") or "short") == "short")
     if short and "art" in cfg:
         art = template_layer(cfg["art"])
         frame = Image.new("RGB", art.size, (0, 0, 0))
@@ -117,16 +118,38 @@ def render(vid, cfg):
         fade = Image.new("L", art_fill.size, 255)
         for j in range(min(drop, 260)):
             ImageDraw.Draw(fade).line((0, j, 1080, j), fill=int(255 * j / min(drop, 260)))
-        canvas.paste(art_fill, (0, drop), fade)
+        if "band" in cfg:  # [y, height]: the shot whole in a strip, clear of title, logo and watermark
+            y, h = cfg["band"]
+            back = mt.cover_fill(frame, (1080, 1920)).filter(ImageFilter.GaussianBlur(30))
+            canvas.paste(ImageEnhance.Brightness(back).enhance(0.35))
+            canvas.paste(mt.cover_fill(frame, (1080, h)).filter(ImageFilter.UnsharpMask(2, 80, 2)), (0, y))
+        else:
+            canvas.paste(art_fill, (0, drop), fade)
         canvas.paste(Image.new("RGB", canvas.size, black), (0, 0), mt.gradient(canvas.size, True, 190))
         if face:
             add_face(canvas, (0, 1000, 1080, 920), fade_top=260)
-        font = bv.load_font(SHORT_TITLE_SIZE, bv.find_font_path())
-        top = SHORT_TITLE_CAP_TOP - ImageDraw.Draw(canvas).textbbox((0, 0), cfg["text"][0], font=font)[1]
-        text_lines(canvas, cfg["text"], (1080 - SHORT_TITLE_WIDTH) // 2, top, SHORT_TITLE_WIDTH,
-                   SHORT_TITLE_SIZE, center=True)
+        if "stack" in cfg:  # [[text, size, y, accent], ...]: lines of very different sizes
+            for line, size, y, accent in cfg["stack"]:
+                font = bv.load_font(size, bv.find_font_path())
+                y -= ImageDraw.Draw(canvas).textbbox((0, 0), line, font=font)[1]
+                text_lines(canvas, ["", line] if accent else [line], 40, y - (int(size * 1.18) if accent else 0),
+                           1000, size, center=True)
+        else:
+            font = bv.load_font(SHORT_TITLE_SIZE, bv.find_font_path())
+            top = SHORT_TITLE_CAP_TOP - ImageDraw.Draw(canvas).textbbox((0, 0), cfg["text"][0], font=font)[1]
+            text_lines(canvas, cfg["text"], (1080 - SHORT_TITLE_WIDTH) // 2, top, SHORT_TITLE_WIDTH,
+                       SHORT_TITLE_SIZE, center=True)
         overlay = template_layer(LAYER_WORKSHOP_BLOCK if cfg.get("workshop") else LAYER_WATERMARK)
         canvas.paste(overlay, (0, 0), overlay)
+        if "logo" in cfg:  # game logo; "logo_box": [width, x, y], default small at the bottom left
+            logo = Image.open(ROOT / cfg["logo"]).convert("RGBA")
+            width, *at = cfg.get("logo_box", [250, 50, None])
+            logo = logo.resize((width, round(logo.height * width / logo.width)), Image.LANCZOS)
+            at = (at[0], 1660 - logo.height if at[1] is None else at[1])
+            halo = Image.new("L", canvas.size, 0)
+            halo.paste(logo.getchannel("A"), at)
+            canvas.paste((0, 0, 0), (0, 0), halo.filter(ImageFilter.GaussianBlur(12)))
+            canvas.paste(logo, at, logo)
     else:
         canvas = mt.cover_fill(frame, (1280, 720))
         canvas.paste(Image.new("RGB", canvas.size, black), (0, 0), mt.gradient(canvas.size, False, 215))

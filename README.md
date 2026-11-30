@@ -37,6 +37,7 @@ Then follow `docs/setup_checklist.md` (YouTube and Instagram access).
 | `tools/rights_gate.py` | Validates a tip manifest (rights, source, cut <= 60 s, privacy); exit 0 = pass |
 | `tools/build_video.py` | Renders `out/<id>.mp4` 1080x1920 from the cut: blurred-fill fit, headline, source audio, optional `cta` end card (workshop) or animated splash appended after a 1 s fade to black and silence; `--selftest` |
 | `data/brand/` | Local brand images (ignored by git, master copies on Drive) and `thumbs.json` (cover settings) |
+| `tools/announce_clip.py` | "My video is live" clip for Instagram, TikTok and Threads: one frame of it with a push-in and optional logo over the animated `social_live` splash; texts and approval in `videos/<id>/post.json` |
 | `tools/youtube_upload.py` | Private/scheduled upload after owner approval; no hashtags in titles, 3 in the description; tags = manifest `tags` + hashtags + niche and broad from `tags_base.json` |
 | `tools/approval.py` | Owner approval gate: review sheet, approval record, HD and spec checks |
 | `tools/psd_layers.py` | Reads layers of the owner's PSD templates |

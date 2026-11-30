@@ -3,6 +3,7 @@
   "curves-short": {"at": 245.4, "crop": [0.1, 0.2, 0.62, 0.9], "text": ["STOP CURVE", "BLENDING"]},
   "lyra-short": {"at": 46.1, "crop": [0.1, 0.2, 0.82, 0.85], "text": ["MELEE", "COMBO"]},
   "reel-ac-full": {"at": 20.2, "crop": [0.0, 0.0, 0.66, 0.82], "text": ["AC SHADOWS", "REEL"]},
+  "reel-ac-announce": {"from": "reel-ac-full", "short": true, "at": 78.67, "erase": [945, 522, 40, 46], "crop": [0.25, 0.343, 0.802, 0.856], "text": ["LEAD ANIMATOR", "ON AC SHADOWS"], "bright": 1.75, "band": [985, 565], "stack": [["LEAD ANIMATOR ON", 90, 272, false]], "logo_box": [440, 320, 385], "logo": "data/brand/ac-shadows-logo.png"},
   "reel-ac-short": {"at": 10.8, "erase": [958, 534, 26, 36], "crop": [0.23, 0.0, 0.6, 0.93], "text": ["LEAD", "ANIMATOR"], "bright": 1.2, "drop": 380},
   "reel-nec-full": {"at": 0.5, "crop": [0.12, 0.02, 0.92, 0.82], "text": ["NECROMUNDA", "REEL"], "bright": 1.25},
   "reel-nec-short": {"at": 16.25, "crop": [0.56, 0.0, 0.9, 0.78], "text": ["KEYFRAME", "CINEMATICS"], "bright": 1.15, "drop": 520},

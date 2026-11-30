@@ -1,9 +1,9 @@
 {
- "generated_utc": "2026-11-28T20:35:47+00:00",
+ "generated_utc": "2026-11-29T20:45:21+00:00",
  "youtube": {
   "title": "Carlo Animator",
   "subs": 3,
-  "views": 126,
+  "views": 191,
   "videos": 5
  },
  "videos": [
@@ -13,7 +13,7 @@
    "kind": "Short",
    "privacy": "public",
    "when": "2026-11-27T21:00:39Z",
-   "views": 36,
+   "views": 73,
    "likes": 4,
    "comments": 0
   },
@@ -33,8 +33,8 @@
    "kind": "Short",
    "privacy": "public",
    "when": "2026-11-26T17:00:27Z",
-   "views": 16,
-   "likes": 2,
+   "views": 20,
+   "likes": 3,
    "comments": 2
   },
   {
@@ -53,7 +53,7 @@
    "kind": "Long",
    "privacy": "public",
    "when": "2026-11-25T21:56:43Z",
-   "views": 28,
+   "views": 31,
    "likes": 9,
    "comments": 0
   },
@@ -83,7 +83,7 @@
    "kind": "Short",
    "privacy": "public",
    "when": "2026-11-23T21:00:37Z",
-   "views": 36,
+   "views": 41,
    "likes": 2,
    "comments": 0
   },
@@ -155,7 +155,7 @@
    "followers": 3,
    "following": 0,
    "posts": 5,
-   "views": 126,
+   "views": 191,
    "source": "YouTube Data API"
   },
   {

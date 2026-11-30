@@ -277,6 +277,8 @@ def more_line(keyword):
 SOCIAL_SPLASHES = {
     "social_full": [("FULL VIDEO", 128, "white"), ("ON YOUTUBE", 116, "gold"), ("@Carlo-Animator", 58, "white")],
     "social_soon": [("FULL VIDEO SOON", 100, "white"), ("ON YOUTUBE", 116, "gold"), ("@Carlo-Animator", 58, "white")],
+    # announcement post for a long video that just went public (tools/announce_clip.py)
+    "social_live": [("MY REEL IS LIVE", 100, "white"), ("GO WATCH IT", 128, "gold"), ("on YouTube @Carlo-Animator", 58, "white")],
     # workshop ads, all platforms: no Follow step, keyword UNREALZERO
     "workshop": [("UNREAL FOR", 124, "white"), ("ANIMATORS", 124, "gold"), ("workshop at iAnimate", 62, "white")],
 }
