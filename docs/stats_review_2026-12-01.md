@@ -1,6 +1,6 @@
 # Social stats review, 1 Dec 2026
 
-Sources: Metricool brand 8424937 (Facebook, Instagram, TikTok; 1 Nov - 1 Dec), vidIQ public TikTok profile (live check)  and vidIQ YouTube Studio analytics (3 Nov - 1 Dec, 10 credits). Small samples: signals, not conclusions. Metricool history starts 28 Nov (brand joined that day). Threads not pulled.
+Sources: Metricool brand 8424937 (Facebook, Instagram, TikTok; 1 Nov - 1 Dec), vidIQ public TikTok profile (live check)  and vidIQ YouTube Studio analytics (3 Nov - 1 Dec, 10 credits). Small samples: signals, not conclusions. Metricool history starts 28 Nov (brand joined that day). Threads pulled from Metricool.
 
 ## Summary
 | Platform | Status | Key data |
@@ -45,6 +45,13 @@ Sources: Metricool brand 8424937 (Facebook, Instagram, TikTok; 1 Nov - 1 Dec), v
 - Only one live post has 0 views after 2 days: `7711299209886059798` (public, 24 s). Cause unknown (no TikTok access from the cloud): owner checks Account status in the app; if no notice, delete it, since curves (2 Dec) and promo-01 (3 Dec) are scheduled in Metricool.
 - The Necromunda Short of 30 Nov is live: it was missing from Metricool only because of sync delay.
 
+## Threads (Metricool, 23-30 Nov)
+- 148 views over 13 posts, 1 follower, 48 profile views; about 9 likes, 2-3 replies, 2 reposts, 1 quote. Only 8 days of history.
+- By format: image 3 posts / 96 views (curves 25 Nov: 59), video 3 / 29 (AC clip 10 vs 2,531 on Instagram), text 7 / 23.
+- Profile views to followers: 48 to 1.
+- Clean-up candidates (no delete tool available, owner does it by hand): two identical workshop posts on 26 Nov (20:48 and 20:49); three text posts on 29 Nov (two Instagram Story links and "Want to learn more comment UNREALZERO"), likely shared by mistake.
+- Necromunda post of 30 Nov lost the `#` of its first hashtag (`warhammer40k`); fix in future posts (published posts cannot be edited through Metricool).
+
 ## YouTube (vidIQ, 3 Nov - 1 Dec)
 | Video | Views | Engaged views | Avg view % | Subs |
 |---|---|---|---|---|
@@ -67,4 +74,5 @@ Sources: Metricool brand 8424937 (Facebook, Instagram, TikTok; 1 Nov - 1 Dec), v
 1. Re-measure on 7 Dec (about 15 posts per platform).
 2. Micro-tip Shorts of 20-30 s, result and hook in the first 3 s, all platforms.
 3. Facebook: auto-copy of the Instagram Reel, no extra work.
-4. Owner checks TikTok Account status for `7711299209886059798` (0 views), and confirms the 25 Nov curves promo (244 views) was deleted.
+4. Threads: images with a hook and the YouTube link, several topic tags per post (owner decision), no video re-uploads; compare on 7 Dec.
+5. Owner checks TikTok Account status for `7711299209886059798` (0 views), and confirms the 25 Nov curves promo (244 views) was deleted.

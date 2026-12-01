@@ -118,3 +118,4 @@
 - 1 Dec 2026 (owner): the UEFN Mannequin shares the UE5 Mannequin skeleton, so the retarget setup is the usual one; viewers get it from the Animation Sample Project (mention in the video).
 - 1 Dec 2026 (owner): retargeting is taught in two modes: manual (three assets: source IK Rig auto-created for the Mannequin, target IK Rig, IK Retargeter) and one-click with edits; the video explains why both exist (easy characters vs hand steps). Shots S70-S92 replace the old chapters 7-9; total about 60:00.
 - 1 Dec 2026 (owner): Metricool is the source for Facebook, Instagram, TikTok and Threads performance; vidIQ stays for YouTube analytics and research only (Metricool YouTube video fields are deprecated; vidIQ analytics cost credits).
+- 1 Dec 2026 (owner): Threads posts are images with a hook text and the YouTube link, no video re-uploads; keep several topic tags per post (Claude's one-tag advice came from platform guidance, not our data); compare results on 7 Dec.
