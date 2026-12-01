@@ -2,7 +2,7 @@
 
 Status: draft outline for the owner. Not recorded. `videos/character-import-tutorial/spec.json` is gate 0 (unchecked).
 Language: English for everything in the video (narration, overlays, title, description). Chat stays Spanish.
-Length: about 58-60 min (a little shorter is fine). Tutorial mode: every click is named and shown as an overlay. This overrides the 12-16 min long format in `docs/script_format.md`; the result-first opening, credibility reel, workshop pitch and "visual change every 15 s" still apply.
+Length: about 59-60 min (a little shorter is fine). Tutorial mode: every click is named and shown as an overlay. This overrides the 12-16 min long format in `docs/script_format.md`; the result-first opening, credibility reel, workshop pitch and "visual change every 15 s" still apply.
 Keyword: `UNREAL`. Workshop link in the first two description lines.
 
 ## Assumptions to confirm (owner dictation was speech-to-text)
@@ -24,11 +24,11 @@ Keyword: `UNREAL`. Workshop link in the first two description lines.
 | 16:00-26:00 | 4. Fix the hierarchy in the engine | Add `root` at the top and re-parent `Hips`; add IK bones (`ik_foot_root`, `ik_foot_l/r`, `ik_hand_root`, `ik_hand_gun`, `ik_hand_l/r`) with correct transforms and parents; match them to the foot/hand bones; verify with a test animation. Overlay each click and each field value |
 | 26:00-30:00 | 5. DCC option (Blender) | Add the `root` bone in Blender (armature, edit mode, extrude, parent Hips, apply transforms), export FBX with the right settings, re-import and compare. Explain why root is the one that matters most |
 | 30:00-42:00 | 6. Physics Asset | Generate bodies, choose primitive and weights, fix body sizes and overlaps, set mass distribution, build constraints, angular limits per joint (spine, neck, shoulders, elbows, knees), stiffness and damping, disable self-collision where needed, simulate in the Physics Asset Editor, tune until it feels human, not a rag doll; then a gameplay test with ragdoll on hit |
-| 42:00-47:00 | 7. IK Rigs | IK Rig for the Mannequin and for the Mixamo character, solver, goals, retarget root, retarget chains (spine, arms, legs, fingers, head) with matching names |
-| 47:00-51:00 | 8. Real-time retargeting | AnimBP with Retarget Pose From Mesh, Mannequin as source, tuning chain settings, pose alignment |
-| 51:00-56:00 | 9. Offline retargeting | IK Retargeter asset, retarget pose edit (match A-pose to T-pose), batch Export Animations, fix common problems (feet sliding, floating, twisted limbs) |
-| 56:00-58:30 | 10. Why the fixes matter | Compare transferred animations with and without root and IK bones; locomotion and foot IK now work |
-| 58:30-59:30 | Ending | Result again, stress test, workshop pitch, comment `UNREAL` |
+| 42:00-49:00 | 7. Manual retargeting setup | The three assets: source IK Rig (UEFN Mannequin, created almost automatically), target IK Rig (Mixamo) with retarget root, solver, goals, matching chains, then the IK Retargeter and its retarget pose |
+| 49:00-52:00 | 8. Real-time retargeting | AnimBP with Retarget Pose From Mesh; the owner's workshop locomotion drives the Mixamo character (spoiler and short workshop call) |
+| 52:00-57:30 | 9. Offline retargeting and one-click mode | Export Animations and fixes; one-click mode with its edits; why both modes exist (easy characters vs hand steps) |
+| 57:30-59:00 | 10. Why the fixes matter | Compare transferred animations with and without root and IK bones |
+| 59:00-60:00 | Ending | Result again, stress test, workshop pitch, comment `UNREAL` |
 
 ## Overlay plan (editing)
 - Fixed step counter bottom-left: "Chapter 4 - Step 7/12".

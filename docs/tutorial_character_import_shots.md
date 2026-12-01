@@ -1,6 +1,6 @@
 # Shot list: Character import tutorial (record on the fly, cut by shot)
 
-Companion of `docs/tutorial_character_import.md`. Narration is improvised in English; this list only fixes where each take starts and ends. Total about 59:30.
+Companion of `docs/tutorial_character_import.md`. Narration is improvised in English; this list only fixes where each take starts and ends. Total about 60:00.
 
 ## Recording rules
 1. One shot = one take, 1-4 min (the longest, 4 min, is only chapter 4's). If you slip, stop, wait 3 s in silence, say "again" and restart the shot from its start; no need to restart the whole video.
@@ -66,28 +66,32 @@ No problem to fix here: each result shows the common tutorial setup next to this
 | S65 | 1:30 | Snap_S64 | Mass distribution, damping, stiffness; simulate in the editor | **Snap_S65** |
 | S66 | 1:00 | Snap_S65 | Gameplay test: ragdoll on hit; show before vs after | Ragdoll on the floor |
 
-## Chapter 7: IK Rigs (42:00-47:00)
+## Chapter 7: Retargeting, manual mode with three assets (42:00-49:00)
+The three assets: source IK Rig (Mannequin, created almost automatically), target IK Rig (Mixamo), IK Retargeter.
 | Shot | Length | State in | Do and say | State out |
 |---|---|---|---|---|
-| S70 | 2:30 | Snap_S65 | Create the Mixamo IK Rig, add solver and goals; show the Mannequin IK Rig | **Snap_S70** |
-| S71 | 2:30 | Snap_S70 | Retarget chains: spine, arms, legs, head, fingers; names must match | **Snap_S71** |
+| S70 | 1:30 | Snap_S65, Animation Sample Project Mannequin available | Source IK Rig for the Mannequin: auto-created, check its chains. Say viewers get the Mannequin from the Animation Sample Project | **Snap_S70** |
+| S71 | 2:00 | Snap_S70 | Target IK Rig for the Mixamo character: new asset, retarget root, solver, goals | **Snap_S71** |
+| S72 | 2:00 | Snap_S71 | Retarget chains: spine, arms, legs, head, fingers; names must match the source | **Snap_S72** |
+| S73 | 1:30 | Snap_S72 | Third asset: the IK Retargeter, source and target, retarget pose alignment | **Snap_S73** |
 
-## Chapter 8: Real-time retargeting (47:00-51:00)
+## Chapter 8: Real-time retargeting (49:00-52:00)
 | Shot | Length | State in | Do and say | State out |
 |---|---|---|---|---|
-| S80 | 2:00 | Snap_S71 | AnimBP with Retarget Pose From Mesh, Mannequin as source | **Snap_S80** |
-| S81 | 2:00 | Snap_S80 | Tune chain settings and pose alignment; show it moving in game | **Snap_S81** |
+| S80 | 1:30 | Snap_S73 | AnimBP with Retarget Pose From Mesh, Mannequin as source | **Snap_S80** |
+| S81 | 1:30 | Snap_S80 | Play the owner's workshop locomotion on the Mannequin and see the Mixamo character follow; short workshop call (a spoiler of the locomotion built there) | **Snap_S81** |
 
-## Chapter 9: Offline retargeting (51:00-56:00)
+## Chapter 9: Offline retargeting and one-click mode (52:00-57:30)
 | Shot | Length | State in | Do and say | State out |
 |---|---|---|---|---|
-| S90 | 2:30 | Snap_S81 | Create the IK Retargeter, edit the retarget pose | **Snap_S90** |
-| S91 | 2:30 | Snap_S90 | Export animations, fix sliding, floating, twisted limbs | Exported animations |
+| S90 | 2:30 | Snap_S81 | Offline: Export Animations from the IK Retargeter; fix sliding, floating, twisted limbs | Exported animations |
+| S91 | 2:00 | Fresh copy of the Mixamo character with no rigs (set up off camera) | One-click mode: auto-setup the rigs and retargeter in one step, then the edits it needs (chains, pose). Verify the exact menu path in 5.8 | One-click result working |
+| S92 | 1:00 | Same | Why both modes exist: one-click for characters that retarget easily, manual three-asset mode when the character needs hand steps | Both results side by side |
 
-## Chapter 10: Why it matters and ending (56:00-59:30)
+## Chapter 10: Why it matters and ending (57:30-60:00)
 | Shot | Length | State in | Do and say | State out |
 |---|---|---|---|---|
-| S100 | 2:30 | Exported animations | Compare transfers with and without root and IK bones; locomotion and foot IK now work | Side by side frozen |
+| S100 | 1:30 | Exported animations | Transferred animations with and without root and IK bones; locomotion and foot IK now work | Side by side frozen |
 | S101 | 1:00 | Same | Result again, stress test, workshop pitch, comment `UNREAL` | End |
 
 ## Overlays
