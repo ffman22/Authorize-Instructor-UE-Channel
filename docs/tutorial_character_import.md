@@ -15,10 +15,10 @@ Keyword: `UNREAL`. Workshop link in the first two description lines.
 | Time | Chapter | Content |
 |---|---|---|
 | 0:00-0:03 | Hook | Gameplay clip: the imported Mixamo character driven by real-time retargeting in the engine. Text: "Import any character in Unreal" |
-| 0:03-0:10 | Open loop | "By the end, your imported character follows animation correctly for advanced systems" |
+| 0:03-0:10 | Open loop | "Three results by the end: live retargeted gameplay, a ragdoll that feels human, and a skeleton ready for advanced systems" |
 | 0:10-0:23 | Credibility reel | 11-13 s sizzle (project reel), no bio pause |
 | 0:23-0:35 | Workshop pitch | Unreal for Animators, link and `UNREAL` |
-| 0:35-4:00 | 1. Result comparison | Second clip: character imported as in basic tutorials vs imported in this tutorial (root and IK bones added), both following the animation. Then context on root and IK bones and the advanced systems that need them (no "broken" framing) |
+| 0:35-4:00 | 1. The three results | Result 2: Physics Asset simulated vs default or common-tutorial one; result 3: animation Sequence editor, character imported as in common tutorials (no root, no IK bones) vs with root and IK bones. Then IK context and roadmap. Result 1 (gameplay with real-time retargeting) is the hook. Order: gameplay, physics, root and IK (most to least eye-catching) |
 | 4:00-11:00 | 2. Import | Download settings from Mixamo, FBX import dialog option by option (Skeletal Mesh, Skeleton, Import Mesh, Import Animations, Convert Scene, Force Front X Axis, Use T0 as ref pose, Normals, Materials), what the imported assets are, check scale and orientation |
 | 11:00-16:00 | 3. Skeleton inspection | Open Skeleton Editor, read the hierarchy, compare with the Mannequin, show where root and IK bones should live, bone naming convention |
 | 16:00-26:00 | 4. Fix the hierarchy in the engine | Add `root` at the top and re-parent `Hips`; add IK bones (`ik_foot_root`, `ik_foot_l/r`, `ik_hand_root`, `ik_hand_gun`, `ik_hand_l/r`) with correct transforms and parents; match them to the foot/hand bones; verify with a test animation. Overlay each click and each field value |

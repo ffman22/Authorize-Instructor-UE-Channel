@@ -11,18 +11,20 @@ Companion of `docs/tutorial_character_import.md`. Narration is improvised in Eng
 6. Keep the editor at one resolution (1080p or higher, no SD) and the same layout in all shots.
 7. Record order does not have to match video order: record S00 and S01 last.
 
-## Chapter 0: Opening (0:00-0:35)
+## Chapter 0: Opening, three results (0:00-0:35)
+Order of the three results, most to least eye-catching: 1 gameplay, 2 physics, 3 root and IK bones.
 | Shot | Time | Content | State out |
 |---|---|---|---|
-| S00 | 0:00-0:10 | Hook, clip 1: gameplay of the imported Mixamo character driven by real-time retargeting in the engine (Mannequin animations on it, locomotion, maybe ragdoll). Record at the end, with the finished project | Character running in the level |
-| S01 | 0:10-0:35 | Credibility reel, workshop pitch (Unreal for Animators, `UNREAL`), open loop: "by the end, your imported character follows animation correctly for advanced systems" | Empty editor, project open |
+| S00 | 0:00-0:10 | Result 1 (hook): gameplay of the imported Mixamo character driven by real-time retargeting in the engine. Record at the end, with the finished project | Character running in the level |
+| S01 | 0:10-0:35 | Credibility reel, workshop pitch (Unreal for Animators, `UNREAL`), open loop: "three results by the end" | Empty editor, project open |
 
-## Chapter 1: Result comparison (0:35-4:00)
-No problem to fix here: the goal is to show how a character is imported in a basic tutorial versus in this one.
+## Chapter 1: The three results (0:35-4:00)
+No problem to fix here: each result shows the common tutorial setup next to this tutorial's. Record after the project is finished (snapshots S44 and S65 and the final level).
 | Shot | Length | State in | Do and say | State out |
 |---|---|---|---|---|
-| S10 | 2:00 | Level with two copies of the character: basic import (no extra bones) and this tutorial's import (root and IK bones added), same animation playing | Clip 2: show both following the animation, side by side. Say what you will build, no judgment of the basic one | Both characters frozen mid-animation |
-| S11 | 1:25 | Same | Context for IK: what root and IK bones are, what advanced systems (locomotion, foot IK, weapon hand IK, clean retargeting) need from them | Skeleton Editor closed |
+| S10 | 1:15 | Result 2: Physics Asset Editor or level with two ragdolls: default or common-tutorial Physics Asset vs the one built in chapter 6 | Simulate both, same drop or hit. Say it is the final result of the workshop; no judgment of the default | Both ragdolls resting |
+| S11 | 1:10 | Result 3: animation Sequence editor (animation interface) with two copies of the character: imported as in common tutorials (no root, no IK bones) vs with root and IK bones | Show the skeleton tree and the same animation on both; point at the extra bones | Both skeleton trees visible, animation paused |
+| S12 | 1:00 | Same | Context for IK: what root and IK bones are and which advanced systems (locomotion, foot IK, weapon hand IK, clean retargeting) need them. Then the roadmap of the chapters | Skeleton Editor closed |
 
 ## Chapter 2: Import (4:00-11:00)
 | Shot | Length | State in | Do and say | State out |
