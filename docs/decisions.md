@@ -111,3 +111,4 @@
 - 29 Nov 2026 (owner): iAnimate's Instagram is `ianimate_workshop`; added to `ig_collaborators` of workshop-promo-01..04 only (not the template). Invitation is sent at publish; live posts by hand.
 
 - 1 Dec 2026 (owner): new long tutorial (about 59 min, Gold Instructor revalidation) on character import, root and IK bones, ragdoll Physics Asset and IK retargeting. Entirely in English (narration, overlays, texts). Tutorial mode with click-by-click overlays overrides the 12-16 min long format. Outline: `docs/tutorial_character_import.md`.
+- 1 Dec 2026 (owner): the character import tutorial is improvised on the fly, not scripted; Claude splits it into shots with start and end states (`docs/tutorial_character_import_shots.md`) so errors cost one take, not the whole video.

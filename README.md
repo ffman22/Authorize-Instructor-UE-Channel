@@ -35,6 +35,7 @@ Then follow `docs/setup_checklist.md` (YouTube and Instagram access).
 | `docs/decisions.md` | Decisions log |
 | `docs/handoff.md` | Checkpoint |
 | `docs/tutorial_character_import.md` | Outline of the 59-min English tutorial (character import, skeleton fixes, ragdoll, retargeting); spec in `videos/character-import-tutorial/` |
+| `docs/tutorial_character_import_shots.md` | Shot list of the character import tutorial: takes, start and end states, snapshots |
 | `videos/_template/manifest.json` | Copy this to start a Short (one tip, one cut of one own video) |
 | `tools/rights_gate.py` | Validates a tip manifest (rights, source, cut <= 60 s, privacy); exit 0 = pass |
 | `tools/build_video.py` | Renders `out/<id>.mp4` 1080x1920 from the cut: blurred-fill fit, headline, source audio, optional `cta` end card (workshop) or animated splash appended after a 1 s fade to black and silence; `--selftest` |
