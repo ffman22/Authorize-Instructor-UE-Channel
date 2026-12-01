@@ -11,7 +11,7 @@ Checkpoint (27 Nov 2026, evening; overwrite at every recap):
 - Gemini: hook fires; `gemini_review.py` works; images need billing (free quota 0). Result-first drafts (trailer, social vertical, series 1-3): credits and 7 series confirmed; owner reviews tone, then records.
 - Editor pilot (herk-edit-kit) not approved; needs which video. Whisper test notes: `docs/decisions.md`.
 - Stats review (28 Nov) saved in `docs/stats_review_2026-11-28.md`: proposals await owner decision; Instagram Reels public data added; retention still missing (Metricool brand 8424937 linked but empty until history syncs; vidIQ linked to @carlo.animator by username only).
-- Stats review (1 Dec) saved in `docs/stats_review_2026-12-01.md` (first with Facebook; Metricool now has retention and skip rate). Owner to check: three 0-view TikTok posts, missing 30 Nov Necromunda TikTok. Re-measure 7 Dec. Threads not pulled.
+- Stats review (1 Dec) saved in `docs/stats_review_2026-12-01.md` (first with Facebook; Metricool now has retention and skip rate). TikTok live check (1 Dec): 6 posts, 263 views (Metricool 436 counts deleted posts); Necromunda 30 Nov is live (71 views). Owner to check Account status for `7711299209886059798` (0 views, delete if no notice) and confirm the 25 Nov curves promo (244 views) was deleted. Re-measure 7 Dec. Threads not pulled.
 - Reference Short analysis (J0UkQu53Lso, format lessons only) in `docs/analysis/`.
 - Kit 0.5.1 recorded (agents-office 0.2.1 fix): on the PC start a new session so install-mods pulls the plugin, then retry `/agentes-office`.
 - Open: yt-dlp vs never-rip rule; Drive for Desktop missing, media not synced.

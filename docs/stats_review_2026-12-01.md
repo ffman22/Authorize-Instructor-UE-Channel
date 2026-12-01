@@ -1,13 +1,13 @@
 # Social stats review, 1 Dec 2026
 
-Sources: Metricool brand 8424937 (Facebook, Instagram, TikTok; 1 Nov - 1 Dec) and vidIQ YouTube Studio analytics (3 Nov - 1 Dec, 10 credits). Small samples: signals, not conclusions. Metricool history starts 28 Nov (brand joined that day). Threads not pulled.
+Sources: Metricool brand 8424937 (Facebook, Instagram, TikTok; 1 Nov - 1 Dec), vidIQ public TikTok profile (live check)  and vidIQ YouTube Studio analytics (3 Nov - 1 Dec, 10 credits). Small samples: signals, not conclusions. Metricool history starts 28 Nov (brand joined that day). Threads not pulled.
 
 ## Summary
 | Platform | Status | Key data |
 |---|---|---|
 | Facebook (new, Page 1476992758828392) | 21 followers in 3 days, 1 Reel | Necromunda Reel: 197 views, 5 s average watch, 1 comment, 0 likes; reach shows 0 (not synced yet) |
 | Instagram @carlo.animator | Main engine: 4,607 views over 6 Reels (about 1.6K on 28 Nov) | AC Shadows (27 Nov): 2,531 views, 1,982 reach, 31 likes, 7 saves |
-| TikTok | about 436 views over 8 posts (about 350 on 28 Nov) | 98.6% For You, 0% search; full-watch rate about 0.1%; average watch 1-5 s |
+| TikTok | 263 views over 6 live posts (public profile, 1 Dec); Metricool still counts 436 including deleted posts | 98.6% For You, 0% search; full-watch rate about 0.1%; average watch 1-5 s |
 | YouTube @carlo-animator | 183 views in 28 days (per-video rows) | 100 views from search; Shorts: AC `VLqWpu-oKA4` 64, Lyra `a-LFa0dxDCM` 41, curves `f-_v3SD4Kv8` 28 |
 
 ## Facebook
@@ -30,19 +30,20 @@ Sources: Metricool brand 8424937 (Facebook, Instagram, TikTok; 1 Nov - 1 Dec) an
 - Workshop Reel (26 s) has the best like rate (4.3%); 50-58 s Reels hold worse.
 - Comments: 3 across 6 Reels. The keyword CTA in captions does not produce comments.
 
-## TikTok (Metricool)
+## TikTok (live public profile, vidIQ, 1 Dec; Metricool data for watch time)
 | Post | Posted | Views | Likes | Avg watch |
 |---|---|---|---|---|
-| Curve-values promo (raw YouTube URL caption) | 25 Nov | 244 | 0 | 2 s |
-| AC lead gameplay | 27 Nov | 72 | 0 | 5 s |
-| AC "now live" | 29 Nov | 66 | 0 | 1 s |
-| UEFN bootcamp | 28 Nov | 52 | 0 | 2 s |
-| Lyra melee combo | 23 Nov | 2 | 1 | - |
-| Workshop, curves, "Build a full animation system" (29 Nov 21:00) | 24-29 Nov | 0 | 0 | - |
+| Necromunda keyframe cinematics (`7714073541032824097`) | 30 Nov | 71 | 3 | - |
+| AC "now live" (`7713717991120129313`) | 29 Nov | 66 | 1 | 1 s |
+| "Build a full animation system" (`7711299209886059798`) | 29 Nov | 0 | 0 | - |
+| UEFN bootcamp (`7713232810571468065`) | 28 Nov | 52 | 0 | 2 s |
+| AC lead gameplay (`7712950633929657622`) | 27 Nov | 72 | 0 | 5 s |
+| Lyra melee combo (`7711296088036134166`) | 23 Nov | 2 | 1 | - |
 
+- Live total: 263 views. Metricool shows 436 because it still counts posts no longer on the profile: curves (24 Nov, 0 views) and workshop (26 Nov, 0 views), both deleted 28 Nov (restorable 30 days), and the curves promo of 25 Nov (244 views), which is also not on the profile (owner to confirm it was deleted).
 - Audience is cold For You traffic, not animators (0% search, average watch 1-5 s).
-- Three posts still at 0 views: check privacy or review status.
-- The Necromunda Short scheduled 30 Nov is not in the data: check TikTok.
+- Only one live post has 0 views after 2 days: `7711299209886059798` (public, 24 s). Cause unknown (no TikTok access from the cloud): owner checks Account status in the app; if no notice, delete it, since curves (2 Dec) and promo-01 (3 Dec) are scheduled in Metricool.
+- The Necromunda Short of 30 Nov is live: it was missing from Metricool only because of sync delay.
 
 ## YouTube (vidIQ, 3 Nov - 1 Dec)
 | Video | Views | Engaged views | Avg view % | Subs |
@@ -66,4 +67,4 @@ Sources: Metricool brand 8424937 (Facebook, Instagram, TikTok; 1 Nov - 1 Dec) an
 1. Re-measure on 7 Dec (about 15 posts per platform).
 2. Micro-tip Shorts of 20-30 s, result and hook in the first 3 s, all platforms.
 3. Facebook: auto-copy of the Instagram Reel, no extra work.
-4. Check the three 0-view TikTok posts and the missing 30 Nov Necromunda post.
+4. Owner checks TikTok Account status for `7711299209886059798` (0 views), and confirms the 25 Nov curves promo (244 views) was deleted.
