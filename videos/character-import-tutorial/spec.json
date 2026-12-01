@@ -1,0 +1,26 @@
+{
+  "engine_and_version": "Unreal Engine 5 (exact minor version to confirm before recording; Skeleton Editing tools differ by version)",
+  "core_technical_thesis": "A Mixamo character imported as-is has no root bone and no IK bones; add them in the engine, then build a ragdoll-ready Physics Asset and an IK Rig retarget so Mannequin animations transfer cleanly, live and offline",
+  "format": "long-tutorial",
+  "target_length_min": "58-60",
+  "language": "English (mandatory, narration, overlays, titles, description)",
+  "comment_keyword": "UNREAL",
+  "shown_in_video": [
+    "Importing the Mixamo FBX and the import settings that matter",
+    "Fixing the bone hierarchy: adding root and IK bones inside Unreal",
+    "Adding a root bone in Blender (DCC option)",
+    "Building a natural ragdoll Physics Asset (bodies, constraints, limits, mass, damping)",
+    "Building IK Rigs for the Mannequin and the Mixamo character with retarget chains",
+    "Real-time retargeting in an Animation Blueprint",
+    "Offline retargeting with the IK Retargeter and exporting animations",
+    "Why root and IK bones matter for locomotion and for clean transferred animations"
+  ],
+  "not_in_video": [
+    "Rigging or skinning from scratch",
+    "Mixamo auto-rigger walkthrough",
+    "Control Rig authoring"
+  ],
+  "verified_timestamps": {},
+  "candidate_thumbnail_timestamps": [],
+  "owner_checked": false
+}

@@ -16,3 +16,5 @@ Checkpoint (27 Nov 2026, evening; overwrite at every recap):
 - Open: yt-dlp vs never-rip rule; Drive for Desktop missing, media not synced.
 - Older: YouTube API audit (`q-yt-audit`); Instagram highlights; ffman22 collaborator invites; plan in `docs/instagram_plan.md`.
 - 29 Nov 2026: `related_video` and `hook_text` added (template, curves-short, approval sheet). Pending: owner approves the sheet for curves Short (`f-_v3SD4Kv8`: Related Video to `CYHdjr9YwV0`, hook text), then set the link in Studio by hand. `approval.py check curves-short` already fails here (render and thumbnail missing in the cloud; the video was re-cut 28 Nov), so rebuild before the sheet. Check live which long copy is `CYHdjr9YwV0` before any delete or retitle.
+
+- 1 Dec 2026: tutorial outline and `spec.json` for `character-import-tutorial` drafted (English video). Owner to confirm assumptions (Mixamo, IK bones, Unreal version) and approve outline; then narration and click-by-click script.

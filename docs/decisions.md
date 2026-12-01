@@ -109,3 +109,5 @@
 - 29 Nov 2026 (owner): `serberox` (his wife, shares his Reels and stories) joins `ffman22` as default Instagram collaborator in the template and promo-01..04.
 - 29 Nov 2026 (owner): `ffman22` and `serberox` are collaborators on every manifest, not only the workshop ones (`ig_collaborators`). Applies to Reels published from now on; live ones are invited by hand.
 - 29 Nov 2026 (owner): iAnimate's Instagram is `ianimate_workshop`; added to `ig_collaborators` of workshop-promo-01..04 only (not the template). Invitation is sent at publish; live posts by hand.
+
+- 1 Dec 2026 (owner): new long tutorial (about 59 min, Gold Instructor revalidation) on character import, root and IK bones, ragdoll Physics Asset and IK retargeting. Entirely in English (narration, overlays, texts). Tutorial mode with click-by-click overlays overrides the 12-16 min long format. Outline: `docs/tutorial_character_import.md`.
