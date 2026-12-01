@@ -14,14 +14,15 @@ Companion of `docs/tutorial_character_import.md`. Narration is improvised in Eng
 ## Chapter 0: Opening (0:00-0:35)
 | Shot | Time | Content | State out |
 |---|---|---|---|
-| S00 | 0:00-0:10 | Hook: Mannequin animation on the fixed Mixamo character, then ragdoll fall. Reuse footage from S66 and S81 | Ragdoll on the floor |
-| S01 | 0:10-0:35 | Credibility reel, workshop pitch (Unreal for Animators, `UNREAL`), open loop | Empty editor, project open |
+| S00 | 0:00-0:10 | Hook, clip 1: gameplay of the imported Mixamo character driven by real-time retargeting in the engine (Mannequin animations on it, locomotion, maybe ragdoll). Record at the end, with the finished project | Character running in the level |
+| S01 | 0:10-0:35 | Credibility reel, workshop pitch (Unreal for Animators, `UNREAL`), open loop: "by the end, your imported character follows animation correctly for advanced systems" | Empty editor, project open |
 
-## Chapter 1: The problem (0:35-4:00)
+## Chapter 1: Result comparison (0:35-4:00)
+No problem to fix here: the goal is to show how a character is imported in a basic tutorial versus in this one.
 | Shot | Length | State in | Do and say | State out |
 |---|---|---|---|---|
-| S10 | 2:00 | Project with raw Mixamo character already imported (prepare off camera) | Show the character in a level playing a Mannequin locomotion animation: no root, broken retarget, feet sliding | Broken result frozen |
-| S11 | 1:25 | Same | Explain root bone (locomotion, root motion), IK bones (foot IK, weapon hand) and why retargeting needs them | Skeleton Editor closed |
+| S10 | 2:00 | Level with two copies of the character: basic import (no extra bones) and this tutorial's import (root and IK bones added), same animation playing | Clip 2: show both following the animation, side by side. Say what you will build, no judgment of the basic one | Both characters frozen mid-animation |
+| S11 | 1:25 | Same | Context for IK: what root and IK bones are, what advanced systems (locomotion, foot IK, weapon hand IK, clean retargeting) need from them | Skeleton Editor closed |
 
 ## Chapter 2: Import (4:00-11:00)
 | Shot | Length | State in | Do and say | State out |

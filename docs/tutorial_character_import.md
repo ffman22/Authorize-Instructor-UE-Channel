@@ -14,11 +14,11 @@ Keyword: `UNREAL`. Workshop link in the first two description lines.
 ## Timeline (about 59 min)
 | Time | Chapter | Content |
 |---|---|---|
-| 0:00-0:03 | Hook | Mannequin animation playing on the fixed Mixamo character plus a ragdoll falling naturally. Text: "Fix any imported character" |
-| 0:03-0:10 | Open loop | "By the end, one Mixamo character gets a root, IK bones, a real ragdoll and live plus offline retargeting" |
+| 0:00-0:03 | Hook | Gameplay clip: the imported Mixamo character driven by real-time retargeting in the engine. Text: "Import any character in Unreal" |
+| 0:03-0:10 | Open loop | "By the end, your imported character follows animation correctly for advanced systems" |
 | 0:10-0:23 | Credibility reel | 11-13 s sizzle (project reel), no bio pause |
 | 0:23-0:35 | Workshop pitch | Unreal for Animators, link and `UNREAL` |
-| 0:35-4:00 | 1. The problem | What a raw Mixamo skeleton lacks (no root, no IK bones), what breaks: locomotion, root motion, foot IK, retargeting. Show the broken result first |
+| 0:35-4:00 | 1. Result comparison | Second clip: character imported as in basic tutorials vs imported in this tutorial (root and IK bones added), both following the animation. Then context on root and IK bones and the advanced systems that need them (no "broken" framing) |
 | 4:00-11:00 | 2. Import | Download settings from Mixamo, FBX import dialog option by option (Skeletal Mesh, Skeleton, Import Mesh, Import Animations, Convert Scene, Force Front X Axis, Use T0 as ref pose, Normals, Materials), what the imported assets are, check scale and orientation |
 | 11:00-16:00 | 3. Skeleton inspection | Open Skeleton Editor, read the hierarchy, compare with the Mannequin, show where root and IK bones should live, bone naming convention |
 | 16:00-26:00 | 4. Fix the hierarchy in the engine | Add `root` at the top and re-parent `Hips`; add IK bones (`ik_foot_root`, `ik_foot_l/r`, `ik_hand_root`, `ik_hand_gun`, `ik_hand_l/r`) with correct transforms and parents; match them to the foot/hand bones; verify with a test animation. Overlay each click and each field value |

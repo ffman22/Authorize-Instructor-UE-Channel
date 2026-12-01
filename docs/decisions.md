@@ -112,3 +112,4 @@
 
 - 1 Dec 2026 (owner): new long tutorial (about 59 min, Gold Instructor revalidation) on character import, root and IK bones, ragdoll Physics Asset and IK retargeting. Entirely in English (narration, overlays, texts). Tutorial mode with click-by-click overlays overrides the 12-16 min long format. Outline: `docs/tutorial_character_import.md`.
 - 1 Dec 2026 (owner): the character import tutorial is improvised on the fly, not scripted; Claude splits it into shots with start and end states (`docs/tutorial_character_import_shots.md`) so errors cost one take, not the whole video.
+- 1 Dec 2026 (owner): the tutorial has no "problem" to fix. Opening clip 1 = gameplay with real-time retargeting (attention); clip 2 = basic-tutorial import vs this tutorial's import with the extra bones, both following the animation; IK context is explained there.
