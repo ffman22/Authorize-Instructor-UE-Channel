@@ -1,5 +1,5 @@
 {
-  "engine_and_version": "Unreal Engine 5 (exact minor version to confirm before recording; Skeleton Editing tools differ by version)",
+  "engine_and_version": "Unreal Engine 5.8 (owner's installed version)",
   "core_technical_thesis": "A Mixamo character imported as-is has no root bone and no IK bones; add them in the engine, then build a ragdoll-ready Physics Asset and an IK Rig retarget so Mannequin animations transfer cleanly, live and offline",
   "format": "long-tutorial",
   "target_length_min": "58-60",

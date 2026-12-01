@@ -8,8 +8,8 @@ Keyword: `UNREAL`. Workshop link in the first two description lines.
 ## Assumptions to confirm (owner dictation was speech-to-text)
 - "examen" read as Mixamo character ("the Mixamo character" in the retarget part).
 - "Haiku" read as IK (IK bones: `ik_foot_root`, `ik_foot_l/r`, `ik_hand_root`, `ik_hand_gun`, `ik_hand_l/r`; "Haiku rig" = IK Rig).
-- Retarget direction: UE Mannequin animations to the Mixamo character.
-- Which Unreal version to record in (the tools to add bones in the editor depend on it).
+- Retarget direction (confirmed): Mannequin animations to the Mixamo character. Source: the UEFN Mannequin playing one of the owner's workshop locomotion sets (a spoiler of the workshop, with a short workshop call during the retargeting chapters). To confirm: the UEFN Mannequin skeleton differs from the UE5 one, so the source IK Rig needs its own chains.
+- Unreal version (confirmed): 5.8. The owner works alone, no MCP needed.
 
 ## Timeline (about 59 min)
 | Time | Chapter | Content |
