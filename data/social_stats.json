@@ -1,19 +1,29 @@
 {
- "generated_utc": "2026-12-01T09:42:41+00:00",
+ "generated_utc": "2026-12-02T09:51:41+00:00",
  "youtube": {
   "title": "Carlo Animator",
   "subs": 5,
-  "views": 234,
+  "views": 279,
   "videos": 7
  },
  "videos": [
+  {
+   "id": "hdV5bEUChys",
+   "title": "AAA UE5 Secret: Clean Up State Transitions",
+   "kind": "Short",
+   "privacy": "private",
+   "when": "2026-12-03T17:00:00Z",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
   {
    "id": "5LVCkL862zw",
    "title": "Keyframe cinematics in Necromunda: Hired Gun #shorts",
    "kind": "Short",
    "privacy": "public",
    "when": "2026-11-30T21:00:12Z",
-   "views": 9,
+   "views": 78,
    "likes": 2,
    "comments": 0
   },
@@ -23,7 +33,7 @@
    "kind": "Long",
    "privacy": "public",
    "when": "2026-11-29T21:00:33Z",
-   "views": 19,
+   "views": 24,
    "likes": 7,
    "comments": 0
   },
@@ -33,7 +43,7 @@
    "kind": "Short",
    "privacy": "public",
    "when": "2026-11-27T21:00:39Z",
-   "views": 82,
+   "views": 96,
    "likes": 4,
    "comments": 1
   },
@@ -53,7 +63,7 @@
    "kind": "Short",
    "privacy": "public",
    "when": "2026-11-26T17:00:27Z",
-   "views": 23,
+   "views": 24,
    "likes": 3,
    "comments": 2
   },
@@ -83,7 +93,7 @@
    "kind": "Short",
    "privacy": "public",
    "when": "2026-11-24T21:00:39Z",
-   "views": 34,
+   "views": 35,
    "likes": 3,
    "comments": 0
   },
@@ -93,7 +103,7 @@
    "kind": "Short",
    "privacy": "public",
    "when": "2026-11-23T21:00:37Z",
-   "views": 50,
+   "views": 58,
    "likes": 2,
    "comments": 0
   },
@@ -155,7 +165,7 @@
    "followers": 5,
    "following": 0,
    "posts": 7,
-   "views": 234,
+   "views": 279,
    "source": "YouTube Data API"
   },
   {
