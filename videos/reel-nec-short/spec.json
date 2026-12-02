@@ -1,0 +1,24 @@
+{
+  "engine_and_version": "Not stated in the repo; the owner has not confirmed it, so no engine is named or tagged",
+  "core_technical_thesis": "Animation reel: the owner's animation work on Necromunda: Hired Gun",
+  "shown_in_video": [
+    "keyframe character animation and camera work in cinematics",
+    "cinematic implementation",
+    "mocap and keyframe idle variation animation",
+    "keyframe character animation, implementation and character setup"
+  ],
+  "not_in_video": [
+    "a tutorial or step-by-step technique",
+    "a claim of a job title on this game"
+  ],
+  "verified_timestamps": {
+    "reel start (about 0 s)": "caption: character animations (keyframe), and camera work",
+    "about 12 s": "caption: character animations (keyframe) and camera work, cinematic implementation",
+    "about 18 s": "caption: (mocap and Keyframe) idle variation animation",
+    "about 36 s": "caption: Character animation (Keyframe) implementation and character setup"
+  },
+  "candidate_thumbnail_timestamps": [
+    12.0
+  ],
+  "owner_checked": false
+}

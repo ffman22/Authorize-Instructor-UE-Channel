@@ -21,6 +21,7 @@ Read this first; open only the file the task needs (map in `README.md`). Budgets
 - Owner approval first: no upload, schedule, thumbnail or live metadata change before the owner has seen name, source, images, texts and date (`tools/approval.py sheet`) and approved. Check: `python3 tools/approval.py check <id>` exits 0.
 - Comment keyword: `UNREALZERO` only on iAnimate workshop ads; `UNREAL` on Unreal channel and series videos, `GAMEANIMATION` on non-Unreal footage (AC Shadows).
 - Comment CTA: every platform text (description, captions, first comment, Threads, community) asks to comment the video's keyword. Check: the approval sheet shows it in each.
+- Reuse first: before making any card, cover, logo, overlay, splash or render, look in [asset_catalog.md](docs/asset_catalog.md); use what exists as is and add a row for anything new. Check: the reply names the asset reused or says none is listed.
 - Public video `CYHdjr9YwV0` is already fixed by the owner: do not touch it.
 - Assets (video, images, audio, PSD, exports) live on Google Drive, never in git; git keeps code and text. Check: `git ls-files` lists no media file.
 - Analysis of YouTube, Instagram and TikTok videos is done in Gemini through Drive `8-gemini-analysis` (`docs/drive_catalog.md`); only text results enter the repo.

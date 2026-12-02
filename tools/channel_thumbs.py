@@ -3,7 +3,7 @@
 
 Usage: channel_thumbs.py [id ...]           render out/thumbs/<id>-brand.jpg
        channel_thumbs.py --set [id ...]     send the rendered files to YouTube (thumbnails.set)
-Settings per video are in data/brand/thumbs.json: "at" (seconds in the source file), "crop"
+"image" uses a still file instead of a video frame. Settings per video are in data/brand/thumbs.json: "at" (seconds in the source file), "crop"
 (x0,y0,x1,y1 fractions of the frame), "text" (two lines; the second gets the accent colour)
 and "face" (true adds the owner portrait; off by default). Longs are 1280x720, Shorts 1080x1920.
 Shorts follow the owner's editable template (out/Assets, master copy on Drive 6-EditableAssets):
@@ -82,11 +82,14 @@ def add_face(canvas, box, fade_left=0, fade_top=0):
 
 
 def video_frame(m, cfg):
-    src = mt.rights_gate.resolve_clip_path(m["source"]["file"])
-    with tempfile.TemporaryDirectory() as tmp:
-        f = Path(tmp) / "f.jpg"
-        mt.grab(src, cfg["at"], f)
-        frame = Image.open(f).convert("RGB")
+    if "image" in cfg:  # "image": a still in the repo (e.g. an editor screenshot) instead of a video frame
+        frame = Image.open(ROOT / cfg["image"]).convert("RGB")
+    else:
+        src = mt.rights_gate.resolve_clip_path(m["source"]["file"])
+        with tempfile.TemporaryDirectory() as tmp:
+            f = Path(tmp) / "f.jpg"
+            mt.grab(src, cfg["at"], f)
+            frame = Image.open(f).convert("RGB")
     # "erase": [x, y, w, h] in source pixels (e.g. a recorded mouse cursor), covered with the patch left of it.
     if "erase" in cfg:
         x, y, w, h = cfg["erase"]
@@ -118,7 +121,13 @@ def render(vid, cfg):
         fade = Image.new("L", art_fill.size, 255)
         for j in range(min(drop, 260)):
             ImageDraw.Draw(fade).line((0, j, 1080, j), fill=int(255 * j / min(drop, 260)))
-        if "band" in cfg:  # [y, height]: the shot whole in a strip, clear of title, logo and watermark
+        if "inset" in cfg:  # [x, y, width]: the shot whole at that width over its own blurred backdrop
+            x, y, w = cfg["inset"]
+            back = mt.cover_fill(frame, (1080, 1920)).filter(ImageFilter.GaussianBlur(30))
+            canvas.paste(ImageEnhance.Brightness(back).enhance(0.35))
+            small = frame.resize((w, round(frame.height * w / frame.width)), Image.LANCZOS)
+            canvas.paste(small.filter(ImageFilter.UnsharpMask(2, 80, 2)), (x, y))
+        elif "band" in cfg:  # [y, height]: the shot whole in a strip, clear of title, logo and watermark
             y, h = cfg["band"]
             back = mt.cover_fill(frame, (1080, 1920)).filter(ImageFilter.GaussianBlur(30))
             canvas.paste(ImageEnhance.Brightness(back).enhance(0.35))

@@ -27,7 +27,7 @@ Promos 02, 03 and 04 follow on later days. Bio link: `https://ianimate.net/works
 - Link a new Facebook Page only if `tools/instagram_publish.py` will be used.
 
 ## Rule
-Add `ffman22` as collaborator on every post and Reel before sharing (owner order, 23 Nov 2026).
+Add `ffman22` as collaborator on every post and Reel before sharing (owner order, 23 Nov 2026). Workshop posts and demo reels also invite `ianimate_workshop` (owner order, 30 Nov 2026).
 
 ## Bios (23 Nov 2026)
 - Instagram: Lead Gameplay Animator at Ubisoft | AC Shadows & Black Flag | Unreal Authorized Instructor Gold | Teaching Unreal for Animators

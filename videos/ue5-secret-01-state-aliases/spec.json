@@ -1,17 +1,32 @@
 {
-  "engine_and_version": "Unreal Engine 5 (exact version to confirm from the recording)",
+  "engine_and_version": "Unreal Engine 5.8",
   "core_technical_thesis": "One State Alias transition replaces duplicated transitions from many states",
   "shown_in_video": [
     "adding a State Alias",
-    "checking the aliased states",
-    "one transition rule from the alias"
+    "renaming it",
+    "checking the states it stands for in the Details panel",
+    "connecting the alias to the states",
+    "transition rules and blend settings",
+    "removing the unnecessary transitions",
+    "repeating it with a second alias for Fall"
   ],
   "not_in_video": [
-    "conduits",
+    "conduits (only named as the next episode)",
     "cached poses",
     "a performance gain"
   ],
-  "verified_timestamps": {},
-  "candidate_thumbnail_timestamps": [],
-  "owner_checked": false
+  "verified_timestamps": {
+    "hook_after_image_and_voice": "0:00-5.2 (final video)",
+    "credibility_voice_and_broll": "6.0-13.1",
+    "problem_shot_spiderweb": "13.6-16.35",
+    "right_click_add_state_alias": "16.4-20",
+    "state_alias_rename": "19-21.5",
+    "details_panel_checkboxes": "22-27",
+    "alias_to_states": "29-32",
+    "ending_voice": "43.3-48.5"
+  },
+  "candidate_thumbnail_timestamps": [
+    14.4
+  ],
+  "owner_checked": true
 }

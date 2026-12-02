@@ -1,0 +1,808 @@
+{
+  "source": "data/clips/ue5-secret-01-state-aliases-take2.mp4",
+  "by": "owner, 1 Dec 2026; boundaries adjusted to speech (silence detection)",
+  "segments": [
+    {
+      "n": 1,
+      "start": 0,
+      "end": 6,
+      "speed": 1,
+      "muted": true
+    },
+    {
+      "n": 2,
+      "start": 6,
+      "end": 13,
+      "speed": 1,
+      "muted": true
+    },
+    {
+      "n": 3,
+      "start": 13.8,
+      "end": 15.9,
+      "speed": 1,
+      "muted": false
+    },
+    {
+      "n": 4,
+      "start": 16.2,
+      "end": 21.5,
+      "speed": 1,
+      "muted": false
+    },
+    {
+      "n": 5,
+      "start": 22,
+      "end": 27,
+      "speed": 8,
+      "muted": true
+    },
+    {
+      "n": 6,
+      "start": 27,
+      "end": 32,
+      "speed": 1,
+      "muted": false
+    },
+    {
+      "n": 7,
+      "start": 33,
+      "end": 37,
+      "speed": 8,
+      "muted": true
+    },
+    {
+      "n": 8,
+      "start": 46,
+      "end": 49.4,
+      "speed": 1,
+      "muted": false
+    },
+    {
+      "n": 9,
+      "start": 49.4,
+      "end": 58,
+      "speed": 8,
+      "muted": true
+    },
+    {
+      "n": 10,
+      "start": 59,
+      "end": 64,
+      "speed": 8,
+      "muted": true
+    },
+    {
+      "n": 11,
+      "start": 64,
+      "end": 71,
+      "speed": 8,
+      "muted": true
+    },
+    {
+      "n": 12,
+      "start": 73.6,
+      "end": 76,
+      "speed": 1,
+      "muted": false
+    },
+    {
+      "n": 13,
+      "start": 76,
+      "end": 89,
+      "speed": 8,
+      "muted": true
+    },
+    {
+      "n": 14,
+      "start": 96,
+      "end": 99,
+      "speed": 1,
+      "muted": false
+    },
+    {
+      "n": 15,
+      "start": 99,
+      "end": 124,
+      "speed": 8,
+      "muted": true
+    },
+    {
+      "n": 16,
+      "start": 124,
+      "end": 129.4,
+      "speed": 1,
+      "muted": true
+    }
+  ],
+  "note": "Voice is a separate track so retake phrases overlap the x8 parts. Ending voice starts 1.0 s before the clean graph (over the end of the cleaning). Segment 10 holds 0.3 s so retake A does not overlap the next voice. Segment 13 is 96-99. All speed-up cuts x8. Series 20-35 s limit waived. Spiderweb cut moved to the real pause (take 15.8-16.3 s).",
+  "retake": {
+    "file": "data/clips\\ue5-secret-01-state-aliases-raw_Retake_10-16_cuts.mp4,.mp4",
+    "level": "both clips matched to the take voice, -28.4 LUFS",
+    "clips": [
+      {
+        "file": "data/clips/voice/hook-clean-up-state-transitions.wav",
+        "at_final_s": 1.05,
+        "retake_s": [
+          0.75,
+          4.85
+        ],
+        "text": "AAA UE5 Secret: Clean Up State Transitions"
+      },
+      {
+        "file": "data/clips/voice/credibility-lead-animator-ubisoft.wav",
+        "at_final_s": 6.0,
+        "retake_s": [
+          0,
+          7.1
+        ],
+        "text": "I am Lead Gameplay Animator at Ubisoft Bordeaux and Authorized Instructor Gold Certificate on Unreal Engine 5"
+      },
+      {
+        "at_final_s": 31.22,
+        "retake_s": [
+          3.15,
+          6.1
+        ],
+        "text": "now add the transition rules and blend setting"
+      },
+      {
+        "file": "data/clips/voice/ending-way-cleaner-comment-unreal.wav",
+        "at_final_s": 43.25,
+        "retake_s": [
+          0.45,
+          5.65
+        ],
+        "text": "Way cleaner, right? Comment UNREAL. For the next episode: Conduits."
+      }
+    ]
+  },
+  "holds": {
+    "11": 0.3,
+    "2": 0.6,
+    "3": 0.7
+  },
+  "camera": {
+    "note": "Owner framing, final-video seconds. Each shot holds until the next; where nothing is said, the full framing. Source pixels (1920x1080).",
+    "shots": [
+      {
+        "at": 0,
+        "mode": "box",
+        "box": [
+          560,
+          -174,
+          1260,
+          1070
+        ],
+        "what": "full framing: graph nodes fill the width, canvas bottom-aligned, top left free for the banner"
+      },
+      {
+        "at": 17.0,
+        "mode": "track",
+        "view": 560,
+        "offset": [
+          120,
+          70
+        ],
+        "dead": 70,
+        "smooth": 0.07,
+        "blend": 0.9,
+        "what": "zoom, follow mouse and the menu",
+        "limit": [
+          1010,
+          330,
+          1260,
+          520
+        ]
+      },
+      {
+        "at": 20.0,
+        "mode": "focus",
+        "center": [
+          1076,
+          330
+        ],
+        "view": 340,
+        "blend": 0.6,
+        "what": "state alias while renaming"
+      },
+      {
+        "at": 22.0,
+        "blend": 0.5,
+        "mode": "box",
+        "box": [
+          560,
+          -174,
+          1260,
+          1070
+        ],
+        "what": "full framing: graph nodes fill the width, canvas bottom-aligned, top left free for the banner"
+      },
+      {
+        "at": 23.0,
+        "mode": "panel",
+        "x": 1680,
+        "view": 440,
+        "blend": 0.5,
+        "what": "mouse and Details panel"
+      },
+      {
+        "at": 28.0,
+        "blend": 0.5,
+        "mode": "box",
+        "box": [
+          560,
+          -174,
+          1260,
+          1070
+        ],
+        "what": "full framing: graph nodes fill the width, canvas bottom-aligned, top left free for the banner"
+      },
+      {
+        "at": 30.0,
+        "mode": "region",
+        "region": [
+          560,
+          258,
+          1250,
+          600
+        ],
+        "blend": 0.5,
+        "what": "alias and the 3 jump states"
+      },
+      {
+        "at": 33.0,
+        "mode": "region",
+        "region": [
+          350,
+          215,
+          1910,
+          1020
+        ],
+        "blend": 0.5,
+        "what": "whole graph and Details, to the end"
+      }
+    ]
+  },
+  "result_image": "out/Assets/ue5-secret-01-after-final-graph.webp",
+  "before_image": "out/Assets/ue5-secret-01-before-messy-graph.webp",
+  "overlay": {
+    "banner": "AAA UE5 SECRET",
+    "credits": [
+      [
+        6.1,
+        13.1,
+        "13+ YEARS ANIMATING",
+        "UE AUTHORIZED INSTRUCTOR",
+        "GOLD"
+      ]
+    ],
+    "hook": [
+      [
+        0,
+        2.6
+      ],
+      [
+        3.4,
+        5.2
+      ]
+    ],
+    "words": [
+      [
+        "AAA",
+        1.16
+      ],
+      [
+        "UE5",
+        1.55
+      ],
+      [
+        "SECRET:",
+        2.4
+      ],
+      [
+        "CLEAN",
+        2.9
+      ],
+      [
+        "UP",
+        3.5
+      ],
+      [
+        "STATE",
+        3.8
+      ],
+      [
+        "TRANSITIONS.",
+        4.3
+      ],
+      [
+        "I",
+        6.0
+      ],
+      [
+        "AM",
+        6.3
+      ],
+      [
+        "LEAD",
+        7.3
+      ],
+      [
+        "GAMEPLAY",
+        7.55
+      ],
+      [
+        "ANIMATOR",
+        7.8
+      ],
+      [
+        "AT",
+        8.1
+      ],
+      [
+        "UBISOFT",
+        8.2
+      ],
+      [
+        "BORDEAUX",
+        8.6
+      ],
+      [
+        "AND",
+        9.1
+      ],
+      [
+        "AUTHORIZED",
+        9.4
+      ],
+      [
+        "INSTRUCTOR",
+        9.9
+      ],
+      [
+        "GOLD",
+        10.5
+      ],
+      [
+        "CERTIFICATE",
+        10.8
+      ],
+      [
+        "ON",
+        11.7
+      ],
+      [
+        "UNREAL",
+        12.1
+      ],
+      [
+        "ENGINE 5.",
+        12.4
+      ],
+      [
+        "state",
+        13.8
+      ],
+      [
+        "machine",
+        14.0
+      ],
+      [
+        "looks",
+        14.3
+      ],
+      [
+        "like",
+        14.6
+      ],
+      [
+        "a",
+        14.8
+      ],
+      [
+        "spiderweb.",
+        15.0
+      ],
+      [
+        "Right-click",
+        16.6
+      ],
+      [
+        "and",
+        17.4
+      ],
+      [
+        "add",
+        18.2
+      ],
+      [
+        "the",
+        18.5
+      ],
+      [
+        "state",
+        18.7
+      ],
+      [
+        "alias.",
+        18.9
+      ],
+      [
+        "On",
+        19.6
+      ],
+      [
+        "the",
+        20.0
+      ],
+      [
+        "state",
+        20.1
+      ],
+      [
+        "alias,",
+        20.4
+      ],
+      [
+        "change",
+        20.9
+      ],
+      [
+        "the",
+        21.1
+      ],
+      [
+        "name.",
+        21.2
+      ],
+      [
+        "And",
+        22.2
+      ],
+      [
+        "then",
+        22.7
+      ],
+      [
+        "in",
+        22.9
+      ],
+      [
+        "the",
+        23.0
+      ],
+      [
+        "Details",
+        23.1
+      ],
+      [
+        "panel,",
+        23.4
+      ],
+      [
+        "tick",
+        24.1
+      ],
+      [
+        "all",
+        24.8
+      ],
+      [
+        "of",
+        25.1
+      ],
+      [
+        "the",
+        25.2
+      ],
+      [
+        "states",
+        25.3
+      ],
+      [
+        "that",
+        25.6
+      ],
+      [
+        "you",
+        25.7
+      ],
+      [
+        "want",
+        25.8
+      ],
+      [
+        "to",
+        26.0
+      ],
+      [
+        "transition",
+        26.1
+      ],
+      [
+        "from.",
+        26.6
+      ],
+      [
+        "Connect",
+        28.2
+      ],
+      [
+        "the",
+        28.8
+      ],
+      [
+        "alias",
+        29.0
+      ],
+      [
+        "to",
+        29.3
+      ],
+      [
+        "all",
+        29.5
+      ],
+      [
+        "of",
+        29.9
+      ],
+      [
+        "the",
+        30.0
+      ],
+      [
+        "specific",
+        30.1
+      ],
+      [
+        "states.",
+        30.5
+      ],
+      [
+        "Now",
+        31.4
+      ],
+      [
+        "add",
+        31.7
+      ],
+      [
+        "the",
+        32.0
+      ],
+      [
+        "transition",
+        32.1
+      ],
+      [
+        "rules",
+        32.5
+      ],
+      [
+        "and",
+        33.0
+      ],
+      [
+        "blend",
+        33.3
+      ],
+      [
+        "settings.",
+        33.5
+      ],
+      [
+        "Remove",
+        34.2
+      ],
+      [
+        "the",
+        34.5
+      ],
+      [
+        "unnecessary",
+        34.7
+      ],
+      [
+        "transitions.",
+        35.2
+      ],
+      [
+        "Repeat",
+        37.9
+      ],
+      [
+        "with",
+        38.5
+      ],
+      [
+        "the",
+        38.7
+      ],
+      [
+        "other",
+        38.8
+      ],
+      [
+        "states",
+        39.1
+      ],
+      [
+        "with",
+        39.5
+      ],
+      [
+        "the",
+        39.7
+      ],
+      [
+        "same",
+        39.8
+      ],
+      [
+        "problem.",
+        40.0
+      ],
+      [
+        "WAY",
+        43.32
+      ],
+      [
+        "CLEANER",
+        43.7
+      ],
+      [
+        "RIGHT?",
+        44.1
+      ],
+      [
+        "COMMENT",
+        45.13
+      ],
+      [
+        "UNREAL.",
+        45.6
+      ],
+      [
+        "FOR",
+        46.1
+      ],
+      [
+        "THE",
+        46.4
+      ],
+      [
+        "NEXT",
+        46.5
+      ],
+      [
+        "EPISODE,",
+        46.7
+      ],
+      [
+        "CONDUITS.",
+        47.75
+      ]
+    ],
+    "note": "words: owner's speech as read from the take (Whisper timings, text corrected by hand); owner must check them",
+    "broll": [
+      {
+        "at": 6.0,
+        "end": 7.5,
+        "file": "data/clips/reel-ac-shadows-awaji-hd.mp4",
+        "start": 1.5,
+        "what": "AC Shadows title card: Lead Gameplay Animator"
+      },
+      {
+        "at": 7.5,
+        "end": 9.4,
+        "file": "data/clips/reel-ac-shadows-awaji-hd.mp4",
+        "start": 3.5,
+        "what": "AC Shadows gameplay (Black Flag clips still needed)"
+      },
+      {
+        "at": 9.4,
+        "end": 11.2,
+        "file": "data/clips/promo-workshop-v2.mov",
+        "start": 84,
+        "what": "class recording: UE viewport"
+      },
+      {
+        "at": 11.2,
+        "end": 13.6,
+        "file": "data/clips/promo-workshop-v2.mov",
+        "start": 99,
+        "what": "class recording: UE editor"
+      }
+    ],
+    "issue": {
+      "at": 13.6,
+      "end": 16.35,
+      "image": "out/Assets/carlo-stress-cutout.png",
+      "source": [
+        [
+          13.8,
+          2.6
+        ]
+      ],
+      "card_crop": [
+        545,
+        255,
+        1275,
+        935
+      ],
+      "blocks": [
+        [
+          [
+            [
+              "YOUR STATE MACHINE",
+              72,
+              "white"
+            ],
+            [
+              "LOOKS LIKE A",
+              72,
+              "white"
+            ]
+          ],
+          4,
+          1180
+        ],
+        [
+          [
+            [
+              "SPIDERWEB?",
+              165,
+              "gold"
+            ]
+          ],
+          5,
+          1715
+        ]
+      ],
+      "card": [
+        75,
+        310,
+        930
+      ]
+    },
+    "music": {
+      "file": "data/clips/music/audiocopper-upbeat-dance-pop-642415.mp3",
+      "start": 0,
+      "lufs": -13.1,
+      "low": -49.5,
+      "mid": -49.5,
+      "high": -49.5,
+      "credit": "Upbeat Dance Pop by AudioCopper (Pixabay, royalty free) https://pixabay.com/music/dance-upbeat-dance-pop-642415/"
+    }
+  },
+  "thumbnail": {
+    "frame_at": 14.4,
+    "card_crop": [
+      545,
+      255,
+      1275,
+      935
+    ],
+    "card": [
+      110,
+      700,
+      720
+    ],
+    "image": "out/Assets/carlo-stress-cutout.png",
+    "lines": [
+      "STATE MACHINE",
+      "SPIDERWEB?"
+    ],
+    "watermark": true,
+    "fade_right": 150,
+    "fade_bottom": 150,
+    "series": "AAA UE5 SECRET",
+    "photo_off": [
+      -70,
+      1190,
+      800
+    ]
+  }
+}

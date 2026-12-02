@@ -6,7 +6,7 @@
   "reel-ac-announce": {"from": "reel-ac-full", "short": true, "at": 78.67, "erase": [945, 522, 40, 46], "crop": [0.25, 0.343, 0.802, 0.856], "text": ["LEAD ANIMATOR", "ON AC SHADOWS"], "bright": 1.75, "band": [985, 565], "stack": [["LEAD ANIMATOR ON", 90, 272, false]], "logo_box": [440, 320, 385], "logo": "data/brand/ac-shadows-logo.png"},
   "reel-ac-short": {"at": 10.8, "erase": [958, 534, 26, 36], "crop": [0.23, 0.0, 0.6, 0.93], "text": ["LEAD", "ANIMATOR"], "bright": 1.2, "drop": 380},
   "reel-nec-full": {"at": 0.5, "crop": [0.12, 0.02, 0.92, 0.82], "text": ["NECROMUNDA", "REEL"], "bright": 1.25},
-  "reel-nec-short": {"at": 16.25, "crop": [0.56, 0.0, 0.9, 0.78], "text": ["KEYFRAME", "CINEMATICS"], "bright": 1.15, "drop": 520},
+  "reel-nec-short": {"at": 31.0, "crop": [0.27, 0.0, 0.73, 0.79], "text": ["KEYFRAME", "CINEMATICS"], "bright": 1.35, "drop": 520, "logo_box": [690, 20, 1420], "logo": "data/brand/necromunda-logo.png"},
   "workshop-promo-01": {"at": 96.1, "crop": [0.12, 0.1, 0.82, 0.9], "text": ["LEARN", "SYSTEMS"], "bright": 1.3, "workshop": true, "art": 1},
   "workshop-promo-02": {"at": 52.5, "crop": [0.0, 0.2, 0.75, 1.0], "text": ["AAA", "PIPELINES"], "bright": 1.25, "workshop": true, "art": 2},
   "workshop-promo-03": {"at": 85.1, "crop": [0.0, 0.08, 0.68, 0.9], "text": ["BUILD THE", "SYSTEM"], "workshop": true},

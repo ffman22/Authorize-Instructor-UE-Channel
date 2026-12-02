@@ -1,7 +1,18 @@
 # Handoff
 
 ## Checkpoint
-Checkpoint (27 Nov 2026, evening; overwrite at every recap):
+Checkpoint (30 Nov 2026, afternoon; overwrite at every recap):
+- Facebook Page catch-up approved and scheduled (1-3 Dec: 3 Reels, 2 YouTube link posts); table and ids in `docs/facebook_catchup.md`. Necromunda Reel and link post approved and scheduled 4 Dec.
+- AC fixes live: YouTube texts, tags, Related video; Instagram and TikTok captions with the three AC hashtags.
+- AC full reel, YouTube Studio on 30 Nov: thumbnail click-through 20%, average view 0:19 of 1:58, about 13 views.
+- YouTube API token renewed 30 Nov 15:15 (channel Carlo Animator confirmed) after fixing `--auth`. If it expires again in 7 days, check whether the Google OAuth app is in "Testing" status (not checked).
+- Necromunda Short is live on TikTok since 30 Nov 22:04 Paris (shown in TikTok Studio); YouTube `5LVCkL862zw` not re-checked.
+- Necromunda Short published 1 Dec 00:38 Paris (Metricool): Instagram `DgYmmoFtDAB` (ffman22 invite), Threads `DgYmmZjiV7s`, Facebook Reel `1191769790188105`; Warhammer hashtags, full reel announced for 2 Dec. Facebook link post 4 Dec 18:00 (id 448606767). Not opened on the platforms yet.
+- Promo-04 replaced (owner approved): Metricool id 448071657, TikTok 1 Dec 22:00 Paris, public, "your brand" on, pending; old native post deleted. Check it went live. Metricool preview shows the TikTok caption overlapping the lower block: check on the live post; promos 01-03 renders lack the lower block and badge.
+- 2 Dec 2026: episode 1 `ue5-secret-01-state-aliases` rendered (`out/ue5-secret-01-state-aliases.mp4`, 53.2 s with splash), cover `out/thumbs/ue5-secret-01-state-aliases-brand.jpg`, texts in the manifest, approval sheet `out/review/approval-sheet.html`. Approved by the owner 2 Dec; YouTube `hdV5bEUChys` private, publishAt 3 Dec 17:00 UTC; TikTok (Metricool 450348708, no AI label by owner's order) and Facebook Reel (450348729) pending 3 Dec 18:00 Paris, both with the social_series splash render (Drive 1AXJQ3jtBcIVMuTxzqdvAMCMfkEGJL5tI). Check they went live and the YouTube first comment (403, by hand). Black Flag clips for the credibility part still missing.
+- Uncommitted changes in the repo.
+
+Previous checkpoint, still open items:
 - AC reel announcement (29 Nov 23:04 Paris): public on Instagram `DgV3JImNPiA` (ffman22 invite), Threads `DgV3I45IlNf`, TikTok `7713717991120129313`; links in `videos/reel-ac-announce/post.json`. Compare reach with the new cover. AC full `246Bwxt6YpQ` is public since 29 Nov 22:00 Paris, GAMEANIMATION comment CTA still missing from its description.
 - AC Short `VLqWpu-oKA4`: permission, approved, private, moved to 27 Nov 21:00 UTC (22:00 Paris). After public: pin GAMEANIMATION comment by hand (403); compare results (the 18:00 slot test no longer applies).
 - AC social cut live on TikTok since 27 Nov 22:00 Paris; old 28 Nov post gone. Instagram Reel `DgQpUEFBs-t` and Threads posted 27 Nov (collaborator invites: ffman22, serberox). TikTok still has posts scheduled 29 Nov (promo), 30 (Necromunda Short) and 1 Dec (promo); promo texts unapproved.

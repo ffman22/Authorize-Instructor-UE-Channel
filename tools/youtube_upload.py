@@ -118,6 +118,7 @@ def build_request(manifest, long_video=False):
 
 
 def load_credentials(interactive=False):
+    from google.auth.exceptions import RefreshError
     from google.auth.transport.requests import Request
     from google.oauth2.credentials import Credentials
 
@@ -128,16 +129,22 @@ def load_credentials(interactive=False):
             creds = None  # scopes changed: re-consent
     if creds and creds.valid:
         return creds
+    refreshed = False
     if creds and creds.expired and creds.refresh_token:
-        creds.refresh(Request())
-    elif interactive:
+        try:
+            creds.refresh(Request())
+            refreshed = True
+        except RefreshError as e:  # expired or revoked: only a new consent can replace it
+            if not interactive:
+                raise RuntimeError("token.json expired or revoked: run youtube_upload.py --auth") from e
+    if not refreshed:
+        if not interactive:
+            raise RuntimeError("no valid token.json: run youtube_upload.py --auth first")
         from google_auth_oauthlib.flow import InstalledAppFlow
         if not CLIENT_SECRET.is_file():
             raise FileNotFoundError("client_secret.json not found at the repo root (docs/setup_checklist.md)")
         flow = InstalledAppFlow.from_client_secrets_file(str(CLIENT_SECRET), SCOPES)
         creds = flow.run_local_server(port=0, open_browser=True)
-    else:
-        raise RuntimeError("no valid token.json: run youtube_upload.py --auth first")
     TOKEN.write_text(creds.to_json(), encoding="utf-8")
     try:
         TOKEN.chmod(0o600)

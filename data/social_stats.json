@@ -1,21 +1,41 @@
 {
- "generated_utc": "2026-11-29T20:45:21+00:00",
+ "generated_utc": "2026-12-01T09:42:41+00:00",
  "youtube": {
   "title": "Carlo Animator",
-  "subs": 3,
-  "views": 191,
-  "videos": 5
+  "subs": 5,
+  "views": 234,
+  "videos": 7
  },
  "videos": [
+  {
+   "id": "5LVCkL862zw",
+   "title": "Keyframe cinematics in Necromunda: Hired Gun #shorts",
+   "kind": "Short",
+   "privacy": "public",
+   "when": "2026-11-30T21:00:12Z",
+   "views": 9,
+   "likes": 2,
+   "comments": 0
+  },
+  {
+   "id": "246Bwxt6YpQ",
+   "title": "Assassin's Creed Shadows: Claws of Awaji | Gameplay Animation Reel",
+   "kind": "Long",
+   "privacy": "public",
+   "when": "2026-11-29T21:00:33Z",
+   "views": 19,
+   "likes": 7,
+   "comments": 0
+  },
   {
    "id": "VLqWpu-oKA4",
    "title": "Lead gameplay animator on AC Shadows: Claws of Awaji",
    "kind": "Short",
    "privacy": "public",
    "when": "2026-11-27T21:00:39Z",
-   "views": 73,
+   "views": 82,
    "likes": 4,
-   "comments": 0
+   "comments": 1
   },
   {
    "id": "1P_TL46FKUA",
@@ -33,19 +53,9 @@
    "kind": "Short",
    "privacy": "public",
    "when": "2026-11-26T17:00:27Z",
-   "views": 20,
+   "views": 23,
    "likes": 3,
    "comments": 2
-  },
-  {
-   "id": "246Bwxt6YpQ",
-   "title": "Animation Reel: Assassin's Creed Shadows: Claws of Awaji",
-   "kind": "Long",
-   "privacy": "private",
-   "when": "2026-11-29T21:00:00Z",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
   },
   {
    "id": "CYHdjr9YwV0",
@@ -53,7 +63,7 @@
    "kind": "Long",
    "privacy": "public",
    "when": "2026-11-25T21:56:43Z",
-   "views": 31,
+   "views": 34,
    "likes": 9,
    "comments": 0
   },
@@ -73,7 +83,7 @@
    "kind": "Short",
    "privacy": "public",
    "when": "2026-11-24T21:00:39Z",
-   "views": 28,
+   "views": 34,
    "likes": 3,
    "comments": 0
   },
@@ -83,7 +93,7 @@
    "kind": "Short",
    "privacy": "public",
    "when": "2026-11-23T21:00:37Z",
-   "views": 41,
+   "views": 50,
    "likes": 2,
    "comments": 0
   },
@@ -93,16 +103,6 @@
    "kind": "Short",
    "privacy": "private",
    "when": "2026-11-23T09:17:55Z",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "id": "5LVCkL862zw",
-   "title": "Keyframe cinematics in Necromunda: Hired Gun #shorts",
-   "kind": "Short",
-   "privacy": "private",
-   "when": "2026-11-30T21:00:00Z",
    "views": 0,
    "likes": 0,
    "comments": 0
@@ -152,10 +152,10 @@
   {
    "platform": "YouTube",
    "handle": "Carlo Animator",
-   "followers": 3,
+   "followers": 5,
    "following": 0,
-   "posts": 5,
-   "views": 191,
+   "posts": 7,
+   "views": 234,
    "source": "YouTube Data API"
   },
   {

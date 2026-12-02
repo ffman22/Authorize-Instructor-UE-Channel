@@ -1,0 +1,25 @@
+{
+  "youtube": {
+    "video_id": "hdV5bEUChys",
+    "url": "https://youtube.com/shorts/hdV5bEUChys",
+    "format": "short",
+    "privacy": "private",
+    "publish_at": "2026-12-03T17:00:00.000Z",
+    "uploaded_at": "2026-12-02T01:28:37Z",
+    "file": "D:\\Projects\\Authorize-Instructor-UE-Channel\\out\\ue5-secret-01-state-aliases.mp4",
+    "first_comment_error": "HTTP 403 forbidden: The API project is not verified/audited for this call. See docs/setup_checklist.md item q-yt-audit (request the YouTube API compliance audit, or upload manually meanwhile)."
+  },
+  "tiktok": {
+    "metricool_id": 450348708,
+    "scheduled": "2026-12-03T18:00:00 Europe/Paris",
+    "privacy": "public",
+    "isAigc": false,
+    "media": "Drive 1AXJQ3jtBcIVMuTxzqdvAMCMfkEGJL5tI (social_series splash)"
+  },
+  "facebook": {
+    "metricool_id": 450348729,
+    "scheduled": "2026-12-03T18:00:00 Europe/Paris",
+    "type": "REEL",
+    "media": "Drive 1AXJQ3jtBcIVMuTxzqdvAMCMfkEGJL5tI (social_series splash)"
+  }
+}

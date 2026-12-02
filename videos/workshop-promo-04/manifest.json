@@ -27,9 +27,11 @@
   ],
   "first_comment": "Workshop details and enrollment: https://ianimate.net/workshops/unreal-for-animators",
   "ig_caption": "No experience needed: Unreal for Animators\nWorkshop: ianimate.net/workshops/unreal-for-animators\nUnreal For Animators (Carlo.Animator)\n#unrealengine #ue5 #gameanimation",
+  "tiktok_caption": "No experience needed: Unreal for Animators. Animator, game developer or aiming at technical animation? Join the beginner level workshop.\nComment UNREALZERO for more information.\nUnreal For Animators (Carlo.Animator)\n#unrealengine #ue5 #gameanimation #animation #gamedev",
   "cta": {
     "type": "workshop"
   },
+  "lower_card": "Comment_UnrealZero_Workshop_Promo",
   "video_file": "",
   "privacy": "private",
   "publish_at": "",

@@ -26,9 +26,11 @@ Then follow `docs/setup_checklist.md` (YouTube and Instagram access).
 | `.claude/hooks/gemini-route.mjs` | Routes video analysis and long texts to Gemini: reminder on the prompt, asks the owner before Claude does that work |
 | `docs/creator_playbook.md` | Gemini-drafted playbook from the brief: thumbnail system, viewer profiles, script templates, metrics loop, intro video plan, weekly routine |
 | `docs/instagram_plan.md` | Instagram Reels and Stories plan with captions |
+| `docs/facebook_catchup.md` | Facebook Page catch-up plan, captions and the Assassin's Creed hashtag changes |
 | `docs/rights_and_policy.md` | Clip rights and platform policy |
 | `docs/model_routing.md` | Which model does which work |
 | `docs/drive_catalog.md` | Where videos, images and renders live in Google Drive |
+| `docs/asset_catalog.md` | What already exists (editables, brand images, covers, animations, renders): check before making anything |
 | `docs/tools.md` | Every tool and API used |
 | `docs/context_budget.md` | Token budgets |
 | `docs/decisions.md` | Decisions log |
@@ -48,6 +50,9 @@ Then follow `docs/setup_checklist.md` (YouTube and Instagram access).
 | `tools/gemini_review.py` | Gemini watches and listens to an own or permitted video or audio file and reports if it fits its type; loudness and resolution measured locally; report in `out/gemini/reviews/` |
 | `tools/gemini_image.py` | Creates or edits draft images with Gemini (needs billing: free tier quota is 0) |
 | `tools/cut_timeline.py` | Rough cut for DaVinci Resolve: `propose VIDEO` (local Whisper + pause cuts for owner approval), then `build VIDEO` writes FCP7 XML to `out/timelines/`; import on the Edit page with Ctrl+Shift+I |
+| `tools/vertical_camera.py` | Vertical 9:16 preview of an Unreal screen capture from `videos/<id>/cuts.json` (owner's segments, speeds, voice retakes and camera shots: whole graph, mouse tracking, focus, Details panel); writes `out/check/<id>-vertical.mp4`, no banner or captions yet |
+| `tools/compose_short.py` | Final series Short from `cuts.json` and the vertical cut: result-first hook, banner, credits, b-roll, captions, problem shot, music bed, splash; writes `out/<id>.mp4` |
+| `tools/series_thumb.py` | Vertical cover for a series Short in the owner's template layout (series name, title, graph card, optional photo and watermark); writes `out/thumbs/<id>-brand.jpg` |
 | `tools/find_moments.py` | Gemini watches an own long video (360p proxy, once, cached) and lists Short-sized tip moments; `--make-manifests` writes drafts with `ready_to_publish` false |
 | `tools/gemini_copy.py` | One Gemini call writes YouTube, Instagram, TikTok, Threads and Community copy for a manifest; `--apply` merges it if the rights gate passes |
 | `tools/make_thumbnail.py` | Best frame (Gemini picks, sharpness fallback) + brand headline: `out/thumbs/<id>-yt.jpg` 1280x720 and `<id>-cover.jpg` 1080x1920; `--critique` |

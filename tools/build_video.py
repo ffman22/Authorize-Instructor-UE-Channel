@@ -8,6 +8,7 @@ burned at the top, and the source audio is kept (manifest "loudness": -14 normal
 manifest is refused. Long videos (format "long") are uploaded as is, not rendered here.
 """
 import argparse
+import functools
 import json
 import math
 import shutil
@@ -22,6 +23,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import approval  # noqa: E402
+import psd_layers  # noqa: E402
 import rights_gate  # noqa: E402
 
 W, H, FPS = 1080, 1920, 30
@@ -164,6 +166,8 @@ def make_cta_overlay(cta, path, font_path):
 SPLASHES = {
     "full": [("WATCH THE", 112, "white"), ("FULL VIDEO", 132, "gold"), ("on my channel", 58, "white")],
     "soon": [("FULL VIDEO", 124, "white"), ("COMING SOON", 108, "gold"), ("don't miss it", 58, "white")],
+    # series Shorts ("AAA UE5 Secret") have no long video behind them
+    "series": [("SUBSCRIBE", 124, "white"), ("FOR MORE", 112, "gold"), ("content like this", 58, "white")],
 }
 GOLD, GREY = (255, 204, 0, 255), (72, 72, 72, 255)
 PILL_OFF, PILL_ON = (241, 241, 241, 255), (50, 50, 50, 255)
@@ -276,6 +280,8 @@ def more_line(keyword):
 
 SOCIAL_SPLASHES = {
     "social_full": [("FULL VIDEO", 128, "white"), ("ON YOUTUBE", 116, "gold"), ("@Carlo-Animator", 58, "white")],
+    # series Shorts on social: no long video behind them
+    "social_series": [("FOLLOW FOR MORE", 100, "white"), ("CONTENT LIKE THIS", 100, "gold"), ("@Carlo-Animator", 58, "white")],
     "social_soon": [("FULL VIDEO SOON", 100, "white"), ("ON YOUTUBE", 116, "gold"), ("@Carlo-Animator", 58, "white")],
     # announcement post for a long video that just went public (tools/announce_clip.py)
     "social_live": [("MY REEL IS LIVE", 100, "white"), ("GO WATCH IT", 128, "gold"), ("on YouTube @Carlo-Animator", 58, "white")],
@@ -283,6 +289,32 @@ SOCIAL_SPLASHES = {
     "workshop": [("UNREAL FOR", 124, "white"), ("ANIMATORS", 124, "gold"), ("workshop at iAnimate", 62, "white")],
 }
 WORKSHOP_KEYWORD = "UNREALZERO"
+# Owner's face badge under the workshop splash: a layer of their editable template (docs/asset_catalog.md).
+EDITABLES = REPO_ROOT / "out" / "Assets"
+WORKSHOP_TEMPLATE = EDITABLES / "Template_Thumb_vertical_WorkshopPromo"
+BADGE_LAYER, BADGE_W, BADGE_TOP = 10, 300, 1430
+
+
+@functools.lru_cache(maxsize=1)
+def workshop_badge():
+    sheet = psd_layers.flatten(WORKSHOP_TEMPLATE, [BADGE_LAYER])
+    badge = sheet.crop(sheet.getbbox())
+    return badge.resize((BADGE_W, round(badge.height * BADGE_W / badge.width)), Image.LANCZOS)
+
+LOWER_W, LOWER_TOP = 640, 1320  # lower block: in the dark area under a 16:9 cut
+
+
+def add_lower_block(overlay_path, editable):
+    """Paste the visible layers of an owner's PSD, scaled and centred, under the video."""
+    _, layers, _ = psd_layers.read(editable)
+    sheet = psd_layers.flatten(editable, [i for i, ly in enumerate(layers) if not ly["hidden"]])
+    block = sheet.crop(sheet.getbbox())
+    block = block.resize((LOWER_W, round(block.height * LOWER_W / block.width)), Image.LANCZOS)
+    img = Image.open(overlay_path).convert("RGBA")
+    img.alpha_composite(block, ((W - LOWER_W) // 2, LOWER_TOP))
+    img.save(overlay_path)
+
+
 FOLLOW_AT, SEND_AT = (540, 960), (850, 1210)
 BLUE = (0, 122, 255, 255)
 TYPE_FROM, CLICK_SEND = 1.5, 2.5
@@ -330,6 +362,10 @@ def social_frame(kind, t, font_path, keyword=KEYWORD):
     d.line([(sx - 19, sy - 3), (sx, sy - 22), (sx + 19, sy - 3)], fill=WHITE, width=9, joint="curve")
     d.text((520, 1350), "for more information" if workshop else "and I'll send you the link", font=load_font(46, font_path),
            fill=WHITE, anchor="mm", stroke_width=3, stroke_fill=BLACK)
+    if workshop:
+        badge = workshop_badge()
+        img.alpha_composite(badge, ((W - badge.width) // 2, BADGE_TOP))
+        d = ImageDraw.Draw(img)
 
     start = [(1.4, (800, 1450))] if workshop else [(0.25, (820, 1450)), (CLICK_SUB - 0.1, (610, 975)),
                                                  (CLICK_SUB + 0.4, (610, 975))]
@@ -567,6 +603,13 @@ def build(manifest_path, out_path=None, splash=None):
     with tempfile.TemporaryDirectory(prefix="rss_build_") as tmp:
         png = Path(tmp) / "headline.png"
         n_lines = make_overlay(str(manifest["title"]).strip(), png, font_path)
+        block = manifest.get("lower_card")
+        if block:  # owner's editable (a PSD name in out/Assets/) under the video for the whole cut
+            editable = EDITABLES / str(block)
+            if not editable.is_file():
+                print(f"BUILD FAIL {manifest_path}: copy {block} from Drive 6-EditableAssets to out/Assets/")
+                return 1
+            add_lower_block(png, editable)
         cta = manifest.get("cta")
         if splash:
             cta = {**(cta if isinstance(cta, dict) else {}), "type": splash}
@@ -574,6 +617,9 @@ def build(manifest_path, out_path=None, splash=None):
         kind = cta.get("type") if isinstance(cta, dict) else None
         if kind and kind not in {*SPLASHES, *SOCIAL_SPLASHES}:
             print(f"BUILD FAIL {manifest_path}: cta.type must be one of {', '.join([*SPLASHES, *SOCIAL_SPLASHES])}")
+            return 1
+        if kind == "workshop" and not WORKSHOP_TEMPLATE.is_file():
+            print(f"BUILD FAIL {manifest_path}: copy {WORKSHOP_TEMPLATE.name} from Drive 6-EditableAssets to out/Assets/")
             return 1
         if kind:
             cta_png = make_splash_frames(kind, Path(tmp) / "splash", font_path, CTA_SECONDS,

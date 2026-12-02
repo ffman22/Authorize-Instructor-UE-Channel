@@ -2,38 +2,59 @@
   "id": "ue5-secret-01-state-aliases",
   "format": "short",
   "topic": "Animation",
-  "title": "AAA UE5 Secret: Stop State Machine Spider Webs",
+  "title": "AAA UE5 Secret: Clean Up State Transitions",
   "source": {
     "drive_file_id": "",
-    "file": "data/clips/ue5-secret-01-state-aliases-raw.mp4"
+    "file": "data/clips/ue5-secret-01-state-aliases-take2.mp4"
   },
   "start": 0,
-  "duration": 33,
+  "duration": 49.7,
   "rights": "own",
   "proof": "",
-  "credit": "",
-  "description": "Unreal for Animators workshop at iAnimate: https://ianimate.net/workshops/unreal-for-animators\n\nState machine turning into a spider web? A State Alias lets one transition work from many states in Unreal Engine 5.\n\nComment UNREAL for more information\n\nLearn Unreal Engine animation systems with me:\nWorkshop (Unreal for Animators): https://ianimate.net/workshops/unreal-for-animators\niAnimate on YouTube: https://www.youtube.com/@iAnimateWS\nTikTok: https://www.tiktok.com/@carloaninator\nMy channel: https://www.youtube.com/@Carlo-Animator",
+  "credit": "Music: Upbeat Dance Pop by AudioCopper (Pixabay, royalty free)",
+  "description": "Unreal for Animators workshop at iAnimate: https://ianimate.net/workshops/unreal-for-animators\n\nState machine looking like a spiderweb? Use a State Alias in Unreal Engine 5.8: check the states it stands for, then set the transition rules and blend settings once.\n\nComment UNREAL for more information\n\nLearn Unreal Engine animation systems with me:\nWorkshop (Unreal for Animators): https://ianimate.net/workshops/unreal-for-animators\niAnimate on YouTube: https://www.youtube.com/@iAnimateWS\nTikTok: https://www.tiktok.com/@carloaninator\nMy channel: https://www.youtube.com/@Carlo-Animator\n\nMusic: Upbeat Dance Pop by AudioCopper (Pixabay)",
   "hashtags": [
-    "#unrealengine5",
-    "#gameanimation",
-    "#gamedev"
+    "#UnrealEngine5",
+    "#UE5",
+    "#AAAUE5",
+    "#AnimBP",
+    "#StateMachine",
+    "#TechnicalAnimation",
+    "#AAAGameDev",
+    "#AnimationBlueprint",
+    "#StateTransitions",
+    "#AAA"
   ],
   "tags": [
+    "clean up state transitions ue5",
     "state alias ue5",
-    "state machine ue5",
-    "animation blueprint transitions"
+    "unreal engine 5.8",
+    "ue 5.8 animation",
+    "unreal engine state machine",
+    "animation blueprint transitions",
+    "animbp",
+    "animation blueprint",
+    "state machine",
+    "state transitions",
+    "technical animation",
+    "AAA",
+    "AAA game dev",
+    "AAAUE5",
+    "unreal engine 5",
+    "ue5"
   ],
   "first_comment": "Comment UNREAL for more information",
-  "ig_caption": "State machine turning into a spider web? A State Alias lets one transition work from many states in Unreal Engine 5.\n\nComment UNREAL for more information\n\nFull videos on YouTube: subscribe to Carlo Animator.\nWorkshop: https://ianimate.net/workshops/unreal-for-animators",
-  "tiktok_caption": "State machine turning into a spider web? A State Alias lets one transition work from many states in Unreal Engine 5. #unrealengine5 #gameanimation #gamedev\nComment UNREAL for more information\nYouTube and workshop links in my bio.",
-  "threads_post": "State machine turning into a spider web? A State Alias lets one transition work from many states in Unreal Engine 5.\n\nComment UNREAL for more information",
-  "community_post": "State machine turning into a spider web? A State Alias lets one transition work from many states in Unreal Engine 5.\n\nComment UNREAL for more information",
+  "ig_caption": "Your state machine looks like a spiderweb? Clean up state transitions with a State Alias in Unreal Engine 5.8.\n\nComment UNREAL for more information\n\nFull videos on YouTube: subscribe to Carlo Animator.\nWorkshop: https://ianimate.net/workshops/unreal-for-animators\n\nMusic: Upbeat Dance Pop by AudioCopper\n#UnrealEngine5 #UE5 #AAAUE5 #AnimBP #StateMachine",
+  "tiktok_caption": "Your state machine looks like a spiderweb? Clean up state transitions with a State Alias in UE 5.8 #UnrealEngine5 #UE5 #AAAUE5 #AnimBP #StateMachine\nComment UNREAL for more information\nYouTube and workshop links in my bio.",
+  "threads_post": "Your state machine looks like a spiderweb? Clean up state transitions with a State Alias in Unreal Engine 5.8.\n\nComment UNREAL for more information\n#UnrealEngine5 #UE5 #AAAUE5 #AnimBP #StateMachine",
+  "community_post": "Your state machine looks like a spiderweb? Clean up state transitions with a State Alias in Unreal Engine 5.8.\n\nComment UNREAL for more information\n#UnrealEngine5 #UE5 #AAAUE5 #AnimBP #StateMachine",
   "cta": {
-    "type": "soon",
+    "type": "series",
     "keyword": "UNREAL"
   },
-  "video_file": "",
+  "video_file": "out/ue5-secret-01-state-aliases.mp4",
   "privacy": "private",
-  "publish_at": "",
-  "ready_to_publish": false
+  "publish_at": "2026-12-03T17:00:00Z",
+  "ready_to_publish": true,
+  "loudness": -14
 }
