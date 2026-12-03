@@ -19,6 +19,7 @@ Then follow `docs/setup_checklist.md` (YouTube and Instagram access).
 | `docs/channel_audit_2026-11-27.md` | Live YouTube errors and research-doc review |
 | `docs/stats_review_2026-11-28.md` | YouTube, Instagram and TikTok stats from owner screenshots, findings and proposals |
 | `docs/stats_review_2026-12-01.md` | Facebook, Instagram, TikTok and YouTube stats from Metricool and vidIQ, findings and proposals |
+| `docs/instagram_visits_tracking.md` | Instagram baseline and checks around the 3 Dec iAnimate and Unreal workshop posts |
 | `docs/yt_studio_ai_2026-11-29.md` | YouTube Studio AI analysis of the latest uploads and the owner's decisions on it |
 | `docs/analysis/J0UkQu53Lso_reference_short.md` | Gemini analysis of a 1.1M-view reference Short (format only, no footage) |
 | `docs/creator_brief.md` | Owner's standing requirements for thumbnails, audience, scripts, metrics, intro video (Gemini and Claude as manager and coach) |
