@@ -16,6 +16,7 @@ SOCIAL = [
     ("TikTok", "https://www.tiktok.com/@carloaninator"),
     ("Instagram", "https://www.instagram.com/carlo.animator/"),
     ("Threads", "https://www.threads.com/@carlo.animator"),
+    ("Facebook", "https://www.facebook.com/profile.php?id=1476992758828392"),
 ]
 
 
