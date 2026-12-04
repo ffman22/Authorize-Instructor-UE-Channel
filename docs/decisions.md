@@ -120,3 +120,4 @@
 - 1 Dec 2026 (owner): Metricool is the source for Facebook, Instagram, TikTok and Threads performance; vidIQ stays for YouTube analytics and research only (Metricool YouTube video fields are deprecated; vidIQ analytics cost credits).
 - 1 Dec 2026 (owner): Threads posts are images with a hook text and the YouTube link, no video re-uploads; keep several topic tags per post (Claude's one-tag advice came from platform guidance, not our data); compare results on 7 Dec.
 - 3 Dec 2026 (owner): `/links` lists every social profile. Added Facebook (Page id 1476992758828392 from Metricool, URL not opened live); TikTok, Instagram and Threads handles match live Metricool post URLs.
+- 4 Dec 2026 (owner): weekly devlog of his UEFN Pro Bootcamp Metroidvania (2.5D, puzzles, combat rooms, movement skills, final boss), twice a week if time allows. Devlog #1 shows Room Manager, platforms, breakable platforms, killzone and checkpoint. Spec: `docs/devlog_bootcamp.md`.
