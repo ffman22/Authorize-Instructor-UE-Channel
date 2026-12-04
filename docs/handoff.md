@@ -23,3 +23,4 @@ Checkpoint (27 Nov 2026, evening; overwrite at every recap):
 - 1 Dec 2026: shot list S00-S101 written (improvised narration). Overlays are built from take transcripts after recording.
 - 4 Dec 2026: devlog #1 script drafted in `docs/devlog_bootcamp.md`; owner answers open questions (language, next skill, name) and records the list, then manifest and render.
 - 4 Dec 2026: devlog reworked to full video plus companion Short (`docs/devlog_bootcamp.md`).
+- 4 Dec 2026: Night Runners title, English, playlist and Discord text drafted in `docs/devlog_bootcamp.md`; only the next skill question is open.

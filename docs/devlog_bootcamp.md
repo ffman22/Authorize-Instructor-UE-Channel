@@ -1,6 +1,6 @@
-# Devlog: Metroidvania for the UEFN Pro Bootcamp
+# Devlog: Night Runners (UEFN Pro Bootcamp)
 
-Owner's weekly devlog of the game he builds in the bootcamp. Own footage only (screen captures of his project, rights `own`). Format follows `docs/script_format.md` (result first). Comment keyword: `UNREAL`. Every platform text asks to comment it and links the workshop.
+Working title: **Night Runners** (temporary). Language: English. Playlist: `UEFN Pro Bootcamp`. Owner's weekly devlog of the game he builds in the bootcamp. Own footage only (screen captures of his project, rights `own`). Format follows `docs/script_format.md` (result first). Comment keyword: `UNREAL`. Every platform text asks to comment it and links the workshop.
 
 ## Project pitch (use in every episode, 1 line)
 Minimalist 2.5D Metroidvania in UEFN: basic puzzles, combat rooms, movement skills to unlock, final boss and escape. Goal of the bootcamp: see how far the classic Metroidvania pieces can be pushed inside UEFN.
@@ -39,11 +39,15 @@ Real state: Room Manager that creates rooms; platforms; breakable platforms; kil
 4. Verse/device logic of killzone and checkpoint (zoom on one node, then back to gameplay).
 5. Owner voiceover (Spanish speech-to-text is fine; captions in the video language he picks).
 
+## Discord project description (draft, English)
+For the official Pro Bootcamp Discord "project description" field; goal is to send bootcamp and UEFN people to the channel.
+
+> **Night Runners** (working title): a minimalist 2.5D Metroidvania built in UEFN for the Pro Bootcamp. Basic puzzles, combat rooms, movement skills to unlock, a final boss and an escape. Goal: see how far the classic Metroidvania pieces can be pushed inside UEFN. Weekly devlogs show the Room Manager, breakable platforms, killzones and checkpoints, and what comes next: https://www.youtube.com/@Carlo-Animator (playlist: UEFN Pro Bootcamp). Tell me which skill to add first!
+
+Owner posts it; the playlist link goes in once the playlist exists (created private, public on "publica").
+
 ## Open questions for the owner
-- Video language: Spanish (his project audience) or English (channel)?
-- Which skill comes next week, to end episode 1 with an open loop?
-- Show the game name/working title? 
-- Do we upload to the Unreal channel playlist `UEFN Devlog`?
+- Which skill comes next week, to end devlog #1 with an open loop?
 
 ## Roadmap shown on the end card
 Rooms > Puzzles > Combat rooms > Movement skills > Boss > Exit.
