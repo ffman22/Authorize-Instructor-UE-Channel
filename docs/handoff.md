@@ -24,3 +24,4 @@ Checkpoint (27 Nov 2026, evening; overwrite at every recap):
 - 4 Dec 2026: devlog #1 script drafted in `docs/devlog_bootcamp.md`; owner answers open questions (language, next skill, name) and records the list, then manifest and render.
 - 4 Dec 2026: devlog reworked to full video plus companion Short (`docs/devlog_bootcamp.md`).
 - 4 Dec 2026: Night Runners title, English, playlist and Discord text drafted in `docs/devlog_bootcamp.md`; only the next skill question is open.
+- 4 Dec 2026: first room design and slide tease recorded in `docs/devlog_bootcamp.md`; no open questions. Next: owner records the clips, then manifest.

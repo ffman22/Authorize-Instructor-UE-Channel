@@ -22,7 +22,7 @@ Real state: Room Manager that creates rooms; platforms; breakable platforms; kil
 | 1:15-2:30 | Room Manager in editor: create a room live | How rooms are created, config, why one manager instead of hand-placing. |
 | 2:30-3:20 | Static vs breakable platforms | How a platform breaks, trigger, reset. |
 | 3:20-4:20 | Killzone and checkpoint logic (zoom one node, back to gameplay) | Killzone sends you to the last checkpoint, not the start; how the checkpoint is stored. |
-| 4:20-5:00 | Roadmap card: Rooms > Puzzles > Combat > Movement skills > Boss > Exit | Next devlog: <next thing>. "Comment UNREAL and tell me which Metroidvania skill I must add first." |
+| 4:20-5:00 | Roadmap card: Rooms > Puzzles > Combat > Movement skills > Boss > Exit | Next devlog: you get your first skill, the slide. "Comment UNREAL and tell me: slide or double jump first?" |
 
 ### Companion Short (about 25 s, micro-tip style)
 | Time | Screen | Voice / caption |
@@ -30,7 +30,7 @@ Real state: Room Manager that creates rooms; platforms; breakable platforms; kil
 | 0:00-0:03 | Killzone fall, checkpoint respawn; hook text `DEVLOG #1` | "I'm building a Metroidvania in UEFN." |
 | 0:03-0:08 | Breakable platform, room creation clip | "Week 1: rooms from one manager, platforms that break, killzones with checkpoints." |
 | 0:08-0:22 | 2-3 fast cuts of gameplay | "Devlog 1 of my UEFN Pro Bootcamp game." |
-| 0:22-0:27 | Arrow to the full video | "Full devlog on the channel. Comment UNREAL for the next skill." |
+| 0:22-0:27 | Arrow to the full video | "Full devlog on the channel. Comment UNREAL: slide or double jump first?" |
 
 ## Recording list (owner)
 1. Gameplay: fall into killzone, respawn at checkpoint (2 takes, different rooms).
@@ -46,8 +46,13 @@ For the official Pro Bootcamp Discord "project description" field; goal is to se
 
 Owner posts it; the playlist link goes in once the playlist exists (created private, public on "publica").
 
-## Open questions for the owner
-- Which skill comes next week, to end devlog #1 with an open loop?
+## First room design (owner, 4 Dec)
+1. Start: the player jumps across platforms; some collapse.
+2. More collapsing platforms.
+3. The player reaches the **slide** pickup (first skill; double jump is the fallback if slide changes).
+4. After it: collapsing platforms again, plus a block that can only be passed by sliding, which teaches the skill.
+
+Devlog #1 shows no skill yet. Its open loop and end card tease the next devlog: "next week you get the slide". Devlog #2 shows the slide pickup and the block.
 
 ## Roadmap shown on the end card
 Rooms > Puzzles > Combat rooms > Movement skills > Boss > Exit.
