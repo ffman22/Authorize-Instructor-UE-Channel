@@ -1,12 +1,12 @@
-# Devlog: Night Runners (UEFN Pro Bootcamp)
+# Devlog: Nightfall District (UEFN Pro Bootcamp)
 
-Working title: **Night Runners** (temporary). Language: English. Playlist: `UEFN Pro Bootcamp`. Owner's weekly devlog of the game he builds in the bootcamp. Own footage only (screen captures of his project, rights `own`). Format follows `docs/script_format.md` (result first). Comment keyword: `UNREAL`. Every platform text asks to comment it and links the workshop.
+Game name: **Nightfall District** (final; cyberpunk, futuristic night look). Language: English. Playlist: `UEFN Pro Bootcamp`. Owner's weekly devlog of the game he builds in the bootcamp. Own footage only (screen captures of his project, rights `own`). Format follows `docs/script_format.md` (result first). Comment keyword: `UNREAL`. Every platform text asks to comment it and links the workshop.
 
 ## Project pitch (use in every episode, 1 line)
 Minimalist 2.5D Metroidvania in UEFN: basic puzzles, combat rooms, movement skills to unlock, final boss and escape. Goal of the bootcamp: see how far the classic Metroidvania pieces can be pushed inside UEFN.
 
 ## Cadence and formats
-- One or two devlogs per week (two only if the owner has time). Same title pattern: `UEFN Metroidvania Devlog #N: <one result>`; same banner and end card each week.
+- One or two devlogs per week (two only if the owner has time). Same title pattern: `Nightfall District Devlog #N: <one result>`; same banner and end card each week.
 - **Main piece = full devlog video** (YouTube, 4-7 min, not a Short). It carries all the content. Beats follow the long format in `docs/script_format.md` (payoff first, visual change every 15 s, overlays over the moving viewport).
 - **Companion Short** (<= 60 s, 9:16, YouTube Shorts, Reels, TikTok) per devlog: hook of what the episode shows, "Devlog #N of my UEFN Pro Bootcamp game", then points to the full video (`related_video`). It does not teach; the rest lives in the full video.
 
@@ -16,7 +16,7 @@ Real state: Room Manager that creates rooms; platforms; breakable platforms; kil
 ### Full video (about 5 min)
 | Time | Screen | Voice / caption |
 |---|---|---|
-| 0:00-0:10 | Player falls into killzone, snaps to checkpoint, keeps running; banner `UEFN METROIDVANIA #1` | "Die, respawn at the last checkpoint, keep going. Here is how it works." (say "UEFN") |
+| 0:00-0:10 | Player falls into killzone, snaps to checkpoint, keeps running; banner `NIGHTFALL DISTRICT #1` | "Die, respawn at the last checkpoint, keep going. Here is how it works." (say "UEFN") |
 | 0:10-0:30 | Montage: rooms, breakable platform, boss silhouette/concept if any | "This is week 1 of a Metroidvania I build for the UEFN Pro Bootcamp. By the end you'll see how rooms get built from one manager." (open loop) |
 | 0:30-1:15 | Pitch card + gameplay | The idea: 2.5D, puzzles with basic mechanics, combat rooms, movement skills to unlock, final boss and escape. Bootcamp goal: how far UEFN can go with the classic Metroidvania pieces. |
 | 1:15-2:30 | Room Manager in editor: create a room live | How rooms are created, config, why one manager instead of hand-placing. |
@@ -42,7 +42,7 @@ Real state: Room Manager that creates rooms; platforms; breakable platforms; kil
 ## Discord project description (draft, English)
 For the official Pro Bootcamp Discord "project description" field; goal is to send bootcamp and UEFN people to the channel.
 
-> **Night Runners** (working title): a minimalist 2.5D Metroidvania built in UEFN for the Pro Bootcamp. Basic puzzles, combat rooms, movement skills to unlock, a final boss and an escape. Goal: see how far the classic Metroidvania pieces can be pushed inside UEFN. Weekly devlogs show the Room Manager, breakable platforms, killzones and checkpoints, and what comes next: https://www.youtube.com/@Carlo-Animator (playlist: UEFN Pro Bootcamp). Tell me which skill to add first!
+> **Nightfall District** (cyberpunk night Metroidvania): a minimalist 2.5D Metroidvania built in UEFN for the Pro Bootcamp. Basic puzzles, combat rooms, movement skills to unlock, a final boss and an escape. Goal: see how far the classic Metroidvania pieces can be pushed inside UEFN. Weekly devlogs show the Room Manager, breakable platforms, killzones and checkpoints, and what comes next: https://www.youtube.com/@Carlo-Animator (playlist: UEFN Pro Bootcamp). Tell me which skill to add first!
 
 Owner posts it; the playlist link goes in once the playlist exists (created private, public on "publica").
 

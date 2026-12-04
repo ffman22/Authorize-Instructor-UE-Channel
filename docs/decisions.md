@@ -124,3 +124,4 @@
 - 4 Dec 2026 (owner): the devlog main piece is a full video (4-7 min, one or two per week), not a Short. Each episode also gets a companion Short that hooks "Devlog #N of my UEFN Pro Bootcamp game" and points to the full video.
 - 4 Dec 2026 (owner): devlog game working title is Night Runners; language English; playlist `UEFN Pro Bootcamp`. A project description for the Pro Bootcamp Discord links the channel to bring bootcamp and UEFN people to it.
 - 4 Dec 2026 (owner): Night Runners first room: collapsing platforms, then the slide pickup, then collapsing platforms plus a block passed by sliding. Devlog #1 has no skill (teases the slide); double jump is the fallback first skill.
+- 4 Dec 2026 (owner): the game's real name is Nightfall District (replaces the temporary Night Runners); cyberpunk, futuristic night look. Devlog titles use it.
