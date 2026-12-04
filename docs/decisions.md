@@ -121,3 +121,4 @@
 - 1 Dec 2026 (owner): Threads posts are images with a hook text and the YouTube link, no video re-uploads; keep several topic tags per post (Claude's one-tag advice came from platform guidance, not our data); compare results on 7 Dec.
 - 3 Dec 2026 (owner): `/links` lists every social profile. Added Facebook (Page id 1476992758828392 from Metricool, URL not opened live); TikTok, Instagram and Threads handles match live Metricool post URLs.
 - 4 Dec 2026 (owner): weekly devlog of his UEFN Pro Bootcamp Metroidvania (2.5D, puzzles, combat rooms, movement skills, final boss), twice a week if time allows. Devlog #1 shows Room Manager, platforms, breakable platforms, killzone and checkpoint. Spec: `docs/devlog_bootcamp.md`.
+- 4 Dec 2026 (owner): the devlog main piece is a full video (4-7 min, one or two per week), not a Short. Each episode also gets a companion Short that hooks "Devlog #N of my UEFN Pro Bootcamp game" and points to the full video.

@@ -24,7 +24,7 @@ Then follow `docs/setup_checklist.md` (YouTube and Instagram access).
 | `docs/analysis/J0UkQu53Lso_reference_short.md` | Gemini analysis of a 1.1M-view reference Short (format only, no footage) |
 | `docs/creator_brief.md` | Owner's standing requirements for thumbnails, audience, scripts, metrics, intro video (Gemini and Claude as manager and coach) |
 | `docs/script_intro.md` | Channel trailer (on camera, about 2 min), its separate vertical version for Instagram, TikTok and Threads, and the short and long credibility intros |
-| `docs/devlog_bootcamp.md` | Weekly UEFN Pro Bootcamp devlog: pitch, cadence, devlog #1 script, recording list |
+| `docs/devlog_bootcamp.md` | Weekly UEFN Pro Bootcamp devlog: pitch, cadence, full video and companion Short for #1, recording list |
 | `docs/script_format.md` | The format every script follows: result first, Short and long beats, editing, idea backlog |
 | `docs/series_ue5_secret.md` | Series "AAA UE5 Secret:" episodes 1-3: scripts, recording list, gates; drafts in `videos/ue5-secret-0*/` and `videos/channel-intro/` |
 | `.claude/hooks/gemini-route.mjs` | Routes video analysis and long texts to Gemini: reminder on the prompt, asks the owner before Claude does that work |
