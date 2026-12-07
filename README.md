@@ -18,9 +18,13 @@ Then follow `docs/setup_checklist.md` (YouTube and Instagram access).
 | `docs/posting_strategy.md` | Slots, copy rules, who does what |
 | `docs/channel_audit_2026-11-27.md` | Live YouTube errors and research-doc review |
 | `docs/stats_review_2026-11-28.md` | YouTube, Instagram and TikTok stats from owner screenshots, findings and proposals |
+| `docs/stats_review_2026-12-01.md` | Facebook, Instagram, TikTok and YouTube stats from Metricool and vidIQ, findings and proposals |
+| `docs/instagram_visits_tracking.md` | Instagram baseline and checks around the 3 Dec iAnimate and Unreal workshop posts |
+| `docs/yt_studio_ai_2026-11-29.md` | YouTube Studio AI analysis of the latest uploads and the owner's decisions on it |
 | `docs/analysis/J0UkQu53Lso_reference_short.md` | Gemini analysis of a 1.1M-view reference Short (format only, no footage) |
 | `docs/creator_brief.md` | Owner's standing requirements for thumbnails, audience, scripts, metrics, intro video (Gemini and Claude as manager and coach) |
 | `docs/script_intro.md` | Channel trailer (on camera, about 2 min), its separate vertical version for Instagram, TikTok and Threads, and the short and long credibility intros |
+| `docs/devlog_bootcamp.md` | Weekly UEFN Pro Bootcamp devlog: pitch, cadence, full video and companion Short for #1, recording list |
 | `docs/script_format.md` | The format every script follows: result first, Short and long beats, editing, idea backlog |
 | `docs/series_ue5_secret.md` | Series "AAA UE5 Secret:" episodes 1-3: scripts, recording list, gates; drafts in `videos/ue5-secret-0*/` and `videos/channel-intro/` |
 | `.claude/hooks/gemini-route.mjs` | Routes video analysis and long texts to Gemini: reminder on the prompt, asks the owner before Claude does that work |
@@ -33,6 +37,8 @@ Then follow `docs/setup_checklist.md` (YouTube and Instagram access).
 | `docs/context_budget.md` | Token budgets |
 | `docs/decisions.md` | Decisions log |
 | `docs/handoff.md` | Checkpoint |
+| `docs/tutorial_character_import.md` | Outline of the 59-min English tutorial (character import, skeleton fixes, ragdoll, retargeting); spec in `videos/character-import-tutorial/` |
+| `docs/tutorial_character_import_shots.md` | Shot list of the character import tutorial: takes, start and end states, snapshots |
 | `videos/_template/manifest.json` | Copy this to start a Short (one tip, one cut of one own video) |
 | `tools/rights_gate.py` | Validates a tip manifest (rights, source, cut <= 60 s, privacy); exit 0 = pass |
 | `tools/build_video.py` | Renders `out/<id>.mp4` 1080x1920 from the cut: blurred-fill fit, headline, source audio, optional `cta` end card (workshop) or animated splash appended after a 1 s fade to black and silence; `--selftest` |
@@ -54,6 +60,7 @@ Then follow `docs/setup_checklist.md` (YouTube and Instagram access).
 | `tools/channel_thumbs.py` | Covers from a video frame or the owner's template art (settings in `data/brand/thumbs.json`); Shorts use the template positions; `--set` uploads only owner-approved ones |
 | `tools/social_stats.py` | Pulls YouTube channel and video stats via the Data API into `data/social_stats.json`; `--ig/--tiktok/--threads followers,following,posts` add the other accounts. Local snapshot only: the Social Tracker artifact reads Metricool live |
 | `.claude/skills/gemini/` | `/gemini <task>` quick access to `gemini_task.py` |
+| `.claude/skills/links/`, `tools/links.py` | `/links`: channel with subscribe, workshop and social links to paste |
 | `.env.example` | Names of the `.env` keys (no values); copy to `.env` |
 | `installers/Instalar_Estudio_Voz_y_HyperFrames.bat` | Owner-run menu: local voice studio (Voicebox, CUDA) and HyperFrames Studio + skills for Claude and Gemini |
 | `data/voice_profiles/` | Owner's voice samples for Voicebox cloning (WAV 48 kHz, 24 bit, mono); contents git-ignored, own voice only |
