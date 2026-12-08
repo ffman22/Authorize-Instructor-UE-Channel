@@ -44,7 +44,7 @@ List layers with `tools/psd_layers.py <file>`.
 
 ## Music
 - `data/clips/music/audiocopper-upbeat-dance-pop-642415.mp3`: Upbeat Dance Pop by AudioCopper, Pixabay (royalty free, https://pixabay.com/music/dance-upbeat-dance-pop-642415/). Owner's pick for the series Shorts; mixed by `tools/compose_short.py` (quiet under voice, louder over speed-ups).
-- `data/clips/music/miromaxmusic-dubstep-no-copyright-642579.mp3`: dubstep by miromaxmusic (file name suggests Pixabay; licence page not checked). Owner's pick for the Nightfall District devlog.
+- `data/clips/music/miromaxmusic-dubstep-no-copyright-642579.mp3`: dubstep by miromaxmusic (royalty free, owner's statement 8 Dec 2026; licence page not opened by Claude). Owner's pick for the Nightfall District devlog.
 
 ## Nightfall District devlog (owner's art, 8 Dec 2026)
 | File | What it is |

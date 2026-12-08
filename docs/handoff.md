@@ -4,7 +4,7 @@
 Checkpoint (8 Dec 2026, night; overwrite at every recap):
 - Nightfall District devlog 1 approved by the owner and scheduled for 9 Dec: YouTube long `IiDLP0-nhdU` 17:00 UTC, YouTube Short `B-GMAVg-YaQ` 18:00 UTC (both private with publishAt, thumbnails set), Instagram 458705555 (ffman22, serberox), Facebook 458705581 and TikTok 458705637 at 19:00 Paris with the vertical cover. Private playlist `UEFN Pro Bootcamp` (`PLCYmvU4uUtis`) holds the long video.
 - Check after 9 Dec that all five went live; compare retention of the long video and the Short.
-- By hand in YouTube Studio: first comment on both (API 403), end screen on the long video, Related video on the Short, check the copyright claim and the music licence (miromaxmusic, not checked). Playlist public only on "publica".
+- By hand in YouTube Studio: first comment on both (API 403), end screen on the long video, Related video on the Short, check there is no copyright claim (music is royalty free per the owner). Playlist public only on "publica".
 - Not published: Threads post and community post (Threads is not connected in Metricool). Island code still unknown ("maybe you want to play it").
 - Devlog 2 topics announced on screen: item pickups, double jump/slide/run, harder puzzles, save rooms, health instead of instant death. Recipe: `docs/devlog_bootcamp.md` (Production recipe).
 - YouTube token expired again 8 days after 30 Nov and was renewed 8 Dec: the Google OAuth app is probably in "Testing" status (not checked).
