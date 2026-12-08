@@ -56,3 +56,16 @@ Devlog #1 shows no skill yet. Its open loop and end card tease the next devlog: 
 
 ## Roadmap shown on the end card
 Rooms > Puzzles > Combat rooms > Movement skills > Boss > Exit.
+
+## Production recipe (from devlog #1, 8 Dec 2026)
+Owner talks in their own words: give talking points, not a script. Takes go in `data/clips/Devlog_BootCamp/Devlog_0N/`, new versions with `_v2`.
+
+| Take | Content | Edit |
+|---|---|---|
+| `MontageIntro` (silent gameplay) | falls and respawns | 1.4x, hook words synced to each event |
+| `Intro_voice-Over` (audio) | 15-20 s, what the episode shows | over `MontageRoom`, banner first 3.5 s, music lower from here |
+| `UEFN_Logic` (screen and voice) | editor explanation, ends with the gameplay result | labels on top, burned captions |
+| `Outro_V2_part1` / `part2` (audio) | next topics / comment and subscribe | blurred montage with topic list / end screen |
+
+Steps: transcribe (faster-whisper), clean the voice files, copy `videos/nightfall-devlog-01*/cuts.json` and edit times, `compose_devlog.py`, `compose_devlog_short.py` (also `--splash social_full`), manifests and `spec.json`, approval sheet, upload and schedule.
+
