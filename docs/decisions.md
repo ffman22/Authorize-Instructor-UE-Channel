@@ -130,3 +130,4 @@
 - 4 Dec 2026 (owner): Night Runners first room: collapsing platforms, then the slide pickup, then collapsing platforms plus a block passed by sliding. Devlog #1 has no skill (teases the slide); double jump is the fallback first skill.
 - 4 Dec 2026 (owner): the game's real name is Nightfall District (replaces the temporary Night Runners); cyberpunk, futuristic night look. Devlog titles use it.
 - 7 Dec 2026 (owner): devlog #1 thumbnail is variant A "METROIDVANIA IN UEFN" (Nightfall District logo top right, DEVLOG #1 tag, Pro Bootcamp badge bottom right, AI character on the game background). Banner and thumbnail files live in Drive, not git; the channel banner stays unchanged.
+- 8 Dec 2026 (owner): the full Nightfall District devlog is a YouTube Premiere, shared in the Pro Bootcamp Discord showcase channel. The API cannot set Premiere: it is done in Studio by hand; still private/scheduled until "publica". Spec: `docs/devlog_bootcamp.md`.

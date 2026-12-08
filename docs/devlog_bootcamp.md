@@ -10,6 +10,12 @@ Minimalist 2.5D Metroidvania in UEFN: basic puzzles, combat rooms, movement skil
 - **Main piece = full devlog video** (YouTube, 4-7 min, not a Short). It carries all the content. Beats follow the long format in `docs/script_format.md` (payoff first, visual change every 15 s, overlays over the moving viewport).
 - **Companion Short** (<= 60 s, 9:16, YouTube Shorts, Reels, TikTok) per devlog: hook of what the episode shows, "Devlog #N of my UEFN Pro Bootcamp game", then points to the full video (`related_video`). It does not teach; the rest lives in the full video.
 
+## Premiere and Discord showcase (owner, 8 Dec)
+- The full devlog is a **YouTube Premiere** (scheduled, public at the set time), not a plain upload. The owner shares the Premiere link in the Pro Bootcamp Discord showcase channel, so the bootcamp watches live and sends traffic to the channel.
+- Upload stays private/scheduled until the owner says "publica" and `tools/approval.py check <id>` passes. The YouTube API has no Premiere field: set "Premiere" for the scheduled video in YouTube Studio by hand (if Studio does not offer it for the API upload, upload that one video in Studio). Record the date, time and watch URL in the manifest.
+- Date and time: pick a slot when most of the bootcamp is online (owner decides); the Discord post goes out with the watch URL and the thumbnail.
+- The companion Short goes out after the Premiere starts, pointing to it (`related_video`).
+
 ## Devlog #1 (what exists today)
 Real state: Room Manager that creates rooms; platforms; breakable platforms; killzones that send the player to the last checkpoint.
 
