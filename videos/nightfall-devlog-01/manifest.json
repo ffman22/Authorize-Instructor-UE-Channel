@@ -1,0 +1,38 @@
+{
+  "id": "nightfall-devlog-01",
+  "format": "long",
+  "topic": "UEFN Pro Bootcamp",
+  "title": "Nightfall District Devlog 1: Rooms and Falling Platforms in UEFN",
+  "source": {
+    "drive_file_id": "",
+    "file": "data/clips/Devlog_BootCamp/Devlog_01/UEFN_Logic_v2_clean.mp4"
+  },
+  "start": 0,
+  "rights": "own",
+  "proof": "",
+  "credit": "Music: dubstep by miromaxmusic",
+  "description": "Unreal for Animators workshop at iAnimate: https://ianimate.net/workshops/unreal-for-animators\n\nDevlog #1 of Nightfall District, a minimalist 2.5D Metroidvania I'm building in UEFN for the Pro Bootcamp. This week: how the rooms are built, the room manager, the room prefab and the falling platforms.\n\nComment UNREAL to learn more about the project and follow it.\n\n0:00 Die and respawn\n0:15 What this devlog covers\n0:33 The test room\n1:00 Room prefab\n1:10 Falling platform component\n1:30 Platform manager\n1:43 Meshes, particles and material\n2:25 The result\n3:09 Next devlog\n\nUnreal for Animators workshop at iAnimate: https://ianimate.net/workshops/unreal-for-animators\niAnimate on YouTube: https://www.youtube.com/@iAnimateWS\nTikTok: https://www.tiktok.com/@carloaninator\nMy channel: https://www.youtube.com/@Carlo-Animator\n\nMusic: miromaxmusic",
+  "hashtags": [
+    "#UEFN",
+    "#unrealengine",
+    "#gamedev"
+  ],
+  "tags": [
+    "uefn devlog",
+    "uefn metroidvania",
+    "uefn pro bootcamp",
+    "nightfall district",
+    "uefn falling platforms",
+    "Unreal for Fortnite",
+    "unreal editor for fortnite"
+  ],
+  "first_comment": "Comment UNREAL to follow the project. Which move first: dash or double jump?",
+  "ig_caption": "",
+  "video_file": "out/nightfall-devlog-01.mp4",
+  "privacy": "private",
+  "publish_at": "2026-12-09T17:00:00Z",
+  "ready_to_publish": true,
+  "community_post": "Devlog 1 of Nightfall District is out: rooms from prefabs, falling platforms and checkpoints in UEFN.\n\nComment UNREAL to follow the project.",
+  "threads_post": "Devlog 1 of Nightfall District is on YouTube: how I build the rooms of my 2.5D Metroidvania in UEFN.\n\nComment UNREAL to follow the project.\n#UEFN #gamedev",
+  "tiktok_caption": ""
+}

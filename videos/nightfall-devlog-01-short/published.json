@@ -1,0 +1,38 @@
+{
+  "instagram": {
+    "scheduled": "2026-12-09T19:00:00 Europe/Paris",
+    "media": "Drive 19PaM8VJWYYeGvi9I-U_H41yDMKb2sN_y (social_full splash)",
+    "metricool_id": 458705555,
+    "type": "REEL",
+    "collaborators": [
+      "ffman22",
+      "serberox"
+    ],
+    "cover": "Drive 1PSLd1stPXDBBblr7hW83g21GurADdeBC"
+  },
+  "facebook": {
+    "scheduled": "2026-12-09T19:00:00 Europe/Paris",
+    "media": "Drive 19PaM8VJWYYeGvi9I-U_H41yDMKb2sN_y (social_full splash)",
+    "metricool_id": 458705581,
+    "type": "REEL",
+    "cover": "Drive 1PSLd1stPXDBBblr7hW83g21GurADdeBC"
+  },
+  "tiktok": {
+    "scheduled": "2026-12-09T19:00:00 Europe/Paris",
+    "media": "Drive 19PaM8VJWYYeGvi9I-U_H41yDMKb2sN_y (social_full splash)",
+    "metricool_id": 458705637,
+    "privacy": "public",
+    "isAigc": false,
+    "cover": "Drive 1PSLd1stPXDBBblr7hW83g21GurADdeBC"
+  },
+  "youtube": {
+    "video_id": "B-GMAVg-YaQ",
+    "url": "https://youtube.com/shorts/B-GMAVg-YaQ",
+    "format": "short",
+    "privacy": "private",
+    "publish_at": "2026-12-09T18:00:00.000Z",
+    "uploaded_at": "2026-12-08T01:37:58Z",
+    "file": "D:\\Projects\\Authorize-Instructor-UE-Channel\\out\\nightfall-devlog-01-short.mp4",
+    "first_comment_error": "HTTP 403 forbidden: The API project is not verified/audited for this call. See docs/setup_checklist.md item q-yt-audit (request the YouTube API compliance audit, or upload manually meanwhile)."
+  }
+}

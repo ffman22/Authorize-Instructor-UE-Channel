@@ -29,3 +29,6 @@ Previous checkpoint, still open items:
 - Kit 0.5.1 recorded (agents-office 0.2.1 fix): on the PC start a new session so install-mods pulls the plugin, then retry `/agentes-office`.
 - Open: yt-dlp vs never-rip rule; Drive for Desktop missing, media not synced.
 - Older: YouTube API audit (`q-yt-audit`); Instagram highlights; ffman22 collaborator invites; plan in `docs/instagram_plan.md`.
+- 8 Dec 2026: devlog 1 rendered (`out/nightfall-devlog-01.mp4`, 4:04, outro parts 1 and 2 in) from `videos/nightfall-devlog-01/`; waiting for the owner's review. Nothing uploaded; no companion Short yet.
+- 8 Dec 2026: devlog 1 ready for approval (`out/review/approval-sheet.html`): long 9 Dec 17:00 UTC, Short 10 Dec 17:00 UTC (`nightfall-devlog-01-short`, social copy `out/nightfall-devlog-01-short-social.mp4`). Nothing uploaded or scheduled; playlist `UEFN Pro Bootcamp` and YouTube end screen still to do.
+- 8 Dec 2026: devlog Short scheduled in Metricool for 9 Dec 19:00 Paris (Instagram 458702827, Facebook 458702877, TikTok 458702980), without the vertical cover yet. YouTube upload (long and Short) waits for the owner to finish the Google sign-in. Threads is not connected in Metricool.

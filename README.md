@@ -51,6 +51,8 @@ Then follow `docs/setup_checklist.md` (YouTube and Instagram access).
 | `tools/gemini_image.py` | Creates or edits draft images with Gemini (needs billing: free tier quota is 0) |
 | `tools/cut_timeline.py` | Rough cut for DaVinci Resolve: `propose VIDEO` (local Whisper + pause cuts for owner approval), then `build VIDEO` writes FCP7 XML to `out/timelines/`; import on the Edit page with Ctrl+Shift+I |
 | `tools/vertical_camera.py` | Vertical 9:16 preview of an Unreal screen capture from `videos/<id>/cuts.json` (owner's segments, speeds, voice retakes and camera shots: whole graph, mouse tracking, focus, Details panel); writes `out/check/<id>-vertical.mp4`, no banner or captions yet |
+| `tools/compose_devlog.py` | 16:9 devlog from `videos/<id>/cuts.json`: trims, punch-in, voice, hook and label text, music, end card; writes `out/<id>.mp4` |
+| `tools/compose_devlog_short.py` | 9:16 companion Short of a devlog from `videos/<id>/cuts.json`: game window on the game art, hook words, captions, end splash and cover |
 | `tools/compose_short.py` | Final series Short from `cuts.json` and the vertical cut: result-first hook, banner, credits, b-roll, captions, problem shot, music bed, splash; writes `out/<id>.mp4` |
 | `tools/series_thumb.py` | Vertical cover for a series Short in the owner's template layout (series name, title, graph card, optional photo and watermark); writes `out/thumbs/<id>-brand.jpg` |
 | `tools/find_moments.py` | Gemini watches an own long video (360p proxy, once, cached) and lists Short-sized tip moments; `--make-manifests` writes drafts with `ready_to_publish` false |

@@ -44,3 +44,13 @@ List layers with `tools/psd_layers.py <file>`.
 
 ## Music
 - `data/clips/music/audiocopper-upbeat-dance-pop-642415.mp3`: Upbeat Dance Pop by AudioCopper, Pixabay (royalty free, https://pixabay.com/music/dance-upbeat-dance-pop-642415/). Owner's pick for the series Shorts; mixed by `tools/compose_short.py` (quiet under voice, louder over speed-ups).
+- `data/clips/music/miromaxmusic-dubstep-no-copyright-642579.mp3`: dubstep by miromaxmusic (file name suggests Pixabay; licence page not checked). Owner's pick for the Nightfall District devlog.
+
+## Nightfall District devlog (owner's art, 8 Dec 2026)
+| File | What it is |
+|---|---|
+| `out/thumbs/nightfall-devlog-01-brand.jpg` | Approved devlog #1 thumbnail A, "METROIDVANIA IN UEFN" (1280x720) |
+| `data/brand/nightfall/nightfall-banner.webp` | 16:9 banner: character, game logo, Pro Bootcamp badge (2000x1125) |
+| `data/brand/nightfall/nightfall-logo.webp` | Game logo on dark navy, not transparent (1344x756) |
+| `data/brand/nightfall/nightfall-background.webp` | Same art without the logo, badge kept (2000x1125) |
+| `data/brand/nightfall/nightfall-logo-alpha.png` | Game logo with transparent background, cut from the navy logo |

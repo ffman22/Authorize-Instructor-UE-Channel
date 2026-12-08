@@ -27,3 +27,5 @@ https://drive.google.com/drive/folders/1a2K5ul8jKEWDUTlUJLMT_ntwkIDUd5fk
 - Git keeps code and text only. Images, renders and exports stay on disk (ignored by git); their master copy goes to Drive.
 - Manifests point to Drive by ID in `drive_file_id`, never a local path to a heavy file.
 - Drive is the owner's account. Share a file only with the owner's approval.
+
+- `2-shorts-rendered/nightfall-devlog-01` (id 1AnH8lDcgUHzl9ZJgON5UdHVtUTAtvHb_): social Short and vertical cover of devlog 1.

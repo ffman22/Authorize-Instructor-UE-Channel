@@ -1,0 +1,30 @@
+{
+  "engine_and_version": "Unreal Editor for Fortnite (UEFN), Pro Bootcamp 2026",
+  "core_technical_thesis": "Rooms built from a prefab with falling platforms driven by a component and a shared platform manager",
+  "shown_in_video": [
+    "die and respawn at a checkpoint",
+    "room prefab",
+    "falling platform component properties",
+    "platform manager",
+    "meshes, particles and break material",
+    "gameplay result",
+    "list of next devlog topics"
+  ],
+  "not_in_video": [
+    "double jump, slide or dash",
+    "save rooms",
+    "combat",
+    "a published island code"
+  ],
+  "verified_timestamps": {
+    "die_respawn": "0:00-0:15",
+    "intro_voice": "0:15-0:33",
+    "editor": "0:33-3:09",
+    "next_devlog": "3:09-3:56",
+    "comment_subscribe": "3:56-4:05"
+  },
+  "candidate_thumbnail_timestamps": [
+    "art thumbnail A, approved 7 Dec"
+  ],
+  "owner_checked": false
+}

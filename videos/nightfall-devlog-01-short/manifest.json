@@ -1,0 +1,43 @@
+{
+  "id": "nightfall-devlog-01-short",
+  "format": "short",
+  "topic": "UEFN Pro Bootcamp",
+  "title": "I'm Building a Metroidvania in UEFN | Devlog 1",
+  "source": {
+    "drive_file_id": "",
+    "file": "data/clips/Devlog_BootCamp/Devlog_01/MontageRoom.mp4"
+  },
+  "start": 0,
+  "duration": 30.5,
+  "rights": "own",
+  "proof": "",
+  "credit": "Music: dubstep by miromaxmusic",
+  "description": "Unreal for Animators workshop at iAnimate: https://ianimate.net/workshops/unreal-for-animators\n\nDie, respawn at the last checkpoint, keep going. Devlog 1 of Nightfall District, a 2.5D Metroidvania I'm building in UEFN for the Pro Bootcamp. The full devlog is on my channel.\n\nComment UNREAL to follow the project.\n\nMy channel: https://www.youtube.com/@Carlo-Animator\n\nMusic: miromaxmusic",
+  "hashtags": [
+    "#UEFN",
+    "#gamedev",
+    "#devlog"
+  ],
+  "tags": [
+    "uefn devlog",
+    "uefn metroidvania",
+    "nightfall district",
+    "uefn pro bootcamp",
+    "fortnite creative uefn",
+    "Unreal for Fortnite",
+    "unreal editor for fortnite"
+  ],
+  "first_comment": "Comment UNREAL to follow the project. Which move first: dash or double jump?",
+  "ig_caption": "Die, respawn, keep going. Devlog 1 of Nightfall District, my 2.5D Metroidvania in UEFN.\n\nComment UNREAL to follow the project.\nFull devlog on YouTube: Carlo Animator.\nWorkshop: https://ianimate.net/workshops/unreal-for-animators\n\nMusic: miromaxmusic\n#UEFN #Metroidvania #devlog #indiedev #gamedev",
+  "tiktok_caption": "I'm building a Metroidvania in UEFN. Devlog 1: die, respawn, keep going #UEFN #Metroidvania #devlog #indiedev #gamedev\nComment UNREAL to follow the project.\nFull devlog on YouTube, link in bio.",
+  "threads_post": "I'm building a 2.5D Metroidvania in UEFN for the Pro Bootcamp. Devlog 1: rooms from prefabs, falling platforms and checkpoints.\n\nComment UNREAL to follow the project.\n#UEFN #gamedev",
+  "community_post": "Devlog 1 of Nightfall District is out: a 2.5D Metroidvania built in UEFN.\n\nComment UNREAL: dash or double jump first?",
+  "cta": {
+    "type": "full",
+    "keyword": "UNREAL"
+  },
+  "video_file": "out/nightfall-devlog-01-short.mp4",
+  "privacy": "private",
+  "publish_at": "2026-12-09T18:00:00Z",
+  "ready_to_publish": true
+}

@@ -1,0 +1,401 @@
+{
+ "parts": [
+  {
+   "file": "data/clips/Devlog_BootCamp/Devlog_01/MontageIntro.mp4",
+   "in": 0,
+   "out": 21,
+   "crop": "1440:810:240:135",
+   "speed": 1.4
+  },
+  {
+   "file": "data/clips/Devlog_BootCamp/Devlog_01/MontageRoom.mp4",
+   "segments": [
+    [
+     0,
+     12
+    ],
+    [
+     20,
+     26.2
+    ]
+   ],
+   "crop": "1440:810:240:135",
+   "voice": {
+    "file": "data/clips/Devlog_BootCamp/Devlog_01/Intro_voice-Over_v2_clean.wav",
+    "delay": 0.5
+   },
+   "fade_out": 0.35
+  },
+  {
+   "file": "data/clips/Devlog_BootCamp/Devlog_01/UEFN_Logic_v2_clean.mp4",
+   "in": 0,
+   "out": 65.8,
+   "voice": "own",
+   "fade_in": 0.35
+  },
+  {
+   "file": "data/clips/Devlog_BootCamp/Devlog_01/UEFN_Logic_v2_clean.mp4",
+   "in": 78.4,
+   "out": 168.6,
+   "voice": "own"
+  },
+  {
+   "file": "data/clips/Devlog_BootCamp/Devlog_01/MontageIntro.mp4",
+   "segments": [
+    [
+     0,
+     28
+    ],
+    [
+     10,
+     38.0,
+     "data/clips/Devlog_BootCamp/Devlog_01/MontageRoom.mp4"
+    ]
+   ],
+   "crop": "1440:810:240:135",
+   "blur": true,
+   "fade_in": 0.35,
+   "voice": {
+    "file": "data/clips/Devlog_BootCamp/Devlog_01/Outro_V2_full.wav",
+    "delay": 0.4
+   }
+  }
+ ],
+ "labels": [
+  [
+   18.8,
+   23.5,
+   "DEVLOG #1",
+   "UEFN Pro Bootcamp"
+  ],
+  [
+   24.2,
+   28,
+   "2.5D METROIDVANIA",
+   "Built in UEFN"
+  ],
+  [
+   28.4,
+   32.6,
+   "ROOM PREFABS",
+   "Falling platforms, checkpoints, respawn"
+  ],
+  [
+   48.5,
+   55,
+   "CHECKPOINTS",
+   "Spawner and respawn points"
+  ],
+  [
+   60.5,
+   68,
+   "ROOM PREFAB",
+   "One entity with all the falling platforms"
+  ],
+  [
+   71,
+   81,
+   "PLATFORM COMPONENT",
+   "Break, recovery and respawn times"
+  ],
+  [
+   91,
+   98,
+   "PLATFORM MANAGER",
+   "Respawn and player detection"
+  ],
+  [
+   104,
+   111,
+   "MESHES AND PARTICLES",
+   "What you see when a platform breaks"
+  ],
+  [
+   126.5,
+   134,
+   "BREAK MATERIAL",
+   "Simple, driven during gameplay"
+  ],
+  [
+   146,
+   153,
+   "THE RESULT",
+   "Die, respawn, break the platforms"
+  ]
+ ],
+ "music": {
+  "file": "data/clips/music/miromaxmusic-dubstep-no-copyright-642579.mp3",
+  "alone": 0.45,
+  "under": 0.07,
+  "from": 15.0,
+  "factor": 0.4
+ },
+ "hooks": [
+  [
+   2.43,
+   5.28,
+   "DIE."
+  ],
+  [
+   5.29,
+   6.42,
+   "RESPAWN",
+   "at the last checkpoint"
+  ],
+  [
+   6.43,
+   7.85,
+   "KEEP GOING."
+  ],
+  [
+   7.93,
+   10.71,
+   "DIE AGAIN."
+  ],
+  [
+   10.71,
+   12.49,
+   "RESPAWN",
+   "at the last checkpoint"
+  ],
+  [
+   12.5,
+   14.86,
+   "KEEP GOING.",
+   "Here is how it works"
+  ]
+ ],
+ "images": [
+  [
+   15.0,
+   18.5,
+   "data/brand/nightfall/nightfall-banner.webp"
+  ]
+ ],
+ "topic_list": {
+  "start": 189.2,
+  "title": "NEXT DEVLOG",
+  "logo": "data/brand/nightfall/nightfall-logo-alpha.png",
+  "items": [
+   [
+    191.0,
+    "Item pickups",
+    "Abilities the player collects"
+   ],
+   [
+    196.1,
+    "New movement",
+    "Double jump, slide, run and more"
+   ],
+   [
+    201.3,
+    "Harder puzzles",
+    "Built around the new moves"
+   ],
+   [
+    206.9,
+    "Save rooms",
+    "A better checkpoint system"
+   ],
+   [
+    215.2,
+    "Health instead of instant death",
+    "Lose 10% life, die and return to the save room"
+   ]
+  ],
+  "end": 236.0
+ },
+ "captions": [
+  [
+   34.34,
+   38.16,
+   "Now we are here in Unreal Editor for Fortnite,"
+  ],
+  [
+   38.4,
+   41.3,
+   "and here we can see all of the platforms"
+  ],
+  [
+   41.3,
+   46.28,
+   "and everything that I created in this temporary room test I am doing,"
+  ],
+  [
+   47.12,
+   49.64,
+   "this map test, and here we have my spawner,"
+  ],
+  [
+   49.8,
+   52.58,
+   "we have some checkpoints I added in the beginning,"
+  ],
+  [
+   53.18,
+   54.8,
+   "in the middle of another room,"
+  ],
+  [
+   55.46,
+   59.1,
+   "some destructible platforms, all the platforms in the center,"
+  ],
+  [
+   59.1,
+   63.7,
+   "and all of this is controlled mostly by a prefab,"
+  ],
+  [
+   63.7,
+   67.62,
+   "an entity that I created here, where I have all my falling platforms,"
+  ],
+  [
+   68.2,
+   71.42,
+   "as you can see, this falling platform has a"
+  ],
+  [
+   71.42,
+   74.44,
+   "falling platform component that I create, which has some"
+  ],
+  [
+   74.44,
+   77.78,
+   "properties to control how much time it takes to"
+  ],
+  [
+   77.78,
+   83.02,
+   "destroy, the time it takes to recover,"
+  ],
+  [
+   83.02,
+   85.82,
+   "to respawn, to show the cracks and everything."
+  ],
+  [
+   86.58,
+   90.5,
+   "All of these are basically duplicates of themselves,"
+  ],
+  [
+   90.5,
+   92.96,
+   "and they are controlled by this platform manager,"
+  ],
+  [
+   93.7,
+   98.8,
+   "that makes them respawn and detect the player correctly."
+  ],
+  [
+   99.0,
+   101.76,
+   "All of those platforms share the logic together."
+  ],
+  [
+   102.9,
+   107.5,
+   "Now in here I have all the meshes that I create for the platforms,"
+  ],
+  [
+   107.5,
+   112.9,
+   "for the parts of the platforms. In here I have some of the"
+  ],
+  [
+   112.9,
+   119.38,
+   "particles that we create for the falling platforms when they are destroyed,"
+  ],
+  [
+   120.68,
+   123.3,
+   "and when they are breaking."
+  ],
+  [
+   125.34,
+   128.48,
+   "And this is the material, a really"
+  ],
+  [
+   128.48,
+   133.18,
+   "simple material that controls the breaking of the particles."
+  ],
+  [
+   133.18,
+   138.16,
+   "With all of these values in here"
+  ],
+  [
+   138.16,
+   142.94,
+   "we control the gameplay, by detection of the player."
+  ],
+  [
+   144.8,
+   149.32,
+   "So with all of this, we can see the result, when we have the player at"
+  ],
+  [
+   149.32,
+   151.42,
+   "the beginning of the room."
+  ],
+  [
+   152.66,
+   157.62,
+   "At the end of the room, jumping here, the player will die,"
+  ],
+  [
+   157.62,
+   161.18,
+   "and will appear in the checkpoint, and then you can start"
+  ],
+  [
+   161.18,
+   163.82,
+   "to run the platforms, and the platforms start to"
+  ],
+  [
+   163.82,
+   166.6,
+   "break and then disappear, and the player will die."
+  ],
+  [
+   167.12,
+   168.5,
+   "And that happened."
+  ],
+  [
+   171.76,
+   174.2,
+   "Now we will start to jump into the room,"
+  ],
+  [
+   174.72,
+   179.36,
+   "and we will try to reach the other side of the room."
+  ],
+  [
+   179.64,
+   182.64,
+   "This will teach the basic movements, the basic"
+  ],
+  [
+   182.64,
+   189.0,
+   "jumping mechanics, jumping height and distance that the player has in the game."
+  ]
+ ],
+ "end_scene": {
+  "start": 236.0,
+  "background": "data/brand/nightfall/nightfall-background.webp",
+  "logo": "data/brand/nightfall/nightfall-logo-alpha.png",
+  "keyword": "UNREAL"
+ }
+}

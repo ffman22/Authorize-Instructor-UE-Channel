@@ -1,0 +1,22 @@
+{
+  "engine_and_version": "Unreal Editor for Fortnite (UEFN), Pro Bootcamp 2026",
+  "core_technical_thesis": "Die, respawn at the last checkpoint, keep going",
+  "shown_in_video": [
+    "two falls and respawns",
+    "falling platforms",
+    "owner's intro voice"
+  ],
+  "not_in_video": [
+    "editor setup",
+    "new movement abilities"
+  ],
+  "verified_timestamps": {
+    "hook_words": "0:00-0:10",
+    "voice_over": "0:10-0:27",
+    "splash": "0:27-0:31"
+  },
+  "candidate_thumbnail_timestamps": [
+    "art cover"
+  ],
+  "owner_checked": false
+}

@@ -1,0 +1,95 @@
+{
+ "art": "data/brand/nightfall/nightfall-background.webp",
+ "logo": "data/brand/nightfall/nightfall-logo-alpha.png",
+ "window": "956:536:482:275",
+ "badge": "DEVLOG #1  |  UEFN PRO BOOTCAMP",
+ "parts": [
+  {
+   "file": "data/clips/Devlog_BootCamp/Devlog_01/MontageIntro.mp4",
+   "in": 2.0,
+   "out": 15.5,
+   "speed": 1.4
+  },
+  {
+   "file": "data/clips/Devlog_BootCamp/Devlog_01/MontageRoom.mp4",
+   "in": 0,
+   "out": 17.4,
+   "voice": "data/clips/Devlog_BootCamp/Devlog_01/Intro_voice-Over_v2_clean.wav"
+  }
+ ],
+ "texts": [
+  [
+   0.0,
+   0.93,
+   "big",
+   "METROIDVANIA|built in UEFN"
+  ],
+  [
+   1.0,
+   3.79,
+   "big",
+   "DIE."
+  ],
+  [
+   3.86,
+   4.93,
+   "big",
+   "RESPAWN|at the last checkpoint"
+  ],
+  [
+   5.0,
+   6.36,
+   "big",
+   "KEEP GOING."
+  ],
+  [
+   6.43,
+   9.59,
+   "big",
+   "DIE AGAIN."
+  ],
+  [
+   9.94,
+   12.28,
+   "caption",
+   "In this first devlog, I will open"
+  ],
+  [
+   12.3,
+   15.18,
+   "caption",
+   "my Metroidvania that I am developing in"
+  ],
+  [
+   15.2,
+   18.36,
+   "caption",
+   "UEFN for the bootcamp. I will showcase how I"
+  ],
+  [
+   18.38,
+   22.7,
+   "caption",
+   "use prefabs to create the room manager to control"
+  ],
+  [
+   22.72,
+   26.32,
+   "caption",
+   "my falling platforms, checkpoints and respawn system."
+  ]
+ ],
+ "music": {
+  "file": "data/clips/music/miromaxmusic-dubstep-no-copyright-642579.mp3",
+  "alone": 0.4,
+  "under": 0.06
+ },
+ "cover": {
+  "out": "out/thumbs/nightfall-devlog-01-short-brand.jpg",
+  "lines": [
+   "DEVLOG #1",
+   "METROIDVANIA",
+   "IN UEFN"
+  ]
+ }
+}
