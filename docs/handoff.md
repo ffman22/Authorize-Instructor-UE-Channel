@@ -30,3 +30,4 @@ Checkpoint (27 Nov 2026, evening; overwrite at every recap):
 - 4 Dec 2026: game renamed Nightfall District in `docs/devlog_bootcamp.md`.
 - 7 Dec 2026: devlog #1 art approved by the owner (banner 16:9 and thumbnail A). Pending: upload the art to Drive, owner records the clips, then manifest and render.
 - 8 Dec 2026: devlog #1 full video planned as a YouTube Premiere (Studio, by hand) with a Discord showcase post; Premiere date and time pending the owner.
+- 8 Dec 2026: player skin chosen: Hunter Hope. Remaining art question: redo banner/thumbnail with the real skin only after the owner checks Epic's policy; needs a clean capture (no lobby UI).
