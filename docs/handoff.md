@@ -39,3 +39,7 @@ Previous checkpoint, still open items:
 - 4 Dec 2026: first room design and slide tease recorded in `docs/devlog_bootcamp.md`; no open questions. Next: owner records the clips, then manifest.
 - 4 Dec 2026: game renamed Nightfall District in `docs/devlog_bootcamp.md`.
 - 7 Dec 2026: devlog #1 art approved by the owner (banner 16:9 and thumbnail A). Pending: upload the art to Drive, owner records the clips, then manifest and render.
+- 8 Dec 2026: devlog #1 full video planned as a YouTube Premiere (Studio, by hand) with a Discord showcase post; Premiere date and time pending the owner.
+- 8 Dec 2026: player skin chosen: Hunter Hope. Remaining art question: redo banner/thumbnail with the real skin only after the owner checks Epic's policy; needs a clean capture (no lobby UI).
+- 9 Dec 2026: devlog #2 (slide pickup and the block) drafted in `docs/devlog_bootcamp.md`; owner confirms real state, records the list, then manifest. Metricool plan has 5 posts left this month (monthly reset).
+- 11 Dec 2026: devlog #2 real recording analysed (Gemini transcript in `docs/analysis/devlog02_transcript.md`); edit plan and Short in `docs/devlog_bootcamp.md`. Pending: Playthroughs clips in Drive, owner confirms title, then manifest. Owner has a PC session working the same assets.
