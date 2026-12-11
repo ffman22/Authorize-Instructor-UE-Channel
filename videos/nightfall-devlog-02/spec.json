@@ -1,0 +1,33 @@
+{
+  "engine_and_version": "Unreal Editor for Fortnite (UEFN), Pro Bootcamp 2026",
+  "core_technical_thesis": "A save room device that stores the island state, an ability pickup built from trigger, ability granter and ability component, and a melee tutorial mission",
+  "shown_in_video": [
+    "2.5D camera in gameplay",
+    "save room prefab and device",
+    "room data in Verse",
+    "save machine made with Canvas",
+    "crystal ability pickup",
+    "ability granter and ability component",
+    "melee dummy mission",
+    "collapsing platforms return to checkpoint for 10 HP",
+    "slide under the block",
+    "next week: enemies"
+  ],
+  "not_in_video": [
+    "slide and dash tutorial (added later)",
+    "enemies",
+    "a published island code",
+    "in-depth tutorials (after the Pro Bootcamp)"
+  ],
+  "verified_timestamps": {
+    "intro": "0:00-0:36",
+    "save_room": "0:36-1:49",
+    "ability_pickup": "2:33-3:22",
+    "melee_mission": "3:22-3:53",
+    "playtest": "3:53-4:37",
+    "next_week": "4:47-5:11",
+    "end_screen": "5:11-5:21"
+  },
+  "candidate_thumbnail_timestamps": [],
+  "owner_checked": false
+}

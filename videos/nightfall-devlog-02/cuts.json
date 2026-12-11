@@ -1,0 +1,606 @@
+{
+ "parts": [
+  {
+   "file": "data/clips/Devlog_BootCamp/Devlog_02/PlayTThroughs/Develog_02_PlayThrough_1_firstHalf of the week.mp4",
+   "in": 12.0,
+   "out": 19.2,
+   "voice": {
+    "file": "data/clips/Devlog_BootCamp/Devlog_02/Intro_Devlog_02_part1.wav",
+    "delay": 0.3
+   }
+  },
+  {
+   "file": "data/clips/Devlog_BootCamp/Devlog_02/PlayTThroughs/Develog_02_PlayThrough_1_SecondHalf of the week.mp4",
+   "segments": [
+    [
+     28,
+     36
+    ],
+    [
+     20.2,
+     28.2
+    ],
+    [
+     52,
+     64.4
+    ]
+   ],
+   "voice": {
+    "file": "data/clips/Devlog_BootCamp/Devlog_02/Intro_Devlog_02_part2.wav",
+    "delay": 0.3
+   },
+   "fade_out": 0.35
+  },
+  {
+   "file": "data/clips/Devlog_BootCamp/Devlog_02/UEFN_Video_withOutro.mp4",
+   "in": 0,
+   "out": 188.1,
+   "voice": "own",
+   "fade_in": 0.35
+  },
+  {
+   "file": "data/clips/Devlog_BootCamp/Devlog_02/UEFN_Video_withOutro.mp4",
+   "in": 195.8,
+   "out": 283.2,
+   "voice": "own"
+  },
+  {
+   "file": "data/clips/Devlog_BootCamp/Devlog_02/PlayTThroughs/Develog_02_PlayThrough_1_SecondHalf of the week.mp4",
+   "in": 28,
+   "out": 38.0,
+   "blur": true,
+   "fade_in": 0.35
+  }
+ ],
+ "labels": [
+  [
+   10.9,
+   14.2,
+   "2.5D CAMERA",
+   "The Metroidvania camera style"
+  ],
+  [
+   14.4,
+   24.8,
+   "SAVE ROOM",
+   "Checkpoints that save the island state"
+  ],
+  [
+   25.6,
+   34.8,
+   "MISSION SYSTEM",
+   "Tracks missions and tutorials"
+  ],
+  [
+   36.2,
+   43.6,
+   "SAVE ROOM",
+   "Built from a room template prefab"
+  ],
+  [
+   73.5,
+   85.6,
+   "VERSE",
+   "Room data and player state"
+  ],
+  [
+   109.1,
+   119.6,
+   "SAVE MACHINE",
+   "Made with Canvas, animated in UEFN"
+  ],
+  [
+   153.4,
+   165.6,
+   "ABILITY PICKUP",
+   "Crystal, trigger and ability granter"
+  ],
+  [
+   176.4,
+   187.6,
+   "ABILITY COMPONENT",
+   "Grants and controls the abilities"
+  ],
+  [
+   201.8,
+   215.6,
+   "MELEE TUTORIAL",
+   "A mission to train on the dummy"
+  ],
+  [
+   232.9,
+   244.9,
+   "SAVE SYSTEM",
+   "Restart and keep your progress"
+  ],
+  [
+   245.3,
+   252.9,
+   "COLLAPSING PLATFORMS",
+   "Back to the checkpoint, -10 HP"
+  ],
+  [
+   261.9,
+   270.9,
+   "SLIDE",
+   "Pick it up, then slide under the block"
+  ],
+  [
+   277.1,
+   286.9,
+   "MELEE MISSION",
+   "Punch, push and hit to open the doors"
+  ],
+  [
+   287.3,
+   295.9,
+   "NEXT WEEK",
+   "Enemies to fight with the punch"
+  ]
+ ],
+ "hooks": [
+  [
+   0.3,
+   3.2,
+   "WEEK 2"
+  ],
+  [
+   3.3,
+   7.0,
+   "NIGHTFALL DISTRICT",
+   "UEFN Pro Bootcamp"
+  ]
+ ],
+ "images": [
+  [
+   7.2,
+   10.7,
+   "data/brand/nightfall/nightfall-banner.webp"
+  ]
+ ],
+ "captions": [
+  [
+   35.6,
+   38.4,
+   "So in here we can see the new version"
+  ],
+  [
+   38.4,
+   40.74,
+   "of the level. As you see now we have"
+  ],
+  [
+   40.74,
+   42.27,
+   "more art that I added."
+  ],
+  [
+   42.94,
+   46.14,
+   "I created this save room system when I had"
+  ],
+  [
+   46.14,
+   50.12,
+   "this room template that we can see in"
+  ],
+  [
+   50.12,
+   54.26,
+   "here on the prefabs we had the save"
+  ],
+  [
+   54.26,
+   57.4,
+   "room in the save room where I had the"
+  ],
+  [
+   57.4,
+   60.18,
+   "basic platform so we have the save room device"
+  ],
+  [
+   60.18,
+   63.28,
+   "this one here in the machine this has the"
+  ],
+  [
+   63.28,
+   66.58,
+   "same room point system when it will store all"
+  ],
+  [
+   66.58,
+   70.16,
+   "of the information for the for the"
+  ],
+  [
+   70.16,
+   73.74,
+   "state of the level as we can see"
+  ],
+  [
+   73.74,
+   76.66,
+   "and with the same room system we use it"
+  ],
+  [
+   76.66,
+   80.5,
+   "on Verse if I open Verse you will see"
+  ],
+  [
+   80.5,
+   83.54,
+   "the numbers I get"
+  ],
+  [
+   83.54,
+   87.56,
+   "and they say room on here when you"
+  ],
+  [
+   87.56,
+   89.5,
+   "can start all the information that we need for"
+  ],
+  [
+   89.5,
+   92.86,
+   "the player and the positions for now they will"
+  ],
+  [
+   92.86,
+   95.82,
+   "storing the feature how the completion of the quest"
+  ],
+  [
+   95.82,
+   99.21,
+   "and everything else the player will know"
+  ],
+  [
+   100.08,
+   103.26,
+   "what missions we completed and which part of the"
+  ],
+  [
+   103.26,
+   107.2,
+   "game they are and this"
+  ],
+  [
+   107.2,
+   111.28,
+   "save system machine was created using Canvas"
+  ],
+  [
+   111.28,
+   114.8,
+   "as we can see here we can open the"
+  ],
+  [
+   114.8,
+   118.09,
+   "in the Canvas we will see"
+  ],
+  [
+   120.88,
+   123.5,
+   "that thing here I created some"
+  ],
+  [
+   123.5,
+   127.56,
+   "we using the eyes I did this"
+  ],
+  [
+   127.56,
+   129.83,
+   "vision to create my save room"
+  ],
+  [
+   130.76,
+   134.42,
+   "device and then I converted into 3d to animate"
+  ],
+  [
+   134.42,
+   136.46,
+   "it I separated the crystal to be able to"
+  ],
+  [
+   136.46,
+   140.42,
+   "animate it properly on game and the rest was"
+  ],
+  [
+   140.42,
+   143.58,
+   "created using assets from UEFN"
+  ],
+  [
+   143.58,
+   147.52,
+   "I updated everything on here so you can have"
+  ],
+  [
+   147.52,
+   151.32,
+   "the spaces and everything to make the jumps and"
+  ],
+  [
+   151.32,
+   154.26,
+   "I using the crystal right now to this one"
+  ],
+  [
+   154.26,
+   156.88,
+   "that is a power up that will give us"
+  ],
+  [
+   156.88,
+   159.94,
+   "the dash pickup and you see in some"
+  ],
+  [
+   159.94,
+   163.98,
+   "of the ability pickup system that we created using"
+  ],
+  [
+   163.98,
+   167.78,
+   "the same crystal as I mentioned this has a"
+  ],
+  [
+   167.78,
+   171.7,
+   "trigger that will give you like ability granter that"
+  ],
+  [
+   171.7,
+   175.28,
+   "we have with the ability component that we have"
+  ],
+  [
+   175.28,
+   178.98,
+   "on here on the ability component system they will"
+  ],
+  [
+   178.98,
+   182.48,
+   "grant all of the abilities that we need and"
+  ],
+  [
+   182.48,
+   184.32,
+   "this one is the one that control the abilities"
+  ],
+  [
+   184.32,
+   188.3,
+   "that the ability granter gives us and"
+  ],
+  [
+   188.3,
+   191.72,
+   "with that we have some tutorial for now we"
+  ],
+  [
+   191.72,
+   193.5,
+   "don't have a tutorial for this but I will"
+  ],
+  [
+   193.5,
+   195.64,
+   "add later a tutorial to learn how to slide"
+  ],
+  [
+   195.64,
+   198.84,
+   "how to dash in there and then a small"
+  ],
+  [
+   198.84,
+   201.78,
+   "challenge to complete them and in here we have"
+  ],
+  [
+   201.78,
+   204.96,
+   "the mission the small tutorial mission when you need"
+  ],
+  [
+   204.96,
+   208.98,
+   "to do some training on this dummy to learn"
+  ],
+  [
+   208.98,
+   212.6,
+   "how to throw punch single punch how to push"
+  ],
+  [
+   212.6,
+   215.02,
+   "enemies and how to do a combo by holding"
+  ],
+  [
+   215.02,
+   215.73,
+   "the punches"
+  ],
+  [
+   216.4,
+   218.98,
+   "and that's it what we have for now on"
+  ],
+  [
+   218.98,
+   222.98,
+   "the on the project you want to learn more"
+  ],
+  [
+   222.98,
+   223.73,
+   "in detail of"
+  ],
+  [
+   223.8,
+   227.72,
+   "I will do more in-depth tutorials and in"
+  ],
+  [
+   227.72,
+   230.86,
+   "here we as we"
+  ],
+  [
+   230.86,
+   234.92,
+   "restart the minigame again we will be"
+  ],
+  [
+   234.92,
+   237.54,
+   "able to test it correctly so we have it"
+  ],
+  [
+   237.54,
+   241.66,
+   "here the save system and we can save the"
+  ],
+  [
+   241.66,
+   245.18,
+   "progress and here we're gonna start to jump on"
+  ],
+  [
+   245.18,
+   248.14,
+   "the platforms these platforms instead of killing you like"
+  ],
+  [
+   248.14,
+   251.88,
+   "before they will return to the previous checkpoint"
+  ],
+  [
+   251.88,
+   255.54,
+   "and reduce you 10 points of"
+  ],
+  [
+   255.54,
+   259.28,
+   "hp and then you"
+  ],
+  [
+   259.28,
+   261.93,
+   "here you were supposed to pick up the dash"
+  ],
+  [
+   262.38,
+   266.1,
+   "on the slide ability here you will just say"
+  ],
+  [
+   266.1,
+   268.96,
+   "dash the slide abilities and here you will need"
+  ],
+  [
+   268.96,
+   269.63,
+   "to pass"
+  ],
+  [
+   270.22,
+   272.48,
+   "can be here just at the game to reach"
+  ],
+  [
+   272.48,
+   276.62,
+   "this point here we enter the tutorial where"
+  ],
+  [
+   276.62,
+   280.66,
+   "you get the mission you can punch the enemy"
+  ],
+  [
+   280.66,
+   284.26,
+   "then you can push it and then do the"
+  ],
+  [
+   284.26,
+   287.86,
+   "hits to fully unlock the doors and you can"
+  ],
+  [
+   287.86,
+   290.02,
+   "continue here there's the next part that I will"
+  ],
+  [
+   290.02,
+   292.98,
+   "develop in the next week with some enemies to"
+  ],
+  [
+   292.98,
+   296.62,
+   "fight with a normal punch and that's it for"
+  ],
+  [
+   296.62,
+   298.8,
+   "this video I hope you will enjoy it and"
+  ],
+  [
+   298.8,
+   301.48,
+   "if you want to follow me more and learn"
+  ],
+  [
+   301.48,
+   303.72,
+   "more about this project I'm building in UEFN"
+  ],
+  [
+   303.72,
+   306.54,
+   "Pro Bootcamp don't forget to subscribe to my YouTube"
+  ],
+  [
+   306.54,
+   310.14,
+   "channel and comment UNREAL to learn more see you"
+  ],
+  [
+   310.14,
+   310.93,
+   "in the next one."
+  ]
+ ],
+ "music": {
+  "file": "data/clips/music/miromaxmusic-dubstep-no-copyright-642579.mp3",
+  "alone": 0.45,
+  "under": 0.07,
+  "from": 15.0,
+  "factor": 0.4
+ },
+ "end_scene": {
+  "start": 311.1,
+  "background": "data/brand/nightfall/nightfall-background.webp",
+  "logo": "data/brand/nightfall/nightfall-logo-alpha.png",
+  "keyword": "UNREAL"
+ }
+}

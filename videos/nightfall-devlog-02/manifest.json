@@ -1,0 +1,39 @@
+{
+  "id": "nightfall-devlog-02",
+  "format": "long",
+  "topic": "UEFN Pro Bootcamp",
+  "title": "Nightfall District Devlog 2: Save Room, First Skill and Melee Tutorial in UEFN",
+  "source": {
+    "drive_file_id": "",
+    "file": "data/clips/Devlog_BootCamp/Devlog_02/UEFN_Video_withOutro.mp4"
+  },
+  "start": 0,
+  "rights": "own",
+  "proof": "",
+  "credit": "Music: dubstep by miromaxmusic",
+  "description": "Unreal for Animators workshop at iAnimate: https://ianimate.net/workshops/unreal-for-animators\n\nDevlog 2 of Nightfall District, a minimalist 2.5D Metroidvania I'm building in UEFN for the Pro Bootcamp. This week: the 2.5D camera, a save room that stores the state of the island, the ability pickup system, and a mission for my melee tutorial.\n\nComment UNREAL to learn more about the project and follow it.\n\n0:00 What this devlog covers\n0:36 The new level and the save room\n1:13 Save room data in Verse\n1:49 The save machine, made with Canvas\n2:33 Ability pickup: crystal, trigger and granter\n3:22 Melee tutorial mission\n3:53 Playtest: save, collapsing platforms, slide\n4:37 Melee mission and the doors\n4:47 Next week\n\nUnreal for Animators workshop at iAnimate: https://ianimate.net/workshops/unreal-for-animators\niAnimate on YouTube: https://www.youtube.com/@iAnimateWS\nTikTok: https://www.tiktok.com/@carloaninator\nMy channel: https://www.youtube.com/@Carlo-Animator\n\nMusic: miromaxmusic",
+  "hashtags": [
+    "#UEFN",
+    "#unrealengine",
+    "#gamedev"
+  ],
+  "tags": [
+    "uefn devlog",
+    "uefn metroidvania",
+    "uefn pro bootcamp",
+    "nightfall district",
+    "uefn save room",
+    "uefn checkpoint system",
+    "uefn ability pickup",
+    "Unreal for Fortnite",
+    "unreal editor for fortnite"
+  ],
+  "first_comment": "Comment UNREAL to follow the project. Next week: the first enemies. What should they be?",
+  "ig_caption": "",
+  "video_file": "out/nightfall-devlog-02.mp4",
+  "privacy": "private",
+  "ready_to_publish": false,
+  "community_post": "Devlog 2 of Nightfall District is out: a save room, ability pickups and a melee tutorial in UEFN.\n\nComment UNREAL to follow the project.",
+  "threads_post": "Devlog 2 of Nightfall District is on YouTube: save room, ability pickups and a melee tutorial in my 2.5D UEFN Metroidvania.\n\nComment UNREAL to follow the project.\n#UEFN #gamedev",
+  "tiktok_caption": ""
+}

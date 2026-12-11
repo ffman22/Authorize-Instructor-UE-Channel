@@ -1,0 +1,74 @@
+{
+ "art": "data/brand/nightfall/nightfall-background.webp",
+ "logo": "data/brand/nightfall/nightfall-logo-alpha.png",
+ "window": "1280:720:0:0",
+ "badge": "DEVLOG #2  |  UEFN PRO BOOTCAMP",
+ "parts": [
+  {
+   "file": "data/clips/Devlog_BootCamp/Devlog_02/PlayTThroughs/Develog_02_PlayThrough_1_firstHalf of the week.mp4",
+   "in": 12.0,
+   "out": 19.2,
+   "voice": "data/clips/Devlog_BootCamp/Devlog_02/Intro_Devlog_02_part1.wav"
+  },
+  {
+   "file": "data/clips/Devlog_BootCamp/Devlog_02/PlayTThroughs/Develog_02_PlayThrough_1_SecondHalf of the week.mp4",
+   "in": 21.0,
+   "out": 27.0
+  },
+  {
+   "file": "data/clips/Devlog_BootCamp/Devlog_02/PlayTThroughs/Develog_02_PlayThrough_1_SecondHalf of the week.mp4",
+   "in": 44.0,
+   "out": 50.0
+  },
+  {
+   "file": "data/clips/Devlog_BootCamp/Devlog_02/PlayTThroughs/Develog_02_PlayThrough_1_SecondHalf of the week.mp4",
+   "in": 52.0,
+   "out": 58.0
+  }
+ ],
+ "texts": [
+  [
+   0.3,
+   3.4,
+   "big",
+   "WEEK 2"
+  ],
+  [
+   3.5,
+   7.1,
+   "big",
+   "NIGHTFALL DISTRICT|UEFN Pro Bootcamp"
+  ],
+  [
+   7.4,
+   13.1,
+   "big",
+   "SAVE ROOM|saves your progress"
+  ],
+  [
+   13.3,
+   19.1,
+   "big",
+   "FIRST SKILL|slide under the block"
+  ],
+  [
+   19.3,
+   25.2,
+   "big",
+   "MELEE TUTORIAL|punch, push, combo"
+  ]
+ ],
+ "music": {
+  "file": "data/clips/music/miromaxmusic-dubstep-no-copyright-642579.mp3",
+  "alone": 0.4,
+  "under": 0.06
+ },
+ "cover": {
+  "out": "out/thumbs/nightfall-devlog-02-short-brand.jpg",
+  "lines": [
+   "DEVLOG #2",
+   "SAVE ROOM",
+   "IN UEFN"
+  ]
+ }
+}

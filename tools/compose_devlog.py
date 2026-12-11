@@ -135,7 +135,7 @@ def caption_png(text, path, font):
     img.save(path)
 
 
-def end_scene(spec, seconds, folder, font):
+def end_scene(spec, seconds, folder, font, offset=0.0):
     """Frames and sounds of the last screen: art, logo, comment box and Subscribe (build_video's animations)."""
     art = Image.open(ROOT / spec["background"]).convert("RGBA").resize((W, H), Image.LANCZOS)
     logo = Image.open(ROOT / spec["logo"]).convert("RGBA")
@@ -163,9 +163,9 @@ def end_scene(spec, seconds, folder, font):
         img.save(folder / f"end{n:04d}.png", compress_level=1)
     events = [e for e in bv.splash_events("social_series", spec["keyword"]) if e[0] >= bv.TYPE_FROM]
     events += [(click, "click"), (click + 0.05, "pop")]
-    track = np.zeros(int(bv.AR * seconds))
+    track = np.zeros(int(bv.AR * (seconds + offset)))
     for at, name in events:
-        i = int(bv.AR * at)
+        i = int(bv.AR * (at + offset))
         clip = bv.sound(name)[:max(0, track.size - i)]
         track[i:i + clip.size] += clip
     with wave.open(str(folder / "end.wav"), "wb") as w:
@@ -253,14 +253,47 @@ def main():
             card_png(card["image"], card["lines"], png, font)
             overlays.append((png, card["start"], total + 1))
 
+        # Pack the overlays into a few tracks of non-overlapping pictures; each track is one input
+        # (concat list with a transparent gap picture), so ffmpeg runs a handful of overlays, not hundreds.
+        blank = tmp / "blank.png"
+        Image.new("RGBA", (W, H), (0, 0, 0, 0)).save(blank)
+        tracks = []
+        for item in sorted(overlays, key=lambda o: o[1]):
+            for track in tracks:
+                if track[-1][2] <= item[1]:
+                    track.append(item)
+                    break
+            else:
+                tracks.append([item])
+        overlays = []
+        for k, track in enumerate(tracks):
+            lines, pos = [], 0.0
+
+            def hold(png, seconds):
+                # 0.5 s chunks keep the next frame close, so ffmpeg never queues video waiting for it
+                while seconds > 0.001:
+                    step = min(0.5, seconds)
+                    lines.extend([f"file '{png.as_posix()}'", f"duration {step:.3f}"])
+                    seconds -= step
+
+            for png, start, end in track:
+                hold(blank, start - pos)
+                hold(png, end - start)
+                pos = end
+            hold(blank, max(total - pos, 0.1) + 1)
+            lines.append(f"file '{blank.as_posix()}'")
+            lst = tmp / f"track{k}.txt"
+            lst.write_text("\n".join(lines), encoding="utf-8")
+            overlays.append((lst, 0, total + 1))
+
         args = ["-i", str(joined)]
-        for png, *_ in overlays:
-            args += ["-i", str(png)]
+        for lst, *_ in overlays:
+            args += ["-f", "concat", "-safe", "0", "-i", str(lst)]
         music = cuts["music"]
         args += ["-stream_loop", "-1", "-i", music["file"]]
         graph, last = [], "0:v"
         for i, (_, start, end) in enumerate(overlays, 1):
-            graph.append(f"[{last}][{i}:v]overlay=0:0:enable='between(t,{start},{end})'[v{i}]")
+            graph.append(f"[{i}:v]fps={FPS},format=rgba[o{i}];[{last}][o{i}]overlay=0:0:eof_action=pass[v{i}]")
             last = f"v{i}"
         # 0.8 s ramps: 1 inside a voice window, 0 outside it.
         duck = "+".join(f"clip((t-{s - 0.8:.2f})/0.8,0,1)*clip(({e + 0.8:.2f}-t)/0.8,0,1)" for s, e in spoken) or "0"
@@ -273,19 +306,19 @@ def main():
         scene = cuts.get("end_scene")
         if scene:
             start = scene["start"]
-            frames, sfx = end_scene(scene, total - start, tmp, font)
+            frames, sfx = end_scene(scene, total - start, tmp, font, start)
             n = len(overlays) + 2
             args += ["-framerate", str(FPS), "-i", str(frames), "-i", str(sfx)]
             graph.append(f"[{n}:v]setpts=PTS-STARTPTS+{start}/TB[end];"
                          f"[{last}][end]overlay=0:0:eof_action=repeat:enable='gte(t,{start})'[vend]")
             last = "vend"
-            graph.append(f"[{n + 1}:a]aresample=48000,adelay={int(start * 1000)}:all=1,volume=0.5,"
+            graph.append(f"[{n + 1}:a]aresample=48000,volume=0.5,"
                          f"apad,atrim=0:{total}[sfx]")
             mix += "[sfx]"
         graph.append(f"{mix}amix=inputs={mix.count('[')}:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000[a]")
         out.parent.mkdir(exist_ok=True)
-        ff([*args, "-filter_complex", ";".join(graph), "-map", f"[{last}]", "-map", "[a]", "-t", str(total),
-            "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p",
+        ff(["-progress", str(ROOT / "out" / "render_progress.txt"), *args, "-filter_complex", ";".join(graph), "-map", f"[{last}]", "-map", "[a]", "-t", str(total),
+            "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p",
             "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", str(out)])
     print(f"DEVLOG OK {out.relative_to(ROOT)}: {total:.1f} s, voice windows "
           + ", ".join(f"{s:.0f}-{e:.0f}" for s, e in spoken))
