@@ -76,6 +76,40 @@ Title: `Nightfall District Devlog #2: Your First Skill, the Slide` (no hashtags)
 4. Editor: pickup device or Verse, slide logic, block setup (zoom one node, then back to gameplay). 1080p+, nothing below 720p, no lobby UI.
 5. Voiceover.
 
+## Devlog #2 (real recording, 11 Dec 2026; replaces the draft above)
+Source: `docs/analysis/devlog02_transcript.md`. The real episode is bigger than "the slide": **Save Room system** (checkpoint plus saved state in Verse), the **ability pickup** (crystal, trigger, ability granter, ability component), a **melee tutorial mission** (punch, push, combo, doors), and a gameplay run with collapsing platforms (checkpoint, -10 HP), the slide and the block. The outro (next week: enemies; subscribe; comment `UNREAL`) is already baked into the recording.
+
+Title (proposal, owner confirms): `Nightfall District Devlog #2: Save Room, First Skill and Melee Tutorial in UEFN`. Short title option: `Devlog #2: I Built a Save Room in UEFN`. No hashtags. Playlist `UEFN Pro Bootcamp`. Premiere as in #1.
+
+### Full video edit (about 5 min; recording `UEFN_Video_withOutro.mp4` is 4:43, owner's voice)
+Rule: result first (`docs/script_format.md`). The recording starts straight in the editor, so the intro is built from Playthroughs clips plus the two intro voiceovers.
+| Time | Screen | Voice | Source |
+|---|---|---|---|
+| 0:00-0:12 | Playthroughs: save at the machine, fall, respawn, slide under the block (banner `NIGHTFALL DISTRICT #2`) | `Intro_Devlog_02_part1.wav`: "This is the week two of the Metroidvania that I'm building in UEFN Pro Bootcamp." | Playthroughs + wav1 |
+| 0:12-0:35 | Montage: save room, crystal pickup, dummy punch, doors | `Intro_Devlog_02_part2.wav` (promise: camera style, checkpoint plus save room, quest system for the melee tutorial) | Playthroughs + wav2 |
+| 0:35-2:22 | Level overview, save room prefab, save device, Verse, Canvas-made machine | owner's voice, video 00:00-01:47 | video |
+| 2:22-3:05 | Crystal pickup in editor: trigger, ability granter, ability component, Verse | video 01:48-02:30 | video |
+| 3:05-4:00 | Slide/dash challenge and melee dummy room fly-through | video 02:31-03:25 | video |
+| 4:00-4:25 | Gameplay: save, collapsing platforms (checkpoint, -10 HP) | video 03:26-03:50 | video |
+| 4:25-4:50 | Gameplay: slide pickup, slide under the block | video 03:50-04:06 | video |
+| 4:50-5:10 | Gameplay: melee mission, punch, push, combo, doors open | video 04:07-04:25 | video |
+| 5:10-5:27 | Outro: next week enemies, "comment UNREAL" | video 04:26-04:43 (already recorded) | video |
+Notes: the owner says the tutorial for slide and dash is not made yet; do not promise it. The four editor segments are long: break them with a gameplay cut at least every 15 s (reuse the Playthroughs clips) and zoom on one node. The intro promises a quest system; the recording only shows the mission/tutorial, so word the promise as "the mission system for my melee tutorial".
+
+### Companion Short (about 25 s)
+| Time | Screen | Voice / caption |
+|---|---|---|
+| 0:00-0:03 | Slide under the block, then door opens; hook text `SAVE ROOM` | "My UEFN Metroidvania now remembers your progress." |
+| 0:03-0:09 | Save machine, fall, respawn at the checkpoint | "Week 2: a save room, a first skill, and a melee tutorial." |
+| 0:09-0:22 | Crystal pickup, slide, dummy punches, doors | "Devlog 2 of my UEFN Pro Bootcamp game." |
+| 0:22-0:27 | Arrow to the full video | "Full devlog on the channel. Comment UNREAL: what should the first enemy be?" |
+Voice for the Short: record a new line or reuse intro part1 (the video voice is explanatory, not hook-style).
+
+### Open for the owner
+1. Playthroughs clips are not in Drive yet (only the mp4 and two wavs).
+2. Confirm the title above, and the final fix for the intro wording.
+3. Camera style is promised in intro part2 but not shown in the recording: add a Playthroughs clip that shows the 2.5D camera, or trim the promise.
+
 ## Discord project description (draft, English)
 For the official Pro Bootcamp Discord "project description" field; goal is to send bootcamp and UEFN people to the channel.
 

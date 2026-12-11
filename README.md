@@ -22,6 +22,7 @@ Then follow `docs/setup_checklist.md` (YouTube and Instagram access).
 | `docs/instagram_visits_tracking.md` | Instagram baseline and checks around the 3 Dec iAnimate and Unreal workshop posts |
 | `docs/yt_studio_ai_2026-11-29.md` | YouTube Studio AI analysis of the latest uploads and the owner's decisions on it |
 | `docs/analysis/J0UkQu53Lso_reference_short.md` | Gemini analysis of a 1.1M-view reference Short (format only, no footage) |
+| `docs/analysis/devlog02_transcript.md` | Gemini transcript and key moments of the devlog #2 recording (text only) |
 | `docs/creator_brief.md` | Owner's standing requirements for thumbnails, audience, scripts, metrics, intro video (Gemini and Claude as manager and coach) |
 | `docs/script_intro.md` | Channel trailer (on camera, about 2 min), its separate vertical version for Instagram, TikTok and Threads, and the short and long credibility intros |
 | `docs/devlog_bootcamp.md` | Weekly UEFN Pro Bootcamp devlog: pitch, cadence, full video and companion Short for #1, recording list |
