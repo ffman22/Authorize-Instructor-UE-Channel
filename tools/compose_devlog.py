@@ -44,7 +44,8 @@ def ff(args):
 def render_part(part, path):
     segments = part.get("segments") or [[part["in"], part["out"]]]
     speed = part.get("speed", 1)
-    length = sum(seg[1] - seg[0] for seg in segments) / speed
+    swap = part.get("swap")  # {at, file, in, extra}: after `at` s show another clip (blurred); the voice runs on
+    length = sum(seg[1] - seg[0] for seg in segments) / speed + (swap["extra"] if swap else 0)
     if speed != 1 and part.get("voice"):
         sys.exit("speed is only for parts without voice")
     args = []
@@ -55,7 +56,14 @@ def render_part(part, path):
     if part.get("blur"):
         vf += ",gblur=sigma=22,eq=brightness=-0.12:saturation=0.9"
     video = "".join(f"[{i}:v]setpts=(PTS-STARTPTS)/{speed},{vf}[s{i}];" for i in range(n))
-    video += "".join(f"[s{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=0[c];[c]null"
+    video += "".join(f"[s{i}]" for i in range(n)) + f"concat=n={n}:v=1:a=0[c];"
+    if swap:
+        args += ["-ss", str(swap["in"]), "-t", f"{length - swap['at']:.3f}", "-i", swap["file"]]
+        video += (f"[c]trim=0:{swap['at']},setpts=PTS-STARTPTS[h];[{n}:v]setpts=PTS-STARTPTS,"
+                  f"scale={W}:{H}:flags=lanczos,fps={FPS},format=yuv420p,gblur=sigma=22,"
+                  f"eq=brightness=-0.12:saturation=0.9[t];[h][t]concat=n=2:v=1:a=0")
+    else:
+        video += "[c]null"
     if part.get("fade_in"):
         video += f",fade=t=in:d={part['fade_in']}"
     if part.get("fade_out"):
@@ -66,7 +74,7 @@ def render_part(part, path):
     if voice == "own":
         if n > 1:
             sys.exit("voice 'own' needs a single in/out cut")
-        af, src = clean, "0:a"
+        af, src = clean + (",apad" if swap else ""), "0:a"
     elif voice:
         args += ["-i", voice["file"]]
         ms = int(voice.get("delay", 0) * 1000)

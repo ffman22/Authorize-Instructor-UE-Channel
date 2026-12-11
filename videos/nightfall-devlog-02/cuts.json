@@ -22,7 +22,7 @@
     ],
     [
      52,
-     64.4
+     63.0
     ]
    ],
    "voice": {
@@ -59,17 +59,13 @@
   {
    "file": "data/clips/Devlog_BootCamp/Devlog_02/UEFN_Video_withOutro.mp4",
    "in": 195.8,
-   "out": 276.2,
-   "voice": "own"
-  },
-  {
-   "file": "data/clips/Devlog_BootCamp/Devlog_02/PlayTThroughs/Develog_02_PlayThrough_1_SecondHalf of the week.mp4",
-   "in": 28,
-   "out": 40.1,
-   "blur": true,
-   "voice": {
-    "file": "out/devlog02_outro_voice.wav",
-    "delay": 0
+   "out": 283.2,
+   "voice": "own",
+   "swap": {
+    "at": 80.45,
+    "file": "data/clips/Devlog_BootCamp/Devlog_02/PlayTThroughs/Develog_02_PlayThrough_1_SecondHalf of the week.mp4",
+    "in": 28,
+    "extra": 4.8
    }
   }
  ],
@@ -93,68 +89,68 @@
    "Tracks missions and tutorials"
   ],
   [
-   35.6,
-   42.75,
+   34.2,
+   41.35,
    "SAVE ROOM",
    "Built from a room template prefab"
   ],
   [
-   70.72,
-   82.82,
+   69.32,
+   81.42,
    "VERSE",
    "Room data and player state"
   ],
   [
-   106.32,
-   115.54,
+   104.92,
+   114.14,
    "SAVE MACHINE",
    "Made with Canvas, animated in UEFN"
   ],
   [
-   148.38,
-   160.58,
+   146.98,
+   159.18,
    "ABILITY PICKUP",
    "Crystal, trigger and ability granter"
   ],
   [
-   171.38,
-   182.58,
+   169.98,
+   181.18,
    "ABILITY COMPONENT",
    "Grants and controls the abilities"
   ],
   [
-   196.78,
-   210.58,
+   195.38,
+   209.18,
    "MELEE TUTORIAL",
    "A mission to train on the dummy"
   ],
   [
-   227.88,
-   239.88,
+   226.48,
+   238.48,
    "SAVE SYSTEM",
    "Restart and keep your progress"
   ],
   [
-   240.28,
-   247.88,
+   238.88,
+   246.48,
    "COLLAPSING PLATFORMS",
    "Back to the checkpoint, -10 HP"
   ],
   [
-   256.88,
-   265.88,
+   255.48,
+   264.48,
    "SLIDE",
    "Pick it up, then slide under the block"
   ],
   [
-   272.08,
-   281.88,
+   270.68,
+   280.48,
    "MELEE MISSION",
    "Punch, push and hit to open the doors"
   ],
   [
-   282.28,
-   290.88,
+   280.88,
+   289.48,
    "NEXT WEEK",
    "Enemies to fight with the punch"
   ]
@@ -181,434 +177,434 @@
  ],
  "captions": [
   [
-   35.77,
-   37.75,
+   34.37,
+   36.35,
    "In here we can see the new version of"
   ],
   [
-   37.75,
-   40.11,
+   36.35,
+   38.71,
    "the level. As you see now we have more"
   ],
   [
-   40.11,
-   41.42,
+   38.71,
+   40.02,
    "art that I added."
   ],
   [
-   42.09,
-   45.29,
+   40.69,
+   43.89,
    "I created this save room system when I had"
   ],
   [
-   45.29,
-   49.27,
+   43.89,
+   47.87,
    "this room template that we can see in"
   ],
   [
-   49.27,
-   53.41,
+   47.87,
+   52.01,
    "here on the prefabs we had the save"
   ],
   [
-   53.41,
-   56.55,
+   52.01,
+   55.15,
    "room in the save room where I had the"
   ],
   [
-   56.55,
-   59.33,
+   55.15,
+   57.93,
    "basic platform so we have the save room device"
   ],
   [
-   59.33,
-   62.43,
+   57.93,
+   61.03,
    "this one here in the machine this has the"
   ],
   [
-   62.43,
-   65.73,
+   61.03,
+   64.33,
    "same room point system when it will store all"
   ],
   [
-   65.73,
-   66.82,
+   64.33,
+   65.42,
    "of the information"
   ],
   [
-   66.82,
-   70.96,
+   65.42,
+   69.56,
    "the state of the level as we can see"
   ],
   [
-   70.96,
-   73.88,
+   69.56,
+   72.48,
    "and with the same room system we use it"
   ],
   [
-   73.88,
-   77.72,
+   72.48,
+   76.32,
    "on Verse if I open Verse you will see"
   ],
   [
-   77.72,
-   80.76,
+   76.32,
+   79.36,
    "the numbers I get"
   ],
   [
-   80.76,
-   84.78,
+   79.36,
+   83.38,
    "and they say room on here when you"
   ],
   [
-   84.78,
-   86.72,
+   83.38,
+   85.32,
    "can start all the information that we need for"
   ],
   [
-   86.72,
-   90.08,
+   85.32,
+   88.68,
    "the player and the positions for now they will"
   ],
   [
-   90.08,
-   93.04,
+   88.68,
+   91.64,
    "storing the feature how the completion of the quest"
   ],
   [
-   93.04,
-   96.43,
+   91.64,
+   95.03,
    "and everything else the player will know"
   ],
   [
-   97.3,
-   100.48,
+   95.9,
+   99.08,
    "what missions we completed and which part of the"
   ],
   [
-   100.48,
-   104.42,
+   99.08,
+   103.02,
    "game they are and this"
   ],
   [
-   104.42,
-   108.5,
+   103.02,
+   107.1,
    "save system machine was created using Canvas"
   ],
   [
-   108.5,
-   112.02,
+   107.1,
+   110.62,
    "as we can see here we can open the"
   ],
   [
-   112.02,
-   115.31,
+   110.62,
+   113.91,
    "in the Canvas we will see"
   ],
   [
-   115.86,
-   118.48,
+   114.46,
+   117.08,
    "that thing here I created some"
   ],
   [
-   118.48,
-   122.54,
+   117.08,
+   121.14,
    "we using the eyes I did this"
   ],
   [
-   122.54,
-   124.81,
+   121.14,
+   123.41,
    "vision to create my save room"
   ],
   [
-   125.74,
-   129.4,
+   124.34,
+   128.0,
    "device and then I converted into 3d to animate"
   ],
   [
-   129.4,
-   131.44,
+   128.0,
+   130.04,
    "it I separated the crystal to be able to"
   ],
   [
-   131.44,
-   135.4,
+   130.04,
+   134.0,
    "animate it properly on game and the rest was"
   ],
   [
-   135.4,
-   138.56,
+   134.0,
+   137.16,
    "created using assets from UEFN"
   ],
   [
-   138.56,
-   142.5,
+   137.16,
+   141.1,
    "I updated everything on here so you can have"
   ],
   [
-   142.5,
-   146.3,
+   141.1,
+   144.9,
    "the spaces and everything to make the jumps and"
   ],
   [
-   146.3,
-   149.24,
+   144.9,
+   147.84,
    "I using the crystal right now to this one"
   ],
   [
-   149.24,
-   151.86,
+   147.84,
+   150.46,
    "that is a power up that will give us"
   ],
   [
-   151.86,
-   154.92,
+   150.46,
+   153.52,
    "the dash pickup and you see in some"
   ],
   [
-   154.92,
-   158.96,
+   153.52,
+   157.56,
    "of the ability pickup system that we created using"
   ],
   [
-   158.96,
-   162.76,
+   157.56,
+   161.36,
    "the same crystal as I mentioned this has a"
   ],
   [
-   162.76,
-   166.68,
+   161.36,
+   165.28,
    "trigger that will give you like ability granter that"
   ],
   [
-   166.68,
-   170.26,
+   165.28,
+   168.86,
    "we have with the ability component that we have"
   ],
   [
-   170.26,
-   173.96,
+   168.86,
+   172.56,
    "on here on the ability component system they will"
   ],
   [
-   173.96,
-   177.46,
+   172.56,
+   176.06,
    "grant all of the abilities that we need and"
   ],
   [
-   177.46,
-   179.3,
+   176.06,
+   177.9,
    "this one is the one that control the abilities"
   ],
   [
-   179.3,
-   183.28,
+   177.9,
+   181.88,
    "that the ability granter gives us and"
   ],
   [
-   183.28,
-   186.7,
+   181.88,
+   185.3,
    "with that we have some tutorial for now we"
   ],
   [
-   186.7,
-   188.48,
+   185.3,
+   187.08,
    "don't have a tutorial for this but I will"
   ],
   [
-   188.48,
-   190.62,
+   187.08,
+   189.22,
    "add later a tutorial to learn how to slide"
   ],
   [
-   190.62,
-   193.82,
+   189.22,
+   192.42,
    "how to dash in there and then a small"
   ],
   [
-   193.82,
-   196.76,
+   192.42,
+   195.36,
    "challenge to complete them and in here we have"
   ],
   [
-   196.76,
-   199.94,
+   195.36,
+   198.54,
    "the mission the small tutorial mission when you need"
   ],
   [
-   199.94,
-   203.96,
+   198.54,
+   202.56,
    "to do some training on this dummy to learn"
   ],
   [
-   203.96,
-   207.58,
+   202.56,
+   206.18,
    "how to throw punch single punch how to push"
   ],
   [
-   207.58,
-   210.0,
+   206.18,
+   208.6,
    "enemies and how to do a combo by holding"
   ],
   [
-   210.0,
-   210.71,
+   208.6,
+   209.31,
    "the punches"
   ],
   [
-   211.38,
-   213.96,
+   209.98,
+   212.56,
    "and that's it what we have for now on"
   ],
   [
-   213.96,
-   217.96,
+   212.56,
+   216.56,
    "the on the project you want to learn more"
   ],
   [
-   217.96,
-   218.78,
+   216.56,
+   217.38,
    "in detail of this"
   ],
   [
-   218.78,
-   222.7,
+   217.38,
+   221.3,
    "I will do more in-depth tutorials and in"
   ],
   [
-   222.7,
-   225.84,
+   221.3,
+   224.44,
    "here we as we"
   ],
   [
-   225.84,
-   229.9,
+   224.44,
+   228.5,
    "restart the minigame again we will be"
   ],
   [
-   229.9,
-   232.52,
+   228.5,
+   231.12,
    "able to test it correctly so we have it"
   ],
   [
-   232.52,
-   236.64,
+   231.12,
+   235.24,
    "here the save system and we can save the"
   ],
   [
-   236.64,
-   240.16,
+   235.24,
+   238.76,
    "progress and here we're gonna start to jump on"
   ],
   [
-   240.16,
-   243.12,
+   238.76,
+   241.72,
    "the platforms these platforms instead of killing you like"
   ],
   [
-   243.12,
-   246.86,
+   241.72,
+   245.46,
    "before they will return to the previous checkpoint"
   ],
   [
-   246.86,
-   250.52,
+   245.46,
+   249.12,
    "and reduce you 10 points of"
   ],
   [
-   250.52,
-   254.26,
+   249.12,
+   252.86,
    "hp and then you"
   ],
   [
-   254.26,
-   256.91,
+   252.86,
+   255.51,
    "here you were supposed to pick up the dash"
   ],
   [
-   257.36,
-   261.08,
+   255.96,
+   259.68,
    "on the slide ability here you will just say"
   ],
   [
-   261.08,
-   263.94,
+   259.68,
+   262.54,
    "dash the slide abilities and here you will need"
   ],
   [
-   263.94,
-   264.61,
+   262.54,
+   263.21,
    "to pass"
   ],
   [
-   265.2,
-   267.46,
+   263.8,
+   266.06,
    "can be here just at the game to reach"
   ],
   [
-   267.46,
-   271.6,
+   266.06,
+   270.2,
    "this point here we enter the tutorial where"
   ],
   [
-   271.6,
-   275.64,
+   270.2,
+   274.24,
    "you get the mission you can punch the enemy"
   ],
   [
-   275.64,
-   279.24,
+   274.24,
+   277.84,
    "then you can push it and then do the"
   ],
   [
-   279.24,
-   282.84,
+   277.84,
+   281.44,
    "hits to fully unlock the doors and you can"
   ],
   [
-   282.84,
-   285.0,
+   281.44,
+   283.6,
    "continue here there's the next part that I will"
   ],
   [
-   285.0,
-   287.96,
+   283.6,
+   286.56,
    "develop in the next week with some enemies to"
   ],
   [
-   287.96,
-   291.6,
+   286.56,
+   290.2,
    "fight with a normal punch and that's it for"
   ],
   [
-   291.6,
-   293.78,
+   290.2,
+   292.38,
    "this video I hope you will enjoy it and"
   ],
   [
-   293.78,
-   296.46,
+   292.38,
+   295.06,
    "if you want to follow me more and learn"
   ],
   [
-   296.46,
-   298.7,
+   295.06,
+   297.3,
    "more about this project I'm building in UEFN"
   ],
   [
-   298.7,
-   302.02,
-   "don't forget to subscribe to my YouTube channel"
+   297.3,
+   300.12,
+   "Pro Bootcamp don't forget to subscribe to my YouTube"
   ],
   [
-   302.02,
-   305.26,
-   "and comment UNREAL to learn more see you in"
+   300.12,
+   303.72,
+   "channel and comment UNREAL to learn more see you"
   ],
   [
-   305.26,
-   305.91,
-   "the next one."
+   303.72,
+   304.51,
+   "in the next one."
   ]
  ],
  "music": {
@@ -619,7 +615,7 @@
   "factor": 0.4
  },
  "end_scene": {
-  "start": 299.08,
+  "start": 297.73,
   "background": "",
   "logo": "data/brand/nightfall/nightfall-logo-alpha.png",
   "keyword": "UNREAL"
