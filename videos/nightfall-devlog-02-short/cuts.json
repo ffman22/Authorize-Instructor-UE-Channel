@@ -22,8 +22,8 @@
   },
   {
    "file": "data/clips/Devlog_BootCamp/Devlog_02/PlayTThroughs/Develog_02_PlayThrough_1_SecondHalf of the week.mp4",
-   "in": 52.0,
-   "out": 58.0
+   "in": 62.2,
+   "out": 68.2
   }
  ],
  "texts": [
@@ -70,5 +70,10 @@
    "SAVE ROOM",
    "IN UEFN"
   ]
+ },
+ "tail": {
+  "file": "data/clips/Devlog_BootCamp/Devlog_02/PlayTThroughs/Develog_02_PlayThrough_1_SecondHalf of the week.mp4",
+  "in": 68.2,
+  "out": 71.7
  }
 }

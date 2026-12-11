@@ -8,6 +8,7 @@ cuts.json:
   window      "w:h:x:y" of the game inside the capture
   badge       text under the logo
   parts       [{file, in, out, speed?, voice?: audio file}]  played in order
+  tail        {file, in, out}  gameplay under the end splash, blurred (instead of a frozen last frame)
   texts       [[start_s, end_s, "big" | "caption", text]]    output timeline, under the game window
   music       {file, alone, under}
   cover       {out, lines: [..]}                             1080x1920 cover written with the video
@@ -156,6 +157,11 @@ def main():
                 spoken.append((total, total + length))
             total += length
             names.append(f"file '{name.as_posix()}'")
+        # tail: gameplay that keeps moving, blurred, under the end splash (no frozen frame)
+        if cuts.get("tail"):
+            name = tmp / "tail.mov"
+            render_part(cuts["tail"], cuts["window"], bg, name)
+            names.append(f"file '{name.as_posix()}'")
         (tmp / "list.txt").write_text("\n".join(names), encoding="utf-8")
         joined = tmp / "joined.mov"
         ff(["-f", "concat", "-safe", "0", "-i", str(tmp / "list.txt"), "-c", "copy", str(joined)])
@@ -165,7 +171,11 @@ def main():
         bv.make_splash_audio(kind, sfx, bv.CTA_SECONDS, keyword)
 
         args = ["-i", str(joined)]
-        graph, last = [f"[0:v]tpad=stop_mode=clone:stop_duration={bv.CTA_SECONDS}[v0]"], "v0"
+        if cuts.get("tail"):
+            graph = [f"[0:v]gblur=sigma=24:enable='gte(t,{total})'[v0]"]
+        else:
+            graph = [f"[0:v]tpad=stop_mode=clone:stop_duration={bv.CTA_SECONDS}[v0]"]
+        last = "v0"
         for i, (start, stop, style, text) in enumerate(cuts["texts"], 1):
             png = tmp / f"text{i}.png"
             text_png(style, text, png, font)

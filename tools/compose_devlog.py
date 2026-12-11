@@ -9,7 +9,7 @@ cuts.json:
   hooks    [[start_s, end_s, line1, line2?]]      big text at the top
   topic_list {start, title, logo, items: [[t, text, detail]]}  items appear one by one
   captions [[start_s, end_s, text]]               subtitles; labels move to the top meanwhile
-  end_scene {start, background, logo, keyword}   last screen with comment and Subscribe animations
+  end_scene {start, background?, logo, keyword}  last screen with comment and Subscribe animations (no background: over the video)
   images   [[start_s, end_s, image]]             full screen picture over the video
   music    {file, alone, under, from?, factor?}  linear gain without and with voice; scaled by factor from 'from'
   end_card {image, start, lines: [..]}           full screen from start to the end
@@ -137,7 +137,10 @@ def caption_png(text, path, font):
 
 def end_scene(spec, seconds, folder, font, offset=0.0):
     """Frames and sounds of the last screen: art, logo, comment box and Subscribe (build_video's animations)."""
-    art = Image.open(ROOT / spec["background"]).convert("RGBA").resize((W, H), Image.LANCZOS)
+    if spec.get("background"):
+        art = Image.open(ROOT / spec["background"]).convert("RGBA").resize((W, H), Image.LANCZOS)
+    else:  # no art: the gameplay underneath shows through, dimmed so the text reads
+        art = Image.new("RGBA", (W, H), (0, 0, 0, 110))
     logo = Image.open(ROOT / spec["logo"]).convert("RGBA")
     logo = logo.resize((720, round(720 * logo.height / logo.width)), Image.LANCZOS)
     art.alpha_composite(logo, ((W - logo.width) // 2, 40))
