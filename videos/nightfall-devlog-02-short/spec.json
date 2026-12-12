@@ -1,0 +1,24 @@
+{
+  "engine_and_version": "Unreal Editor for Fortnite (UEFN), Pro Bootcamp 2026",
+  "core_technical_thesis": "Devlog 2 of Nightfall District: a save room, a first skill and a melee tutorial",
+  "shown_in_video": [
+    "2.5D gameplay",
+    "save room",
+    "collapsing platforms",
+    "melee tutorial dummy hit",
+    "owner's intro voice"
+  ],
+  "not_in_video": [
+    "editor setup",
+    "enemies"
+  ],
+  "verified_timestamps": {
+    "hook_words": "0:00-0:07",
+    "gameplay": "0:07-0:25",
+    "splash": "0:25-0:29"
+  },
+  "candidate_thumbnail_timestamps": [
+    "art cover"
+  ],
+  "owner_checked": false
+}

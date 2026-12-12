@@ -1,0 +1,12 @@
+{
+  "youtube": {
+    "video_id": "GfXdvqw1w1E",
+    "url": "https://youtube.com/shorts/GfXdvqw1w1E",
+    "format": "short",
+    "privacy": "private",
+    "publish_at": "2026-12-13T18:00:00.000Z",
+    "uploaded_at": "2026-12-12T00:28:36Z",
+    "file": "D:\\Projects\\Authorize-Instructor-UE-Channel\\out\\nightfall-devlog-02-short.mp4",
+    "first_comment_error": "HTTP 403 forbidden: The API project is not verified/audited for this call. See docs/setup_checklist.md item q-yt-audit (request the YouTube API compliance audit, or upload manually meanwhile)."
+  }
+}

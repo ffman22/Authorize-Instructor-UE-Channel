@@ -20,14 +20,16 @@
     "in-depth tutorials (after the Pro Bootcamp)"
   ],
   "verified_timestamps": {
-    "intro": "0:00-0:36",
-    "save_room": "0:36-1:49",
-    "ability_pickup": "2:33-3:22",
-    "melee_mission": "3:22-3:53",
-    "playtest": "3:53-4:37",
-    "next_week": "4:47-5:11",
-    "end_screen": "5:11-5:21"
+    "intro": "0:00-0:29",
+    "save_room": "0:29-1:40",
+    "ability_pickup": "2:22-3:08",
+    "melee_mission": "3:08-3:40",
+    "playtest": "3:40-4:26",
+    "next_week": "4:36-4:52",
+    "end_screen": "4:52-5:02"
   },
-  "candidate_thumbnail_timestamps": [],
+  "candidate_thumbnail_timestamps": [
+    "art thumbnail, devlog 1 layout, made with tools/nightfall_thumb.py"
+  ],
   "owner_checked": false
 }

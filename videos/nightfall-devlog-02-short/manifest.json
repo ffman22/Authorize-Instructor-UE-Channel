@@ -40,6 +40,6 @@
   },
   "video_file": "out/nightfall-devlog-02-short.mp4",
   "privacy": "private",
-  "ready_to_publish": false,
+  "ready_to_publish": true,
   "publish_at": "2026-12-13T18:00:00Z"
 }
