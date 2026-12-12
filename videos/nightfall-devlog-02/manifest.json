@@ -11,7 +11,7 @@
   "rights": "own",
   "proof": "",
   "credit": "Music: dubstep by miromaxmusic",
-  "description": "Unreal for Animators workshop at iAnimate: https://ianimate.net/workshops/unreal-for-animators\n\nDevlog 2 of Nightfall District, a minimalist 2.5D Metroidvania I'm building in UEFN for the Pro Bootcamp. This week: the 2.5D camera, a save room that stores the state of the island, the ability pickup system, and a mission for my melee tutorial.\n\nComment UNREAL to learn more about the project and follow it.\n\n0:00 What this devlog covers\n0:34 The new level and the save room\n1:09 Save room data in Verse\n1:44 The save machine, made with Canvas\n2:26 Ability pickup: crystal, trigger and granter\n3:15 Melee tutorial mission\n3:46 Playtest: save, collapsing platforms, slide\n4:30 Melee mission and the doors\n4:40 Next week\n\nUnreal for Animators workshop at iAnimate: https://ianimate.net/workshops/unreal-for-animators\niAnimate on YouTube: https://www.youtube.com/@iAnimateWS\nTikTok: https://www.tiktok.com/@carloaninator\nMy channel: https://www.youtube.com/@Carlo-Animator\n\nMusic: miromaxmusic",
+  "description": "Unreal for Animators workshop at iAnimate: https://ianimate.net/workshops/unreal-for-animators\n\nDevlog 2 of Nightfall District, a minimalist 2.5D Metroidvania I'm building in UEFN for the Pro Bootcamp. This week: the 2.5D camera, a save room that stores the state of the island, the ability pickup system, and a mission for my melee tutorial.\n\nComment UNREAL to learn more about the project and follow it.\n\n0:00 What this devlog covers\n0:29 The new level and the save room\n1:04 Save room data in Verse\n1:40 The save machine, made with Canvas\n2:22 Ability pickup: crystal, trigger and granter\n3:08 Melee tutorial mission\n3:40 Playtest: save, collapsing platforms, slide\n4:26 Melee mission and the doors\n4:36 Next week\n\nUnreal for Animators workshop at iAnimate: https://ianimate.net/workshops/unreal-for-animators\niAnimate on YouTube: https://www.youtube.com/@iAnimateWS\nTikTok: https://www.tiktok.com/@carloaninator\nMy channel: https://www.youtube.com/@Carlo-Animator\n\nMusic: miromaxmusic",
   "hashtags": [
     "#UEFN",
     "#unrealengine",
@@ -30,10 +30,11 @@
   ],
   "first_comment": "Comment UNREAL to follow the project. Next week: the first enemies. What should they be?",
   "ig_caption": "",
-  "video_file": "out/nightfall-devlog-02.mp4",
+  "video_file": "out/nightfall-devlog-02_Corrected.mp4",
   "privacy": "private",
   "ready_to_publish": false,
   "community_post": "Devlog 2 of Nightfall District is out: a save room, ability pickups and a melee tutorial in UEFN.\n\nComment UNREAL to follow the project.",
   "threads_post": "Devlog 2 of Nightfall District is on YouTube: save room, ability pickups and a melee tutorial in my 2.5D UEFN Metroidvania.\n\nComment UNREAL to follow the project.\n#UEFN #gamedev",
-  "tiktok_caption": ""
+  "tiktok_caption": "",
+  "publish_at": "2026-12-13T17:00:00Z"
 }

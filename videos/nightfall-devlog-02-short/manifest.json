@@ -12,7 +12,7 @@
   "rights": "own",
   "proof": "",
   "credit": "Music: dubstep by miromaxmusic",
-  "description": "Unreal for Animators workshop at iAnimate: https://ianimate.net/workshops/unreal-for-animators\n\nA save room, a first skill and a melee tutorial. Devlog 2 of Nightfall District, a 2.5D Metroidvania I'm building in UEFN for the Pro Bootcamp. The full devlog is on my channel.\n\nComment UNREAL to follow the project.\n\nMy channel: https://www.youtube.com/@Carlo-Animator\n\nMusic: miromaxmusic",
+  "description": "Unreal for Animators workshop at iAnimate: https://ianimate.net/workshops/unreal-for-animators\n\nA save room, a first skill and a melee tutorial. Devlog 2 of Nightfall District, a 2.5D Metroidvania I'm building in UEFN for the Pro Bootcamp. The full devlog premieres on my channel Sunday 13 Dec at 18:00 CET.\n\nComment UNREAL to follow the project.\n\nMy channel: https://www.youtube.com/@Carlo-Animator\n\nMusic: miromaxmusic",
   "hashtags": [
     "#UEFN",
     "#gamedev",
@@ -28,15 +28,16 @@
     "unreal editor for fortnite"
   ],
   "first_comment": "Comment UNREAL to follow the project. Next week: the first enemies. What should they be?",
-  "ig_caption": "A save room, a first skill and a melee tutorial. Devlog 2 of Nightfall District, my 2.5D Metroidvania in UEFN.\n\nComment UNREAL to follow the project.\nFull devlog on YouTube: Carlo Animator.\nWorkshop: https://ianimate.net/workshops/unreal-for-animators\n\nMusic: miromaxmusic\n#UEFN #Metroidvania #devlog #indiedev #gamedev",
-  "tiktok_caption": "My UEFN Metroidvania now has a save room. Devlog 2: first skill and melee tutorial #UEFN #Metroidvania #devlog #indiedev #gamedev\nComment UNREAL to follow the project.\nFull devlog on YouTube, link in bio.",
-  "threads_post": "Devlog 2 of my 2.5D UEFN Metroidvania: a save room, a first skill and a melee tutorial.\n\nComment UNREAL to follow the project.\n#UEFN #gamedev",
-  "community_post": "Devlog 2 of Nightfall District is out.\n\nComment UNREAL: what should the first enemy be?",
+  "ig_caption": "A save room, a first skill and a melee tutorial. Devlog 2 of Nightfall District, my 2.5D Metroidvania in UEFN.\n\nThe full devlog premieres on YouTube Sunday 18:00 CET: Carlo Animator.\nComment UNREAL to follow the project.\nWorkshop: https://ianimate.net/workshops/unreal-for-animators\n\nMusic: miromaxmusic\n#UEFN #Metroidvania #devlog #indiedev #gamedev",
+  "tiktok_caption": "My UEFN Metroidvania now has a save room. Devlog 2: first skill and melee tutorial #UEFN #Metroidvania #devlog #indiedev #gamedev\nComment UNREAL to follow the project.\nFull devlog premieres on YouTube today 18:00 CET.",
+  "threads_post": "Devlog 2 of my 2.5D UEFN Metroidvania premieres on YouTube Sunday 18:00 CET: a save room, a first skill and a melee tutorial.\n\nComment UNREAL to follow the project.\n#UEFN #gamedev",
+  "community_post": "Devlog 2 of Nightfall District premieres Sunday 18:00 CET.\n\nComment UNREAL: what should the first enemy be?",
   "cta": {
     "type": "full",
     "keyword": "UNREAL"
   },
   "video_file": "out/nightfall-devlog-02-short.mp4",
   "privacy": "private",
-  "ready_to_publish": false
+  "ready_to_publish": false,
+  "publish_at": "2026-12-13T18:00:00Z"
 }

@@ -66,6 +66,7 @@ Then follow `docs/setup_checklist.md` (YouTube and Instagram access).
 | `tools/gemini_copy.py` | One Gemini call writes YouTube, Instagram, TikTok, Threads and Community copy for a manifest; `--apply` merges it if the rights gate passes |
 | `tools/make_thumbnail.py` | Best frame (Gemini picks, sharpness fallback) + brand headline: `out/thumbs/<id>-yt.jpg` 1280x720 and `<id>-cover.jpg` 1080x1920; `--critique` |
 | `tools/channel_thumbs.py` | Covers from a video frame or the owner's template art (settings in `data/brand/thumbs.json`); Shorts use the template positions; `--set` uploads only owner-approved ones |
+| `tools/nightfall_thumb.py` | Nightfall District devlog thumbnail (1280x720) on the approved devlog 1 layout: clean background and logo from `data/brand/nightfall/`, devlog number and two text lines drawn with Pillow (Gemini image quota was 0) |
 | `tools/social_stats.py` | Pulls YouTube channel and video stats via the Data API into `data/social_stats.json`; `--ig/--tiktok/--threads followers,following,posts` add the other accounts. Local snapshot only: the Social Tracker artifact reads Metricool live |
 | `.claude/skills/gemini/` | `/gemini <task>` quick access to `gemini_task.py` |
 | `.claude/skills/links/`, `tools/links.py` | `/links`: channel with subscribe, workshop and social links to paste |
