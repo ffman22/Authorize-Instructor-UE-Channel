@@ -1,15 +1,15 @@
 # Handoff
 
 ## Checkpoint
-Checkpoint (8 Dec 2026, night; overwrite at every recap):
-- Nightfall District devlog 1 approved by the owner and scheduled for 9 Dec: YouTube long `IiDLP0-nhdU` 17:00 UTC, YouTube Short `B-GMAVg-YaQ` 18:00 UTC (both private with publishAt, thumbnails set), Instagram 458705555 (ffman22, serberox), Facebook 458705581 and TikTok 458705637 at 19:00 Paris with the vertical cover. Private playlist `UEFN Pro Bootcamp` (`PLCYmvU4uUtis`) holds the long video.
-- Check after 9 Dec that all five went live; compare retention of the long video and the Short.
-- By hand in YouTube Studio: first comment on both (API 403), end screen on the long video, Related video on the Short, check there is no copyright claim (music is royalty free per the owner). Playlist public only on "publica".
-- Not published: Threads post and community post (Threads is not connected in Metricool). Island code still unknown ("maybe you want to play it").
-- Devlog 2 topics announced on screen: item pickups, double jump/slide/run, harder puzzles, save rooms, health instead of instant death. Recipe: `docs/devlog_bootcamp.md` (Production recipe).
-- YouTube token expired again 8 days after 30 Nov and was renewed 8 Dec: the Google OAuth app is probably in "Testing" status (not checked).
-- Older, not re-checked: posts of 1-4 Dec (promo-04, episode 1, Facebook catch-up, Necromunda), curves Short Related video approval, character import tutorial outline approval, Black Flag clips for AAA UE5 Secret.
-- Uncommitted on purpose: `data/social_stats.json` and `tools/social_stats.py` (changed before this session, not reviewed).
+Checkpoint (14 Dec 2026; overwrite at every recap):
+- Devlog 1 (9 Dec) live. Devlog 2 live 13 Dec: long `umiuaSD9CyI` (Premiere 18:00 Paris, playlist `UEFN Pro Bootcamp`), Short `GfXdvqw1w1E`, TikTok 18:00. Not verified: TikTok went live, Metricool IG+FB post 466597488 (20:45 Paris) published.
+- By hand in Studio: Related video of the Short to the long; first comments on both (API 403); cross-link comments devlog 1 and 2 (texts given); end screen on the long.
+- Not published: Threads, community post, Discord post (text given; attach `out/thumbs/nightfall-devlog-02-brand.jpg`). Playlist public only on "publica". Metricool: 4 posts left this month.
+- Rule (owner, 14 Dec): `out/` is staging until approval; then move to Drive `2-shorts-rendered`, point `video_file` there, delete local. All renders moved; thumbnails still in `out/thumbs`.
+- Open approvals (not caused by the move): `lyra-short` source 640x360 and unapproved; `reel-ac-short` approval stale; `workshop-promo-02/03` unapproved.
+- Next: devlog 3 per `docs/devlog_bootcamp.md` (announced: first enemies). Python with faster-whisper: `.venv\Scripts\python.exe`.
+- YouTube OAuth token expired at 8 days before: the Google app is probably in "Testing" (not checked).
+- Uncommitted on purpose: `data/social_stats.json`, `tools/social_stats.py` (not mine, not reviewed).
 
 Previous checkpoint, still open items:
 - AC reel announcement (29 Nov 23:04 Paris): public on Instagram `DgV3JImNPiA` (ffman22 invite), Threads `DgV3I45IlNf`, TikTok `7713717991120129313`; links in `videos/reel-ac-announce/post.json`. Compare reach with the new cover. AC full `246Bwxt6YpQ` is public since 29 Nov 22:00 Paris, GAMEANIMATION comment CTA still missing from its description.
