@@ -24,6 +24,7 @@ Read this first; open only the file the task needs (map in `README.md`). Budgets
 - Reuse first: before making any card, cover, logo, overlay, splash or render, look in [asset_catalog.md](docs/asset_catalog.md); use what exists as is and add a row for anything new. Check: the reply names the asset reused or says none is listed.
 - Public video `CYHdjr9YwV0` is already fixed by the owner: do not touch it.
 - Assets (video, images, audio, PSD, exports) live on Google Drive, never in git; git keeps code and text. Check: `git ls-files` lists no media file.
+- Renders: `out/` is staging until the owner approves; then move the file to Drive `2-shorts-rendered` (`G:\My Drive\Unreal Shorts Studio`), point `video_file` there, delete the local copy. Check: `rights_gate.py` exits 0 and the approved file is not in `out/`.
 - Analysis of YouTube, Instagram and TikTok videos is done in Gemini through Drive `8-gemini-analysis` (`docs/drive_catalog.md`); only text results enter the repo.
 - HD only, never SD: nothing below 720p is uploaded to any platform (manual TikTok too); an upscaled render of a low-res source does not count. Check: `rights_gate.py` exits 0 with the source in `data/clips/`.
 - Upload default is private/scheduled, never public-now, until the owner says "publica". Check: `privacy` is `private` or `publish_at` is set.
